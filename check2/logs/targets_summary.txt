@@ -1,0 +1,8 @@
+n=14 m=8 E=30: RESULT NONE (no F_8-free graph on 14 vertices with >= 30 edges)
+  relaxed U+1: RESULT NONE (no F_8-free graph on 14 vertices with >= 30 edges)
+n=15 m=7 E=28: RESULT NONE (no F_7-free graph on 15 vertices with >= 28 edges)
+  relaxed U+1: RESULT NONE (no F_7-free graph on 15 vertices with >= 28 edges)
+n=15 m=9 E=37: RESULT NONE (no F_9-free graph on 15 vertices with >= 37 edges)
+  relaxed U+1: RESULT NONE (no F_9-free graph on 15 vertices with >= 37 edges)
+n=19 m=6 E=34: RESULT NONE (no F_6-free graph on 19 vertices with >= 34 edges)
+  relaxed U+1: RESULT NONE (no F_6-free graph on 19 vertices with >= 34 edges)

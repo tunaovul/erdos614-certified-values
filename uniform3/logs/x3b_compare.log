@@ -1,0 +1,39 @@
+all12: second generator cap 8 (x3b_gen2_all12_cap8.log, split 0/1@-1): orbit sums = C(66,e) for all e <= 8: True
+  cap 8: first generator 774 graphs (run_m log: 774; dump lines 774, distinct 774); classes per e <= 8 vs second generator: MATCH
+all13: second generator cap 10 (x3b_gen2_all13_cap10.log, split 0/1@-1): orbit sums = C(78,e) for all e <= 10: True
+  cap 0: first generator 1 graphs (run_m log: 1; dump lines 1, distinct 1); classes per e <= 0 vs second generator: MATCH
+  cap 1: first generator 2 graphs (run_m log: 2; dump lines 2, distinct 2); classes per e <= 1 vs second generator: MATCH
+  cap 2: first generator 4 graphs (run_m log: 4; dump lines 4, distinct 4); classes per e <= 2 vs second generator: MATCH
+  cap 3: first generator 9 graphs (run_m log: 9; dump lines 9, distinct 9); classes per e <= 3 vs second generator: MATCH
+  cap 4: first generator 20 graphs (run_m log: 20; dump lines 20, distinct 20); classes per e <= 4 vs second generator: MATCH
+  cap 5: first generator 46 graphs (run_m log: 46; dump lines 46, distinct 46); classes per e <= 5 vs second generator: MATCH
+  cap 6: first generator 114 graphs (run_m log: 114; dump lines 114, distinct 114); classes per e <= 6 vs second generator: MATCH
+  cap 7: first generator 290 graphs (run_m log: 290; dump lines 290, distinct 290); classes per e <= 7 vs second generator: MATCH
+  cap 8: first generator 782 graphs (run_m log: 782; dump lines 782, distinct 782); classes per e <= 8 vs second generator: MATCH
+  cap 9: first generator 2228 graphs (run_m log: 2228; dump lines 2228, distinct 2228); classes per e <= 9 vs second generator: MATCH
+  cap 10: first generator 6663 graphs (run_m log: 6663; dump lines 6663, distinct 6663); classes per e <= 10 vs second generator: MATCH
+all14: second generator cap 11 (x3b_gen2_all14_cap11.log, split 0/1@-1): orbit sums = C(91,e) for all e <= 11: True
+  cap 0: first generator 1 graphs (run_m log: 1; dump lines 1, distinct 1); classes per e <= 0 vs second generator: MATCH
+  cap 1: first generator 2 graphs (run_m log: 2; dump lines 2, distinct 2); classes per e <= 1 vs second generator: MATCH
+  cap 2: first generator 4 graphs (run_m log: 4; dump lines 4, distinct 4); classes per e <= 2 vs second generator: MATCH
+  cap 3: first generator 9 graphs (run_m log: 9; dump lines 9, distinct 9); classes per e <= 3 vs second generator: MATCH
+  cap 4: first generator 20 graphs (run_m log: 20; dump lines 20, distinct 20); classes per e <= 4 vs second generator: MATCH
+  cap 5: first generator 46 graphs (run_m log: 46; dump lines 46, distinct 46); classes per e <= 5 vs second generator: MATCH
+  cap 6: first generator 114 graphs (run_m log: 114; dump lines 114, distinct 114); classes per e <= 6 vs second generator: MATCH
+  cap 7: first generator 291 graphs (run_m log: 291; dump lines 291, distinct 291); classes per e <= 7 vs second generator: MATCH
+  cap 8: first generator 786 graphs (run_m log: 786; dump lines 786, distinct 786); classes per e <= 8 vs second generator: MATCH
+  cap 9: first generator 2250 graphs (run_m log: 2250; dump lines 2250, distinct 2250); classes per e <= 9 vs second generator: MATCH
+  cap 10: first generator 6791 graphs (run_m log: 6791; dump lines 6791, distinct 6791); classes per e <= 10 vs second generator: MATCH
+  cap 11: first generator 21566 graphs (run_m log: 21566; dump lines 21566, distinct 21566); classes per e <= 11 vs second generator: MATCH
+f411: second generator cap 18 (x3b_gen2_f411_cap18.log, split 0/1@-1)
+  cap 18: first generator 25181 graphs (run_m log: 25181; dump lines 25181, distinct 25181); classes per e <= 18 vs second generator: MATCH
+f412: second generator cap 20 (x3b_gen2_f412_cap20.log, split 0/1@-1)
+  cap 20: first generator 152042 graphs (run_m log: 152042; dump lines 152042, distinct 152042); classes per e <= 20 vs second generator: MATCH
+f413: second generator cap 22 (x3b_gen2_f413_cap22.log, split 0/1@-1)
+  cap 22: first generator 1116362 graphs (run_m log: 1116362; dump lines 1116362, distinct 1116362); classes per e <= 22 vs second generator: MATCH
+f414: second generator cap 24 (x3b_gen2_f414_cap24.log, split 0/1@-1)
+  cap 24: first generator 9899022 graphs (run_m log: 9899022; dump lines 9899022, distinct 9899022); classes per e <= 24 vs second generator: MATCH
+ALL MATCH
+real 42.61
+user 41.87
+sys 0.57

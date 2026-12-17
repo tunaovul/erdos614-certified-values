@@ -1,0 +1,16 @@
+RUN n=12 m=7 E=22 mode=0 U=0 1 3 6 10 15 16 17 18 19 21 split=0/1@-1 paranoid=0
+level 1 nodes 1 cand 0
+level 2 nodes 1 cand 1
+level 3 nodes 2 cand 3
+level 4 nodes 6 cand 11
+level 5 nodes 19 cand 46
+level 6 nodes 98 cand 260
+level 7 nodes 281 cand 481
+level 8 nodes 716 cand 1252
+level 9 nodes 654 cand 1654
+level 10 nodes 276 cand 808
+level 11 nodes 68 cand 244
+level 12 nodes 0 cand 30
+canon_calls 3866 leaves 5000
+RESULT max_edges=22
+WITNESS 0-1 0-2 0-3 0-4 0-5 0-11 1-2 1-3 1-4 1-5 2-3 2-4 2-5 3-4 3-5 4-5 6-7 6-8 6-11 7-9 8-10 9-10

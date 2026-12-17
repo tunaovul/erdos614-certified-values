@@ -1,0 +1,32 @@
+# exact n=15 m=9 E>=37 ; assumed upper bounds U_j (j=1..14): 0 1 3 6 10 15 21 28 30 31 32 33 34 35
+# level 1 feasible edge window [0,0]
+# level 2 feasible edge window [1,1]
+# level 3 feasible edge window [2,3]
+# level 4 feasible edge window [3,6]
+# level 5 feasible edge window [5,10]
+# level 6 feasible edge window [7,15]
+# level 7 feasible edge window [9,21]
+# level 8 feasible edge window [12,28]
+# level 9 feasible edge window [15,30]
+# level 10 feasible edge window [18,31]
+# level 11 feasible edge window [21,32]
+# level 12 feasible edge window [25,33]
+# level 13 feasible edge window [29,34]
+# level 14 feasible edge window [33,35]
+# level 15 feasible edge window [37,-1]
+# level 1 -> 2 : parents=1 candidates=1 Ffree=1 distinct=1 ; by edges: 1:1 ; t=0.0s
+# level 2 -> 3 : parents=1 candidates=3 Ffree=3 distinct=2 ; by edges: 2:1 3:1 ; t=0.0s
+# level 3 -> 4 : parents=2 candidates=11 Ffree=11 distinct=6 ; by edges: 3:2 4:2 5:1 6:1 ; t=0.0s
+# level 4 -> 5 : parents=6 candidates=46 Ffree=46 distinct=19 ; by edges: 5:5 6:6 7:4 8:2 9:1 10:1 ; t=0.0s
+# level 5 -> 6 : parents=19 candidates=258 Ffree=258 distinct=96 ; by edges: 7:20 8:22 9:21 10:15 11:9 12:5 13:2 14:1 15:1 ; t=0.0s
+# level 6 -> 7 : parents=96 candidates=2047 Ffree=2047 distinct=678 ; by edges: 9:32 10:133 11:139 12:131 13:97 14:65 15:41 16:21 17:10 18:5 19:2 20:1 21:1 ; t=0.0s
+# level 7 -> 8 : parents=678 candidates=23574 Ffree=23574 distinct=8906 ; by edges: 12:515 13:1460 14:1581 15:1557 16:1312 17:980 18:663 19:402 20:221 21:115 22:56 23:24 24:11 25:5 26:2 27:1 28:1 ; t=0.0s
+# level 8 -> 9 : parents=8906 candidates=43070 Ffree=43070 distinct=33443 ; by edges: 16:9555 17:8215 18:6163 19:4473 20:2597 21:1348 22:639 23:276 24:109 25:42 26:16 27:6 28:3 29:1 ; t=0.0s
+# level 9 -> 10 : parents=33443 candidates=79335 Ffree=79335 distinct=44562 ; by edges: 20:21028 21:12135 22:6199 23:3129 24:1300 25:493 26:179 27:64 28:23 29:9 30:3 ; t=0.1s
+# level 10 -> 11 : parents=44562 candidates=47978 Ffree=47978 distinct=18753 ; by edges: 24:11517 25:4622 26:1671 27:632 28:211 29:69 30:24 31:7 ; t=0.1s
+# level 11 -> 12 : parents=18753 candidates=9380 Ffree=9380 distinct=2905 ; by edges: 28:1992 29:630 30:194 31:70 32:19 ; t=0.2s
+# level 12 -> 13 : parents=2905 candidates=991 Ffree=991 distinct=220 ; by edges: 32:173 33:47 ; t=0.2s
+# level 13 -> 14 : parents=220 candidates=0 Ffree=0 distinct=0 ; by edges: ; t=0.2s
+# level 14 -> 15 : parents=0 candidates=0 Ffree=0 ; t=0.2s
+RESULT n=15 m=9 E=37 : NONE (no F_m-free graph on 15 vertices with >= 37 edges)
+# total time 0.2s

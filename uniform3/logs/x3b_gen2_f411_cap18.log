@@ -1,0 +1,38 @@
+RUN n=11 m=4 E=0 mode=1 U=0 1 3 4 6 7 9 11 13 16 split=0/1@-1 paranoid=0
+level 1 nodes 1 cand 0
+level 2 nodes 2 cand 2
+level 3 nodes 4 cand 5
+level 4 nodes 8 cand 11
+level 5 nodes 18 cand 28
+level 6 nodes 44 cand 83
+level 7 nodes 117 cand 252
+level 8 nodes 351 cand 792
+level 9 nodes 1230 cand 2914
+level 10 nodes 5069 cand 12440
+level 11 nodes 25181 cand 62188
+canon_calls 53569 leaves 75198
+E 0 classes 1 labelled 1
+E 1 classes 1 labelled 55
+E 2 classes 2 labelled 1485
+E 3 classes 5 labelled 26235
+E 4 classes 10 labelled 340065
+E 5 classes 23 labelled 3428271
+E 6 classes 54 labelled 27737325
+E 7 classes 126 labelled 182906955
+E 8 classes 299 labelled 987202755
+E 9 classes 704 labelled 4340165445
+E 10 classes 1529 labelled 15340111479
+E 11 classes 2923 labelled 42643965105
+E 12 classes 4620 labelled 90264618675
+E 13 classes 5700 labelled 138902719725
+E 14 classes 5090 labelled 145456039575
+E 15 classes 2966 labelled 93998772945
+E 16 classes 971 labelled 32128034400
+E 17 classes 146 labelled 4490640000
+E 18 classes 11 labelled 197920800
+TOTAL classes 25181
+RESULT max_edges=18
+WITNESS 0-1 0-2 0-9 0-10 1-3 1-7 1-10 2-4 2-9 3-5 3-7 4-5 4-6 5-6 6-8 6-10 7-8 8-9
+real 1.08
+user 1.07
+sys 0.00

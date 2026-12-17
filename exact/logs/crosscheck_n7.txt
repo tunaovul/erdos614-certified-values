@@ -1,0 +1,12 @@
+n=5 m=5 AGREE: 771 labelled F_m-free graphs, max edges 7, unlabelled 23
+n=6 m=5 AGREE: 12112 labelled F_m-free graphs, max edges 8, unlabelled 64
+n=6 m=6 AGREE: 20700 labelled F_m-free graphs, max edges 11, unlabelled 94
+n=7 m=5 AGREE: 243786 labelled F_m-free graphs, max edges 10, unlabelled 174
+n=7 m=6 AGREE: 463047 labelled F_m-free graphs, max edges 12, unlabelled 285
+n=7 m=7 AGREE: 1044359 labelled F_m-free graphs, max edges 16, unlabelled 534
+n=4 m=4 AGREE: 54 labelled F_m-free graphs, max edges 4, unlabelled 8
+n=5 m=4 AGREE: 548 labelled F_m-free graphs, max edges 6, unlabelled 18
+n=6 m=4 AGREE: 7984 labelled F_m-free graphs, max edges 7, unlabelled 44
+n=7 m=4 AGREE: 163440 labelled F_m-free graphs, max edges 9, unlabelled 117
+n=6 m=3 AGREE: 5789 labelled F_m-free graphs, max edges 9, unlabelled 38
+n=7 m=3 AGREE: 133501 labelled F_m-free graphs, max edges 12, unlabelled 107

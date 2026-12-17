@@ -1,0 +1,27 @@
+# exact n=12 m=9 E>=32 ; assumed upper bounds U_j (j=1..11): 0 1 3 6 10 15 21 28 29 30 31
+# level 1 feasible edge window [0,0]
+# level 2 feasible edge window [1,1]
+# level 3 feasible edge window [2,3]
+# level 4 feasible edge window [4,6]
+# level 5 feasible edge window [6,10]
+# level 6 feasible edge window [9,15]
+# level 7 feasible edge window [12,21]
+# level 8 feasible edge window [15,28]
+# level 9 feasible edge window [19,29]
+# level 10 feasible edge window [23,30]
+# level 11 feasible edge window [27,31]
+# level 12 feasible edge window [32,-1]
+# level 1 -> 2 : parents=1 candidates=1 Ffree=1 distinct=1 ; by edges: 1:1 ; t=0.0s
+# level 2 -> 3 : parents=1 candidates=3 Ffree=3 distinct=2 ; by edges: 2:1 3:1 ; t=0.0s
+# level 3 -> 4 : parents=2 candidates=8 Ffree=8 distinct=4 ; by edges: 4:2 5:1 6:1 ; t=0.0s
+# level 4 -> 5 : parents=4 candidates=32 Ffree=32 distinct=11 ; by edges: 6:3 7:4 8:2 9:1 10:1 ; t=0.0s
+# level 5 -> 6 : parents=11 candidates=142 Ffree=142 distinct=47 ; by edges: 9:15 10:14 11:9 12:5 13:2 14:1 15:1 ; t=0.0s
+# level 6 -> 7 : parents=47 candidates=1140 Ffree=1140 distinct=323 ; by edges: 12:97 13:82 14:64 15:40 16:21 17:10 18:5 19:2 20:1 21:1 ; t=0.0s
+# level 7 -> 8 : parents=323 candidates=12362 Ffree=12362 distinct=3808 ; by edges: 15:309 16:1120 17:887 18:658 19:400 20:220 21:114 22:56 23:24 24:11 25:5 26:2 27:1 28:1 ; t=0.0s
+# level 8 -> 9 : parents=3808 candidates=804 Ffree=804 distinct=413 ; by edges: 23:252 24:98 25:37 26:16 27:6 28:3 29:1 ; t=0.0s
+# level 9 -> 10 : parents=413 candidates=203 Ffree=203 distinct=90 ; by edges: 27:58 28:20 29:9 30:3 ; t=0.0s
+# level 10 -> 11 : parents=90 candidates=111 Ffree=111 distinct=28 ; by edges: 30:21 31:7 ; t=0.0s
+WITNESS n=12 m=9 edges=32 : 0-2 0-11 1-2 1-10 3-4 3-5 3-6 3-7 3-8 3-9 3-10 4-5 4-6 4-7 4-8 4-9 4-10 5-6 5-7 5-8 5-9 5-10 6-7 6-8 6-9 6-10 7-8 7-9 7-10 8-9 8-10 9-10
+# level 11 -> 12 : parents=28 candidates=77 Ffree=77 ; t=0.0s
+RESULT n=12 m=9 E=32 : FOUND max_edges=32 ; labelled-extension counts: 32:77
+# total time 0.0s

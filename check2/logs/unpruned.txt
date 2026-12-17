@@ -1,0 +1,15 @@
+n=9 m=4 TOTAL classes 1230 RESULT max_edges=13
+n=10 m=4 TOTAL classes 5069 RESULT max_edges=16
+n=11 m=4 TOTAL classes 25181 RESULT max_edges=18
+n=12 m=4 TOTAL classes 152045 RESULT max_edges=21
+n=10 m=5 TOTAL classes 7595 RESULT max_edges=16
+n=11 m=5 TOTAL classes 33396 RESULT max_edges=18
+n=10 m=6 TOTAL classes 9226 RESULT max_edges=17
+n=11 m=6 TOTAL classes 32944 RESULT max_edges=18
+n=12 m=6 TOTAL classes 125794 RESULT max_edges=20
+n=10 m=7 TOTAL classes 22320 RESULT max_edges=19
+n=11 m=7 TOTAL classes 74130 RESULT max_edges=21
+n=10 m=8 TOTAL classes 82717 RESULT max_edges=24
+n=10 m=9 TOTAL classes 395477 RESULT max_edges=30
+n=3 m=3 TOTAL classes 3 RESULT max_edges=2
+n=9 m=3 TOTAL classes 1897 RESULT max_edges=20

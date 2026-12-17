@@ -1,0 +1,11 @@
+# exact n=4 m=4 E>=4 ; assumed upper bounds U_j (j=1..3): 0 1 3
+# level 1 feasible edge window [0,0]
+# level 2 feasible edge window [1,1]
+# level 3 feasible edge window [2,3]
+# level 4 feasible edge window [4,-1]
+# level 1 -> 2 : parents=1 candidates=1 Ffree=1 distinct=1 ; by edges: 1:1 ; t=0.0s
+# level 2 -> 3 : parents=1 candidates=3 Ffree=3 distinct=2 ; by edges: 2:1 3:1 ; t=0.0s
+WITNESS n=4 m=4 edges=4 : 0-1 0-2 0-3 1-2
+# level 3 -> 4 : parents=2 candidates=3 Ffree=3 ; t=0.0s
+RESULT n=4 m=4 E=4 : FOUND max_edges=4 ; labelled-extension counts: 4:3
+# total time 0.0s

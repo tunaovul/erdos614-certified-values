@@ -1,0 +1,50 @@
+RUN n=14 m=4 E=0 mode=1 U=0 1 3 4 6 7 9 11 13 16 18 21 24 split=0/1@-1 paranoid=0
+level 1 nodes 1 cand 0
+level 2 nodes 2 cand 2
+level 3 nodes 4 cand 5
+level 4 nodes 8 cand 11
+level 5 nodes 18 cand 28
+level 6 nodes 44 cand 83
+level 7 nodes 117 cand 252
+level 8 nodes 351 cand 792
+level 9 nodes 1230 cand 2914
+level 10 nodes 5069 cand 12440
+level 11 nodes 25181 cand 62188
+level 12 nodes 152045 cand 374996
+level 13 nodes 1116403 cand 2749180
+level 14 nodes 9899865 cand 24419348
+canon_calls 16140802 leaves 17855900
+E 0 classes 1 labelled 1
+E 1 classes 1 labelled 91
+E 2 classes 2 labelled 4095
+E 3 classes 5 labelled 121485
+E 4 classes 10 labelled 2669667
+E 5 classes 23 labelled 46243197
+E 6 classes 55 labelled 655371717
+E 7 classes 131 labelled 7779921435
+E 8 classes 326 labelled 78510191760
+E 9 classes 851 labelled 679404329604
+E 10 classes 2276 labelled 5062839477696
+E 11 classes 6268 labelled 32503954690116
+E 12 classes 17448 labelled 179296653528720
+E 13 classes 47821 labelled 844899577613280
+E 14 classes 124983 labelled 3371308565519232
+E 15 classes 300779 labelled 11252537493397200
+E 16 classes 643162 labelled 30914158080405600
+E 17 classes 1178634 labelled 68461800787860480
+E 18 classes 1779765 labelled 118975296025666128
+E 19 classes 2119086 labelled 156740762956377696
+E 20 classes 1888368 labelled 149712815995142400
+E 21 classes 1181554 labelled 97843333594406400
+E 22 classes 479276 labelled 40569941613801600
+E 23 classes 114068 labelled 9681999226099200
+E 24 classes 14129 labelled 1175072554656000
+E 25 classes 818 labelled 62194445913600
+E 26 classes 24 labelled 1144215072000
+E 27 classes 1 labelled 7264857600
+TOTAL classes 9899865
+RESULT max_edges=27
+WITNESS 0-1 0-2 0-9 0-10 1-3 1-7 1-10 2-4 2-9 2-11 3-5 3-7 3-12 4-5 4-6 4-11 5-6 5-12 6-8 6-10 7-8 7-11 8-9 9-12 10-13 11-13 12-13
+real 2626.42
+user 2621.98
+sys 2.59

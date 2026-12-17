@@ -1,0 +1,8 @@
+full mode m=6: n=11 graphs=32944 max_edges=18
+full mode m=6: n=12 graphs=125794 max_edges=20
+full mode m=6: n=13 graphs=520351 max_edges=22
+full mode m=5: n=11 graphs=33396 max_edges=18
+full mode m=5: n=12 graphs=168880 max_edges=21
+full mode m=7: n=11 graphs=74130 max_edges=21
+full mode m=7: n=12 graphs=249502 max_edges=22
+full mode m=8: n=11 graphs=304975 max_edges=25

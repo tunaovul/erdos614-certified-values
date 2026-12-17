@@ -1,0 +1,13 @@
+# compiled solvers and helpers
+exact/exact
+exact/exact8
+exact/brute
+check2/gen
+check2/brute2
+*.o
+# scratch space for generated graph lists (all9.txt, all10.txt, all*.txt, f4*.txt, *.t tables)
+scratch/
+*.t
+__pycache__/
+.venv/
+.DS_Store

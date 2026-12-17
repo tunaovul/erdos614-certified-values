@@ -1,0 +1,23 @@
+RUN n=17 m=11 E=53 mode=0 U=0 1 3 6 10 15 21 28 36 45 46 47 48 49 50 51 split=0/1@-1 paranoid=0
+level 1 nodes 1 cand 0
+level 2 nodes 1 cand 1
+level 3 nodes 2 cand 3
+level 4 nodes 4 cand 8
+level 5 nodes 13 cand 36
+level 6 nodes 75 cand 211
+level 7 nodes 569 cand 1793
+level 8 nodes 7237 cand 20264
+level 9 nodes 171376 cand 417366
+level 10 nodes 8323992 cand 17402581
+level 11 nodes 13949408 cand 15073981
+level 12 nodes 7139784 cand 12767227
+level 13 nodes 289123 cand 767043
+level 14 nodes 9984 cand 35960
+level 15 nodes 794 cand 3892
+level 16 nodes 127 cand 705
+level 17 nodes 0 cand 0
+canon_calls 36847764 leaves 39104891
+RESULT NONE (no F_11-free graph on 17 vertices with >= 53 edges)
+real 48.34
+user 48.27
+sys 0.04

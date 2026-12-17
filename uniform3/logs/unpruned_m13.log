@@ -1,0 +1,57 @@
+BAND(13,1): |S|=12 |U|=2 target 69 flag 1; surviving e(S) in 66-66, e(U) in 1-1
+  [gen] all12 cap 0: 1 graphs; second generator classes per edge number: MATCH; orbit sums = C(66,e) for all e <= 0: True
+  S: e in [66,66] from complements of all graphs with <= 0 edges: lines read 1, graphs used 1, distinct keys 1
+  U: e in [1,1] from full list: lines read 2, graphs used 1, distinct keys 1
+RESULT BAND(13,1): profiles=1 demands=1 max total e(S)+e(U)+|T| over compatible pairs = -1 ; target 69 ; pairs reaching target: 0 => PROVED
+BAND(13,2): |S|=12 |U|=3 target 70 flag 1; surviving e(S) in 65-66, e(U) in 2-2
+  [gen] all12 cap 1: 2 graphs; second generator classes per edge number: MATCH; orbit sums = C(66,e) for all e <= 1: True
+  S: e in [65,66] from complements of all graphs with <= 1 edges: lines read 2, graphs used 2, distinct keys 1
+  U: e in [2,2] from full list: lines read 4, graphs used 1, distinct keys 2
+RESULT BAND(13,2): profiles=1 demands=2 max total e(S)+e(U)+|T| over compatible pairs = -1 ; target 70 ; pairs reaching target: 0 => PROVED
+BAND(13,3): |S|=12 |U|=4 target 71 flag 1; surviving e(S) in 63-66, e(U) in 2-4
+  [gen] all12 cap 3: 9 graphs; second generator classes per edge number: MATCH; orbit sums = C(66,e) for all e <= 3: True
+  S: e in [63,66] from complements of all graphs with <= 3 edges: lines read 9, graphs used 9, distinct keys 1
+  U: e in [2,4] from full list: lines read 11, graphs used 5, distinct keys 13
+RESULT BAND(13,3): profiles=1 demands=13 max total e(S)+e(U)+|T| over compatible pairs = -1 ; target 71 ; pairs reaching target: 0 => PROVED
+BAND(13,4): |S|=12 |U|=5 target 72 flag 1; surviving e(S) in 61-66, e(U) in 3-6
+  [gen] all12 cap 5: 46 graphs; second generator classes per edge number: MATCH; orbit sums = C(66,e) for all e <= 5: True
+  S: e in [61,66] from complements of all graphs with <= 5 edges: lines read 46, graphs used 46, distinct keys 1
+  U: e in [3,6] from full list: lines read 34, graphs used 15, distinct keys 55
+RESULT BAND(13,4): profiles=1 demands=55 max total e(S)+e(U)+|T| over compatible pairs = -1 ; target 72 ; pairs reaching target: 0 => PROVED
+BAND(13,5): |S|=12 |U|=6 target 73 flag 1; surviving e(S) in 60-66, e(U) in 3-7
+  [gen] all12 cap 6: 114 graphs; second generator classes per edge number: MATCH; orbit sums = C(66,e) for all e <= 6: True
+  S: e in [60,66] from complements of all graphs with <= 6 edges: lines read 114, graphs used 114, distinct keys 1
+  U: e in [3,7] from full list: lines read 156, graphs used 48, distinct keys 233
+RESULT BAND(13,5): profiles=1 demands=233 max total e(S)+e(U)+|T| over compatible pairs = -1 ; target 73 ; pairs reaching target: 0 => PROVED
+BAND(13,6): |S|=12 |U|=7 target 74 flag 1; surviving e(S) in 58-66, e(U) in 4-9
+  [gen] all12 cap 8: 774 graphs; second generator classes per edge number: MATCH; orbit sums = C(66,e) for all e <= 8: True
+  S: e in [58,66] from complements of all graphs with <= 8 edges: lines read 774, graphs used 774, distinct keys 1
+  U: e in [4,9] from full list: lines read 1044, graphs used 251, distinct keys 1175
+RESULT BAND(13,6): profiles=1 demands=1175 max total e(S)+e(U)+|T| over compatible pairs = -1 ; target 74 ; pairs reaching target: 0 => PROVED
+BAND(13,7): |S|=12 |U|=8 target 75 flag 1; surviving e(S) in 56-66, e(U) in 4-11
+  [gen] all12 cap 10: 6370 graphs; second generator classes per edge number: MATCH; orbit sums = C(66,e) for all e <= 10: True
+  S: e in [56,66] from complements of all graphs with <= 10 edges: lines read 6370, graphs used 6369, distinct keys 3
+  U: e in [4,11] from full list: lines read 12346, graphs used 1811, distinct keys 5118
+RESULT BAND(13,7): profiles=3 demands=5118 max total e(S)+e(U)+|T| over compatible pairs = -1 ; target 75 ; pairs reaching target: 0 => PROVED
+BAND(13,8): |S|=12 |U|=9 target 76 flag 1; surviving e(S) in 54-66, e(U) in 5-13
+  [gen] all12 cap 12: 58376 graphs; second generator classes per edge number: MATCH; orbit sums = C(66,e) for all e <= 12: True
+  S: e in [54,66] from complements of all graphs with <= 12 edges: lines read 58376, graphs used 58366, distinct keys 3
+  U: e in [5,13] from full list: lines read 274668, graphs used 17026, distinct keys 20717
+RESULT BAND(13,8): profiles=3 demands=20717 max total e(S)+e(U)+|T| over compatible pairs = -1 ; target 76 ; pairs reaching target: 0 => PROVED
+BAND(13,9): |S|=12 |U|=10 target 77 flag 1; surviving e(S) in 51-66, e(U) in 5-16
+  [gen] all12 cap 15: 1581347 graphs; second generator classes per edge number: MATCH; orbit sums = C(66,e) for all e <= 15: True
+  S: e in [51,66] from complements of all graphs with <= 15 edges: lines read 1581347, graphs used 1581160, distinct keys 3
+  U: e in [5,16] from full list: lines read 12005168, graphs used 423188, distinct keys 80076
+  ARGMAX prof=3fffffc8 eS=56 S=ffc0000000000000,0 dem=20 val=11 U=50a2944000,0 T=3
+RESULT BAND(13,9): profiles=3 demands=80076 max total e(S)+e(U)+|T| over compatible pairs = 67 ; target 77 ; pairs reaching target: 0 => PROVED
+BDRY(13): |S|=12 |U|=11 target 79 flag 2; surviving e(S) in 13-20,50-66, e(U) in 11-18,48-55
+  [gen] f412 cap 20: 152042 graphs; second generator classes per edge number: MATCH
+  S: e in [13,20] from F_4-free (partner has >= 48 > ex*(11,9) = 31 edges): lines read 152042, graphs used 22840, distinct keys 1100
+  [gen] all12 cap 16: 4492433 graphs; second generator classes per edge number: MATCH; orbit sums = C(66,e) for all e <= 16: True
+  S: e in [50,66] from complements of all graphs with <= 16 edges: lines read 4492433, graphs used 4491905, distinct keys 3
+  [gen] f411 cap 18: 25181 graphs; second generator classes per edge number: MATCH
+  U: e in [11,18] from F_4-free (partner has >= 50 > ex*(12,9) = 32 edges): lines read 25181, graphs used 3162, distinct keys 31857
+  [gen] all11 cap 7: 285 graphs; second generator classes per edge number: MATCH; orbit sums = C(55,e) for all e <= 7: True
+  U: e in [48,55] from complements of all graphs with <= 7 edges: lines read 285, graphs used 285, distinct keys 58
+  ARGMAX prof=3ffffff8 eS=66 S=0,0 dem=1 val=12 U=6050a2944000,0 T=1
+RESULT BDRY(13): profiles=1103 demands=31915 max total e(S)+e(U)+|T| over compatible pairs = 78 ; target 79 ; pairs reaching target: 0 => PROVED

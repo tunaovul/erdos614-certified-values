@@ -1,0 +1,81 @@
+BAND(15,1): |S|=14 |U|=2 target 94 flag 1; surviving e(S) in 91-91, e(U) in 1-1
+  U: e in [1,1] from full list: lines read 2, graphs used 1, distinct keys 1
+  [gen] all14 cap 0: 1 graphs; second generator: SKIPPED
+  S: e in [91,91] from complements of all graphs with <= 0 edges: lines read 1, graphs used 1, distinct keys 1
+RESULT BAND(15,1): profiles=1 demands=1 max total e(S)+e(U)+|T| over compatible pairs = -1 ; target 94 ; pairs reaching target: 0 => PROVED
+BAND(15,2): |S|=14 |U|=3 target 95 flag 1; surviving e(S) in 90-91, e(U) in 2-2
+  U: e in [2,2] from full list: lines read 4, graphs used 1, distinct keys 2
+  [gen] all14 cap 1: 2 graphs; second generator: SKIPPED
+  S: e in [90,91] from complements of all graphs with <= 1 edges: lines read 2, graphs used 2, distinct keys 1
+RESULT BAND(15,2): profiles=1 demands=2 max total e(S)+e(U)+|T| over compatible pairs = -1 ; target 95 ; pairs reaching target: 0 => PROVED
+BAND(15,3): |S|=14 |U|=4 target 96 flag 1; surviving e(S) in 88-91, e(U) in 2-4
+  U: e in [2,4] from full list: lines read 11, graphs used 5, distinct keys 13
+  V-pruning: S interval [88,91] -> [89,91] (P0=49249248, Vmax=7)
+  [gen] all14 cap 2: 4 graphs; second generator: SKIPPED
+  S: e in [89,91] from complements of all graphs with <= 2 edges: lines read 4, graphs used 4, distinct keys 1
+RESULT BAND(15,3): profiles=1 demands=13 max total e(S)+e(U)+|T| over compatible pairs = -1 ; target 96 ; pairs reaching target: 0 => PROVED
+BAND(15,4): |S|=14 |U|=5 target 97 flag 1; surviving e(S) in 86-91, e(U) in 3-6
+  U: e in [3,6] from full list: lines read 34, graphs used 15, distinct keys 55
+  V-pruning: S interval [86,91] -> [88,91] (P0=49249248, Vmax=9)
+  [gen] all14 cap 3: 9 graphs; second generator: SKIPPED
+  S: e in [88,91] from complements of all graphs with <= 3 edges: lines read 9, graphs used 9, distinct keys 1
+RESULT BAND(15,4): profiles=1 demands=55 max total e(S)+e(U)+|T| over compatible pairs = -1 ; target 97 ; pairs reaching target: 0 => PROVED
+BAND(15,5): |S|=14 |U|=6 target 98 flag 1; surviving e(S) in 85-91, e(U) in 3-7
+  U: e in [3,7] from full list: lines read 156, graphs used 48, distinct keys 233
+  V-pruning: S interval [85,91] -> [87,91] (P0=49249248, Vmax=11)
+  [gen] all14 cap 4: 20 graphs; second generator: SKIPPED
+  S: e in [87,91] from complements of all graphs with <= 4 edges: lines read 20, graphs used 20, distinct keys 1
+RESULT BAND(15,5): profiles=1 demands=233 max total e(S)+e(U)+|T| over compatible pairs = -1 ; target 98 ; pairs reaching target: 0 => PROVED
+BAND(15,6): |S|=14 |U|=7 target 99 flag 1; surviving e(S) in 83-91, e(U) in 4-9
+  U: e in [4,9] from full list: lines read 1044, graphs used 251, distinct keys 1175
+  V-pruning: S interval [83,91] -> [86,91] (P0=49249248, Vmax=13)
+  [gen] all14 cap 5: 46 graphs; second generator: SKIPPED
+  S: e in [86,91] from complements of all graphs with <= 5 edges: lines read 46, graphs used 46, distinct keys 1
+RESULT BAND(15,6): profiles=1 demands=1175 max total e(S)+e(U)+|T| over compatible pairs = -1 ; target 99 ; pairs reaching target: 0 => PROVED
+BAND(15,7): |S|=14 |U|=8 target 100 flag 1; surviving e(S) in 81-91, e(U) in 4-11
+  U: e in [4,11] from full list: lines read 12346, graphs used 1811, distinct keys 5118
+  V-pruning: S interval [81,91] -> [85,91] (P0=49249248, Vmax=15)
+  [gen] all14 cap 6: 114 graphs; second generator: SKIPPED
+  S: e in [85,91] from complements of all graphs with <= 6 edges: lines read 114, graphs used 114, distinct keys 1
+RESULT BAND(15,7): profiles=1 demands=5118 max total e(S)+e(U)+|T| over compatible pairs = -1 ; target 100 ; pairs reaching target: 0 => PROVED
+BAND(15,8): |S|=14 |U|=9 target 101 flag 1; surviving e(S) in 79-91, e(U) in 5-13
+  U: e in [5,13] from full list: lines read 274668, graphs used 17026, distinct keys 20717
+  V-pruning: S interval [79,91] -> [84,91] (P0=49249248, Vmax=17)
+  [gen] all14 cap 7: 291 graphs; second generator: SKIPPED
+  S: e in [84,91] from complements of all graphs with <= 7 edges: lines read 291, graphs used 291, distinct keys 1
+RESULT BAND(15,8): profiles=1 demands=20717 max total e(S)+e(U)+|T| over compatible pairs = -1 ; target 101 ; pairs reaching target: 0 => PROVED
+BAND(15,9): |S|=14 |U|=10 target 102 flag 1; surviving e(S) in 76-91, e(U) in 5-16
+  U: e in [5,16] from full list: lines read 12005168, graphs used 423188, distinct keys 80076
+  V-pruning: S interval [76,91] -> [83,91] (P0=49249248, Vmax=19)
+  [gen] all14 cap 8: 786 graphs; second generator: SKIPPED
+  S: e in [83,91] from complements of all graphs with <= 8 edges: lines read 786, graphs used 786, distinct keys 1
+RESULT BAND(15,9): profiles=1 demands=80076 max total e(S)+e(U)+|T| over compatible pairs = -1 ; target 102 ; pairs reaching target: 0 => PROVED
+BAND(15,10): |S|=14 |U|=11 target 103 flag 1; surviving e(S) in 74-91, e(U) in 6-18
+  [gen] f411 cap 18: 25181 graphs; second generator: SKIPPED
+  U: e in [6,18] from F_4-free (partner has >= 74 > ex*(14,11) = 49 edges): lines read 25181, graphs used 20112, distinct keys 90972
+  V-pruning: S interval [74,91] -> [82,91] (P0=49249248, Vmax=21)
+  [gen] all14 cap 9: 2250 graphs; second generator: SKIPPED
+  S: e in [82,91] from complements of all graphs with <= 9 edges: lines read 2250, graphs used 2250, distinct keys 1
+RESULT BAND(15,10): profiles=1 demands=90972 max total e(S)+e(U)+|T| over compatible pairs = -1 ; target 103 ; pairs reaching target: 0 => PROVED
+BAND(15,11): |S|=14 |U|=12 target 104 flag 1; surviving e(S) in 72-91, e(U) in 6-20
+  [gen] f412 cap 20: 152042 graphs; second generator: SKIPPED
+  U: e in [6,20] from F_4-free (partner has >= 72 > ex*(14,11) = 49 edges): lines read 152042, graphs used 126861, distinct keys 318254
+  V-pruning: S interval [72,91] -> [81,91] (P0=49249248, Vmax=23)
+  [gen] all14 cap 10: 6791 graphs; second generator: SKIPPED
+  S: e in [81,91] from complements of all graphs with <= 10 edges: lines read 6791, graphs used 6791, distinct keys 1
+RESULT BAND(15,11): profiles=1 demands=318254 max total e(S)+e(U)+|T| over compatible pairs = -1 ; target 104 ; pairs reaching target: 0 => PROVED
+BDRY(15): |S|=14 |U|=13 target 106 flag 2; surviving e(S) in 15-24,71-91, e(U) in 13-22,69-78
+  [gen] f413 cap 22: 1116362 graphs; second generator: SKIPPED
+  U: e in [13,22] from F_4-free (partner has >= 71 > ex*(14,11) = 49 edges): lines read 1116362, graphs used 200098, distinct keys 365982
+  [gen] all13 cap 9: 2228 graphs; second generator: SKIPPED
+  U: e in [69,78] from complements of all graphs with <= 9 edges: lines read 2228, graphs used 2228, distinct keys 104
+  V-pruning: S interval [71,91] -> [80,91] (P0=49249248, Vmax=26)
+  [gen] f414 cap 24: 9899022 graphs; second generator: SKIPPED
+  S: e in [15,24] from F_4-free (partner has >= 69 > ex*(13,11) = 48 edges): lines read 9899022, graphs used 2093190, distinct keys 7059
+  [gen] all14 cap 11: 21566 graphs; second generator: SKIPPED
+  S: e in [80,91] from complements of all graphs with <= 11 edges: lines read 21566, graphs used 21566, distinct keys 1
+  ARGMAX prof=ffffffff8 eS=91 S=0,0 dem=1 val=14 U=28141428a100000,c T=1
+RESULT BDRY(15): profiles=7060 demands=366086 max total e(S)+e(U)+|T| over compatible pairs = 105 ; target 106 ; pairs reaching target: 0 => PROVED
+real 365.25
+user 363.45
+sys 1.11

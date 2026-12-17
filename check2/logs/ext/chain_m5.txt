@@ -1,0 +1,20 @@
+m=5 n=5 ex*=7 (0.0s)
+m=5 n=6 ex*=8 (0.0s)
+m=5 n=7 ex*=10 (0.0s)
+m=5 n=8 ex*=13 (0.0s)
+m=5 n=9 ex*=14 (0.0s)
+m=5 n=10 ex*=16 (0.0s)
+m=5 n=11 ex*=18 (0.0s)
+m=5 n=12 ex*=21 (0.0s)
+m=5 n=13 ex*=24 (0.0s)
+m=5 n=14 ex*=28 (0.0s)
+m=5 n=15 ex*=29 (0.0s)
+m=5 n=16 ex*=32 (0.1s)
+m=5 n=17 ex*=35 (0.1s)
+m=5 n=18 ex*=39 (1.1s)
+m=5 n=19 ex*=42 (1.3s)
+m=5 n=20 ex*=46 (6.2s)
+Traceback (most recent call last):
+  File "check2/chain2.py", line 14, in <module>
+    res = [l for l in out.splitlines() if l.startswith('RESULT')][0]
+IndexError: list index out of range

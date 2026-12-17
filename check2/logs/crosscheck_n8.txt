@@ -1,0 +1,6 @@
+n=8 m=3 AGREE (4682270 labelled graphs, max e 16)
+n=8 m=4 AGREE (4599908 labelled graphs, max e 11)
+n=8 m=5 AGREE (6370712 labelled graphs, max e 13)
+n=8 m=6 AGREE (11523125 labelled graphs, max e 13)
+n=8 m=7 AGREE (31763503 labelled graphs, max e 17)
+n=8 m=8 AGREE (98929588 labelled graphs, max e 22)

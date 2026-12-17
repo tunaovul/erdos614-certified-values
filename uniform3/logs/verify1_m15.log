@@ -1,0 +1,13 @@
+uniform3/certs/H_n16_m15_e93.txt: n=16 k=13 e(H)=93 e(G)=27 -> OK: f(16,13) <= 27
+uniform3/certs/H_n17_m15_e94.txt: n=17 k=13 e(H)=94 e(G)=42 -> OK: f(17,13) <= 42
+uniform3/certs/H_n18_m15_e95.txt: n=18 k=13 e(H)=95 e(G)=58 -> OK: f(18,13) <= 58
+uniform3/certs/H_n19_m15_e96.txt: n=19 k=13 e(H)=96 e(G)=75 -> OK: f(19,13) <= 75
+uniform3/certs/H_n20_m15_e97.txt: n=20 k=13 e(H)=97 e(G)=93 -> OK: f(20,13) <= 93
+uniform3/certs/H_n21_m15_e98.txt: n=21 k=13 e(H)=98 e(G)=112 -> OK: f(21,13) <= 112
+uniform3/certs/H_n22_m15_e99.txt: n=22 k=13 e(H)=99 e(G)=132 -> OK: f(22,13) <= 132
+uniform3/certs/H_n23_m15_e100.txt: n=23 k=13 e(H)=100 e(G)=153 -> OK: f(23,13) <= 153
+uniform3/certs/H_n24_m15_e101.txt: n=24 k=13 e(H)=101 e(G)=175 -> OK: f(24,13) <= 175
+uniform3/certs/H_n25_m15_e102.txt: n=25 k=13 e(H)=102 e(G)=198 -> OK: f(25,13) <= 198
+uniform3/certs/H_n26_m15_e103.txt: n=26 k=13 e(H)=103 e(G)=222 -> OK: f(26,13) <= 222
+uniform3/certs/H_n27_m15_e105.txt: n=27 k=13 e(H)=105 e(G)=246 -> OK: f(27,13) <= 246
+python3 exact/verify.py uniform3/certs/H_n*_m15_*.txt  516.45s user 0.47s system 99% cpu 8:37.23 total

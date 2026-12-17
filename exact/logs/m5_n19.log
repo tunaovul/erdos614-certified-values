@@ -1,0 +1,43 @@
+# exact n=19 m=5 E>=40 ; assumed upper bounds U_j (j=1..18): 0 1 3 6 7 8 10 13 14 16 18 21 24 28 29 32 35 39
+# level 1 feasible edge window [0,0]
+# level 2 feasible edge window [1,1]
+# level 3 feasible edge window [2,3]
+# level 4 feasible edge window [3,6]
+# level 5 feasible edge window [4,7]
+# level 6 feasible edge window [5,8]
+# level 7 feasible edge window [7,10]
+# level 8 feasible edge window [9,13]
+# level 9 feasible edge window [11,14]
+# level 10 feasible edge window [13,16]
+# level 11 feasible edge window [15,18]
+# level 12 feasible edge window [17,21]
+# level 13 feasible edge window [20,24]
+# level 14 feasible edge window [23,28]
+# level 15 feasible edge window [26,29]
+# level 16 feasible edge window [29,32]
+# level 17 feasible edge window [32,35]
+# level 18 feasible edge window [36,39]
+# level 19 feasible edge window [40,-1]
+# level 1 -> 2 : parents=1 candidates=1 Ffree=1 distinct=1 ; by edges: 1:1 ; t=0.0s
+# level 2 -> 3 : parents=1 candidates=3 Ffree=3 distinct=2 ; by edges: 2:1 3:1 ; t=0.0s
+# level 3 -> 4 : parents=2 candidates=12 Ffree=12 distinct=7 ; by edges: 3:3 4:2 5:1 6:1 ; t=0.0s
+# level 4 -> 5 : parents=7 candidates=29 Ffree=29 distinct=15 ; by edges: 4:6 5:5 6:3 7:1 ; t=0.0s
+# level 5 -> 6 : parents=15 candidates=71 Ffree=71 distinct=41 ; by edges: 5:9 6:17 7:12 8:3 ; t=0.0s
+# level 6 -> 7 : parents=41 candidates=239 Ffree=239 distinct=87 ; by edges: 7:34 8:37 9:14 10:2 ; t=0.0s
+# level 7 -> 8 : parents=87 candidates=555 Ffree=555 distinct=223 ; by edges: 9:125 10:73 11:19 12:5 13:1 ; t=0.0s
+# level 8 -> 9 : parents=223 candidates=1466 Ffree=1466 distinct=502 ; by edges: 11:324 12:141 13:33 14:4 ; t=0.0s
+# level 9 -> 10 : parents=502 candidates=3738 Ffree=3738 distinct=1397 ; by edges: 13:969 14:356 15:66 16:6 ; t=0.0s
+# level 10 -> 11 : parents=1397 candidates=12877 Ffree=12876 distinct=4175 ; by edges: 15:3167 16:885 17:115 18:8 ; t=0.0s
+# level 11 -> 12 : parents=4175 candidates=35673 Ffree=35655 distinct=8364 ; by edges: 17:5169 18:2808 19:355 20:30 21:2 ; t=0.1s
+# level 12 -> 13 : parents=8364 candidates=36273 Ffree=36207 distinct=9766 ; by edges: 20:8247 21:1415 22:99 23:4 24:1 ; t=0.1s
+# level 13 -> 14 : parents=9766 candidates=26162 Ffree=25614 distinct=9608 ; by edges: 23:8530 24:990 25:80 26:6 27:1 28:1 ; t=0.2s
+# level 14 -> 15 : parents=9608 candidates=39020 Ffree=37127 distinct=12538 ; by edges: 26:11381 27:1089 28:64 29:4 ; t=0.3s
+# level 15 -> 16 : parents=12538 candidates=93635 Ffree=87768 distinct=26420 ; by edges: 29:24238 30:2057 31:117 32:8 ; t=0.6s
+# level 16 -> 17 : parents=26420 candidates=221143 Ffree=206331 distinct=34210 ; by edges: 32:29666 33:4397 34:145 35:2 ; t=1.2s
+# level 17 -> 18 : parents=34210 candidates=46944 Ffree=44711 distinct=12884 ; by edges: 36:12344 37:524 38:14 39:2 ; t=2.0s
+WITNESS n=19 m=5 edges=40 : 0-14 0-15 0-16 0-18 1-9 1-13 1-15 1-16 2-9 2-11 2-12 2-14 2-18 3-8 3-12 3-13 3-14 4-8 4-11 4-13 4-16 4-18 5-7 5-12 5-13 5-15 5-18 6-7 6-9 6-11 6-16 7-10 7-17 8-10 8-17 9-17 10-11 10-12 14-17 15-17
+WITNESS n=19 m=5 edges=41 : 0-3 0-13 0-15 0-17 0-18 1-2 1-12 1-14 1-16 2-11 2-15 2-17 3-10 3-14 3-16 4-7 4-9 4-13 4-15 5-6 5-8 5-12 5-14 6-7 6-13 6-17 7-12 7-16 8-9 8-11 8-17 8-18 9-10 9-16 10-11 10-15 11-14 12-15 12-18 13-14 16-17
+WITNESS n=19 m=5 edges=42 : 0-10 0-11 0-16 0-17 0-18 1-8 1-9 1-16 1-17 2-7 2-11 2-15 2-17 3-6 3-10 3-15 3-16 4-7 4-9 4-15 4-16 4-18 5-6 5-8 5-15 5-17 5-18 6-13 6-14 7-13 7-14 8-12 8-14 9-12 9-13 10-12 10-13 11-12 11-14 12-15 13-17 14-16
+# level 18 -> 19 : parents=12884 candidates=4794 Ffree=4607 ; t=2.4s
+RESULT n=19 m=5 E=40 : FOUND max_edges=42 ; labelled-extension counts: 40:4479 41:124 42:4
+# total time 2.4s

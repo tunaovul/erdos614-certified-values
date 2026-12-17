@@ -1,0 +1,8 @@
+mode S m=11 n=10 comp=0 flag=0 ranges=0-45: lines read 12005168, graphs used 9808968, distinct keys 733
+BAND(11,3) unpruned: 27
+BAND(11,4) unpruned: 27
+BAND(11,5) unpruned: 33
+BAND(11,6) unpruned: 39
+BAND(11,7) unpruned: 46
+BDRY(11) unpruned: 55
+bash m11.sh > m11_unpruned.txt 2>&1  77.61s user 0.29s system 99% cpu 1:18.15 total

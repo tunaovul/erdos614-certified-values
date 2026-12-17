@@ -1,0 +1,29 @@
+# exact n=13 m=11 E>=48 ; assumed upper bounds U_j (j=1..12): 0 1 3 6 10 15 21 28 36 45 46 47
+# level 1 feasible edge window [0,0]
+# level 2 feasible edge window [1,1]
+# level 3 feasible edge window [3,3]
+# level 4 feasible edge window [5,6]
+# level 5 feasible edge window [8,10]
+# level 6 feasible edge window [11,15]
+# level 7 feasible edge window [15,21]
+# level 8 feasible edge window [19,28]
+# level 9 feasible edge window [24,36]
+# level 10 feasible edge window [29,45]
+# level 11 feasible edge window [35,46]
+# level 12 feasible edge window [41,47]
+# level 13 feasible edge window [48,-1]
+# level 1 -> 2 : parents=1 candidates=1 Ffree=1 distinct=1 ; by edges: 1:1 ; t=0.0s
+# level 2 -> 3 : parents=1 candidates=1 Ffree=1 distinct=1 ; by edges: 3:1 ; t=0.0s
+# level 3 -> 4 : parents=1 candidates=4 Ffree=4 distinct=2 ; by edges: 5:1 6:1 ; t=0.0s
+# level 4 -> 5 : parents=2 candidates=13 Ffree=13 distinct=4 ; by edges: 8:2 9:1 10:1 ; t=0.0s
+# level 5 -> 6 : parents=4 candidates=56 Ffree=56 distinct=14 ; by edges: 11:5 12:5 13:2 14:1 15:1 ; t=0.0s
+# level 6 -> 7 : parents=14 candidates=306 Ffree=306 distinct=65 ; by edges: 15:29 16:17 17:10 18:5 19:2 20:1 21:1 ; t=0.0s
+# level 7 -> 8 : parents=65 candidates=2399 Ffree=2399 distinct=481 ; by edges: 19:94 20:188 21:103 22:52 23:24 24:11 25:5 26:2 27:1 28:1 ; t=0.0s
+# level 8 -> 9 : parents=481 candidates=31346 Ffree=31346 distinct=7499 ; by edges: 24:2723 25:1917 26:1537 27:737 28:333 29:144 30:63 31:25 32:11 33:5 34:2 35:1 36:1 ; t=0.0s
+# level 9 -> 10 : parents=7499 candidates=753611 Ffree=753611 distinct=226669 ; by edges: 29:19221 30:95827 31:55762 32:29199 33:15464 34:6657 35:2735 36:1100 37:427 38:165 39:66 40:26 41:11 42:5 43:2 44:1 45:1 ; t=0.4s
+# level 10 -> 11 : parents=226669 candidates=91 Ffree=91 distinct=23 ; by edges: 43:14 44:5 45:3 46:1 ; t=0.4s
+# level 11 -> 12 : parents=23 candidates=34 Ffree=34 distinct=11 ; by edges: 46:8 47:3 ; t=0.4s
+WITNESS n=13 m=11 edges=48 : 0-1 0-12 1-11 2-3 2-4 2-5 2-6 2-7 2-8 2-9 2-10 2-11 3-4 3-5 3-6 3-7 3-8 3-9 3-10 3-11 4-5 4-6 4-7 4-8 4-9 4-10 4-11 5-6 5-7 5-8 5-9 5-10 5-11 6-7 6-8 6-9 6-10 6-11 7-8 7-9 7-10 7-11 8-9 8-10 8-11 9-10 9-11 10-11
+# level 12 -> 13 : parents=11 candidates=36 Ffree=36 ; t=0.4s
+RESULT n=13 m=11 E=48 : FOUND max_edges=48 ; labelled-extension counts: 48:36
+# total time 0.4s

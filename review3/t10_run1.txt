@@ -1,0 +1,20 @@
+{'samples': 500, 'l10_viol': 0, 'r1_viol': 0, 'r2_viol': 0, 'r3_viol': 0, 'blobS_mis': 0, 'blobU_mis': 0, 'withS': 500}
+(6, 7) best total (e,eS,eU,|T|) (12, 10, 1, 1) ex* 12
+(6, 8) best total (e,eS,eU,|T|) (13, 10, 1, 2) ex* 13
+(6, 9) best total (e,eS,eU,|T|) (15, 10, 3, 2) ex* 15
+(7, 8) best total (e,eS,eU,|T|) (17, 15, 1, 1) ex* 17
+(7, 9) best total (e,eS,eU,|T|) (18, 15, 2, 1) ex* 18
+(7, 10) best total (e,eS,eU,|T|) (19, 15, 2, 2) ex* 19
+(7, 11) best total (e,eS,eU,|T|) (20, 15, 3, 2) ex* 21
+(8, 9) best total (e,eS,eU,|T|) (23, 21, 1, 1) ex* 23
+(8, 10) best total (e,eS,eU,|T|) (24, 21, 2, 1) ex* 24
+(8, 11) best total (e,eS,eU,|T|) (25, 21, 2, 2) ex* 25
+(8, 12) best total (e,eS,eU,|T|) (26, 21, 3, 2) ex* 26
+(8, 13) best total (e,eS,eU,|T|) (27, 21, 4, 2) ex* 28
+(9, 10) best total (e,eS,eU,|T|) (30, 28, 1, 1) ex* 30
+(9, 11) best total (e,eS,eU,|T|) (31, 28, 2, 1) ex* 31
+(9, 12) best total (e,eS,eU,|T|) (32, 28, 2, 2) ex* 32
+(9, 13) best total (e,eS,eU,|T|) (33, 28, 2, 3) ex* 33
+(9, 14) best total (e,eS,eU,|T|) (34, 28, 4, 2) ex* 34
+(9, 15) best total (e,eS,eU,|T|) (35, 28, 5, 2) ex* 36
+python3 t10.py 7 60 > t10_run1.txt 2>&1  4.55s user 1.44s system 93% cpu 6.408 total

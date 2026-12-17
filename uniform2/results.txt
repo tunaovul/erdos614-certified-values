@@ -1,0 +1,28 @@
+# level 9 -> 10 : parents=274668 candidates=23650063 Ffree=23650063 distinct=12005168 ; ; t=14.3s
+== m=10 (regression; known true)
+mode S m=10 n=9 flag=0: graphs used 197867, distinct profiles 287
+mode U m=10 n=7 flag=1: graphs used 888, distinct profiles 1200
+mode U m=10 n=8 flag=2: graphs used 7459, distinct profiles 2096
+BAND(10,6): RESULT max total e(S)+e(U)+|T| over compatible (profile,demand) = 37 ; target 44 ; demands reaching target: 0
+BDRY(10): RESULT max total e(S)+e(U)+|T| over compatible (profile,demand) = 45 ; target 46 ; demands reaching target: 0
+== m=11 (k=9, new)
+mode S m=11 n=10 flag=0: graphs used 9808968, distinct profiles 733
+mode U m=11 n=8 flag=1: graphs used 11302, distinct profiles 5138
+mode U m=11 n=9 flag=2: graphs used 197867, distinct profiles 8410
+BAND(11,7): RESULT max total e(S)+e(U)+|T| over compatible (profile,demand) = 46 ; target 54 ; demands reaching target: 0
+BDRY(11): RESULT max total e(S)+e(U)+|T| over compatible (profile,demand) = 55 ; target 56 ; demands reaching target: 0
+== C tables vs pure Python
+S-table python entries 37 C entries 37 IDENTICAL
+U-table python entries 57 C entries 57 IDENTICAL
+S-table python entries 37 C entries 37 IDENTICAL
+U-table python entries 114 C entries 114 IDENTICAL
+S-table python entries 17 C entries 17 IDENTICAL
+U-table python entries 74 C entries 74 IDENTICAL
+S-table python entries 37 C entries 37 IDENTICAL
+U-table python entries 275 C entries 275 IDENTICAL
+== soundness on real F_m-free graphs
+soundcheck m=6 n in [7,10] stride 3: graphs 4379, (H,S) pairs 3121, violations 0
+soundcheck m=7 n in [9,11] stride 40: graphs 2576, (H,S) pairs 1938, violations 0
+soundcheck m=8 n in [10,11] stride 150: graphs 2584, (H,S) pairs 2005, violations 0
+uniform2/certs/H_n18_m11_e53.txt: n=18 k=9 e(H)=53 e(G)=100 -> OK: f(18,9) <= 100
+uniform2/certs/H_n19_m11_e55.txt: n=19 k=9 e(H)=55 e(G)=116 -> OK: f(19,9) <= 116

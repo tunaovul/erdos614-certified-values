@@ -1,0 +1,3 @@
+n=8 m=6 AGREE: 11523125 labelled F_m-free graphs, max edges 13, unlabelled 860
+n=8 m=5 AGREE: 6370712 labelled F_m-free graphs, max edges 13, unlabelled 563
+n=8 m=8 AGREE: 98929588 labelled F_m-free graphs, max edges 22, unlabelled 4887

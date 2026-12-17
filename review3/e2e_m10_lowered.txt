@@ -1,0 +1,17 @@
+BAND(10,1): |S|=9 |U|=2 target 39 flag 1; surviving e(S) in 36-36, e(U) in 1-1
+RESULT BAND(10,1): profiles=1 demands=1 max total e(S)+e(U)+|T| over compatible pairs = -1 ; target 39 ; pairs reaching target: 0 => PROVED
+BAND(10,2): |S|=9 |U|=3 target 40 flag 1; surviving e(S) in 35-36, e(U) in 2-2
+RESULT BAND(10,2): profiles=1 demands=2 max total e(S)+e(U)+|T| over compatible pairs = -1 ; target 40 ; pairs reaching target: 0 => PROVED
+BAND(10,3): |S|=9 |U|=4 target 22 flag 1; surviving e(S) in 12-36, e(U) in 2-6
+RESULT BAND(10,3): profiles=167 demands=17 max total e(S)+e(U)+|T| over compatible pairs = 22 ; target 22 ; pairs reaching target: 3 => NOT PROVED
+BAND(10,4): |S|=9 |U|=5 target 26 flag 1; surviving e(S) in 11-36, e(U) in 3-10
+RESULT BAND(10,4): profiles=268 demands=57 max total e(S)+e(U)+|T| over compatible pairs = 26 ; target 26 ; pairs reaching target: 1 => NOT PROVED
+BAND(10,5): |S|=9 |U|=6 target 31 flag 1; surviving e(S) in 10-14,18-36, e(U) in 3-7,11-15
+  V-pruning: S interval [18,36] -> [19,36] (P0=1240, Vmax=12)
+RESULT BAND(10,5): profiles=285 demands=249 max total e(S)+e(U)+|T| over compatible pairs = 31 ; target 31 ; pairs reaching target: 3 => NOT PROVED
+BAND(10,6): |S|=9 |U|=7 target 37 flag 1; surviving e(S) in 9-13,21-36, e(U) in 4-9,17-21
+  V-pruning: S interval [21,36] -> [24,36] (P0=9248, Vmax=13)
+RESULT BAND(10,6): profiles=281 demands=1175 max total e(S)+e(U)+|T| over compatible pairs = 37 ; target 37 ; pairs reaching target: 3 => NOT PROVED
+BDRY(10): |S|=9 |U|=8 target 45 flag 2; surviving e(S) in 9-13,26-36, e(U) in 8-11,24-28
+  V-pruning: S interval [26,36] -> [29,36] (P0=9248, Vmax=16)
+RESULT BDRY(10): profiles=281 demands=2078 max total e(S)+e(U)+|T| over compatible pairs = 45 ; target 45 ; pairs reaching target: 2 => NOT PROVED

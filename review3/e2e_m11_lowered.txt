@@ -1,0 +1,24 @@
+BAND(11,1): |S|=10 |U|=2 target 48 flag 1; surviving e(S) in 45-45, e(U) in 1-1
+RESULT BAND(11,1): profiles=1 demands=1 max total e(S)+e(U)+|T| over compatible pairs = -1 ; target 48 ; pairs reaching target: 0 => PROVED
+BAND(11,2): |S|=10 |U|=3 target 49 flag 1; surviving e(S) in 44-45, e(U) in 2-2
+RESULT BAND(11,2): profiles=1 demands=2 max total e(S)+e(U)+|T| over compatible pairs = -1 ; target 49 ; pairs reaching target: 0 => PROVED
+BAND(11,3): |S|=10 |U|=4 target 27 flag 1; surviving e(S) in 17-45, e(U) in 2-6
+RESULT BAND(11,3): profiles=50 demands=17 max total e(S)+e(U)+|T| over compatible pairs = 27 ; target 27 ; pairs reaching target: 1 => NOT PROVED
+BAND(11,4): |S|=10 |U|=5 target 27 flag 1; surviving e(S) in 12-45, e(U) in 3-10
+RESULT BAND(11,4): profiles=709 demands=57 max total e(S)+e(U)+|T| over compatible pairs = 27 ; target 27 ; pairs reaching target: 1 => NOT PROVED
+BAND(11,5): |S|=10 |U|=6 target 33 flag 1; surviving e(S) in 12-17,19-45, e(U) in 3-8,10-15
+RESULT BAND(11,5): profiles=709 demands=274 max total e(S)+e(U)+|T| over compatible pairs = 33 ; target 33 ; pairs reaching target: 1 => NOT PROVED
+BAND(11,6): |S|=10 |U|=7 target 39 flag 1; surviving e(S) in 11-16,23-45, e(U) in 4-9,16-21
+  V-pruning: S interval [23,45] -> [25,45] (P0=9240, Vmax=14)
+RESULT BAND(11,6): profiles=731 demands=1175 max total e(S)+e(U)+|T| over compatible pairs = 39 ; target 39 ; pairs reaching target: 3 => NOT PROVED
+BAND(11,7): |S|=10 |U|=8 target 46 flag 1; surviving e(S) in 10-16,27-45, e(U) in 4-11,22-28
+  V-pruning: S interval [27,45] -> [31,45] (P0=49248, Vmax=15)
+RESULT BAND(11,7): profiles=732 demands=5118 max total e(S)+e(U)+|T| over compatible pairs = 46 ; target 46 ; pairs reaching target: 3 => NOT PROVED
+BDRY(11): |S|=10 |U|=9 target 55 flag 2; surviving e(S) in 10-16,33-45, e(U) in 9-13,30-36
+  V-pruning: S interval [33,45] -> [37,45] (P0=49248, Vmax=18)
+RESULT BDRY(11): profiles=732 demands=8387 max total e(S)+e(U)+|T| over compatible pairs = 55 ; target 55 ; pairs reaching target: 2 => NOT PROVED
+OFF= python3 run_m_t.py 11 $PWD 2>&1  262.37s user 1.18s system 99% cpu 4:24.15 total
+grep -E "^RESULT|surviving|V-pruning"  0.08s user 0.26s system 0% cpu 4:24.15 total
+cut -c1-170  0.00s user 0.00s system 0% cpu 4:24.15 total
+
+[exited with code 0]

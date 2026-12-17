@@ -1,0 +1,28 @@
+# exact n=12 m=6 E>=19 ; assumed upper bounds U_j (j=1..11): 0 1 3 6 10 11 12 13 15 17 18
+# level 1 feasible edge window [0,0]
+# level 2 feasible edge window [1,1]
+# level 3 feasible edge window [2,3]
+# level 4 feasible edge window [3,6]
+# level 5 feasible edge window [4,10]
+# level 6 feasible edge window [6,11]
+# level 7 feasible edge window [8,12]
+# level 8 feasible edge window [10,13]
+# level 9 feasible edge window [12,15]
+# level 10 feasible edge window [14,17]
+# level 11 feasible edge window [16,18]
+# level 12 feasible edge window [19,-1]
+# level 1 -> 2 : parents=1 candidates=1 Ffree=1 distinct=1 ; by edges: 1:1 ; t=0.0s
+# level 2 -> 3 : parents=1 candidates=3 Ffree=3 distinct=2 ; by edges: 2:1 3:1 ; t=0.0s
+# level 3 -> 4 : parents=2 candidates=12 Ffree=12 distinct=7 ; by edges: 3:3 4:2 5:1 6:1 ; t=0.0s
+# level 4 -> 5 : parents=7 candidates=56 Ffree=56 distinct=24 ; by edges: 4:4 5:6 6:6 7:4 8:2 9:1 10:1 ; t=0.0s
+# level 5 -> 6 : parents=24 candidates=100 Ffree=100 distinct=55 ; by edges: 6:13 7:19 8:13 9:6 10:3 11:1 ; t=0.0s
+# level 6 -> 7 : parents=55 candidates=241 Ffree=241 distinct=135 ; by edges: 8:53 9:48 10:22 11:9 12:3 ; t=0.0s
+# level 7 -> 8 : parents=135 candidates=591 Ffree=591 distinct=239 ; by edges: 10:140 11:68 12:24 13:7 ; t=0.0s
+# level 8 -> 9 : parents=239 candidates=920 Ffree=920 distinct=348 ; by edges: 12:235 13:86 14:25 15:2 ; t=0.0s
+# level 9 -> 10 : parents=348 candidates=1339 Ffree=1339 distinct=438 ; by edges: 14:321 15:97 16:18 17:2 ; t=0.0s
+# level 10 -> 11 : parents=438 candidates=895 Ffree=895 distinct=230 ; by edges: 16:93 17:119 18:18 ; t=0.0s
+WITNESS n=12 m=6 edges=19 : 0-6 0-7 0-11 1-5 1-10 2-8 2-9 2-10 2-11 3-4 3-8 3-9 4-6 4-7 5-6 5-7 8-9 8-10 9-10
+WITNESS n=12 m=6 edges=20 : 0-4 0-5 0-11 1-4 1-5 2-3 2-10 3-4 3-5 6-7 6-8 6-9 6-10 6-11 7-8 7-9 7-10 8-9 8-10 9-10
+# level 11 -> 12 : parents=230 candidates=554 Ffree=554 ; t=0.0s
+RESULT n=12 m=6 E=19 : FOUND max_edges=20 ; labelled-extension counts: 19:510 20:44
+# total time 0.0s

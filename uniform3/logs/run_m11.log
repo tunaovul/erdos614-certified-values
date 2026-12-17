@@ -1,0 +1,44 @@
+BAND(11,1): |S|=10 |U|=2 target 48 flag 1; surviving e(S) in 45-45, e(U) in 1-1
+  U: e in [1,1] from full list: lines read 2, graphs used 1, distinct keys 1
+  S: e in [45,45] from full list: lines read 12005168, graphs used 1, distinct keys 1
+RESULT BAND(11,1): profiles=1 demands=1 max total e(S)+e(U)+|T| over compatible pairs = -1 ; target 48 ; pairs reaching target: 0 => PROVED
+BAND(11,2): |S|=10 |U|=3 target 49 flag 1; surviving e(S) in 44-45, e(U) in 2-2
+  U: e in [2,2] from full list: lines read 4, graphs used 1, distinct keys 2
+  S: e in [44,45] from full list: lines read 12005168, graphs used 2, distinct keys 1
+RESULT BAND(11,2): profiles=1 demands=2 max total e(S)+e(U)+|T| over compatible pairs = -1 ; target 49 ; pairs reaching target: 0 => PROVED
+BAND(11,3): |S|=10 |U|=4 target 50 flag 1; surviving e(S) in 42-45, e(U) in 2-4
+  U: e in [2,4] from full list: lines read 11, graphs used 5, distinct keys 13
+  V-pruning: S interval [42,45] -> [43,45] (P0=49248, Vmax=7)
+  S: e in [43,45] from full list: lines read 12005168, graphs used 4, distinct keys 1
+RESULT BAND(11,3): profiles=1 demands=13 max total e(S)+e(U)+|T| over compatible pairs = -1 ; target 50 ; pairs reaching target: 0 => PROVED
+BAND(11,4): |S|=10 |U|=5 target 51 flag 1; surviving e(S) in 40-45, e(U) in 3-6
+  U: e in [3,6] from full list: lines read 34, graphs used 15, distinct keys 55
+  V-pruning: S interval [40,45] -> [42,45] (P0=49248, Vmax=9)
+  S: e in [42,45] from full list: lines read 12005168, graphs used 9, distinct keys 1
+RESULT BAND(11,4): profiles=1 demands=55 max total e(S)+e(U)+|T| over compatible pairs = -1 ; target 51 ; pairs reaching target: 0 => PROVED
+BAND(11,5): |S|=10 |U|=6 target 52 flag 1; surviving e(S) in 39-45, e(U) in 3-7
+  U: e in [3,7] from full list: lines read 156, graphs used 48, distinct keys 233
+  V-pruning: S interval [39,45] -> [41,45] (P0=49248, Vmax=11)
+  S: e in [41,45] from full list: lines read 12005168, graphs used 20, distinct keys 1
+RESULT BAND(11,5): profiles=1 demands=233 max total e(S)+e(U)+|T| over compatible pairs = -1 ; target 52 ; pairs reaching target: 0 => PROVED
+BAND(11,6): |S|=10 |U|=7 target 53 flag 1; surviving e(S) in 37-45, e(U) in 4-9
+  U: e in [4,9] from full list: lines read 1044, graphs used 251, distinct keys 1175
+  V-pruning: S interval [37,45] -> [40,45] (P0=49248, Vmax=13)
+  S: e in [40,45] from full list: lines read 12005168, graphs used 46, distinct keys 1
+RESULT BAND(11,6): profiles=1 demands=1175 max total e(S)+e(U)+|T| over compatible pairs = -1 ; target 53 ; pairs reaching target: 0 => PROVED
+BAND(11,7): |S|=10 |U|=8 target 54 flag 1; surviving e(S) in 35-45, e(U) in 4-11
+  U: e in [4,11] from full list: lines read 12346, graphs used 1811, distinct keys 5118
+  V-pruning: S interval [35,45] -> [39,45] (P0=49248, Vmax=15)
+  S: e in [39,45] from full list: lines read 12005168, graphs used 112, distinct keys 1
+RESULT BAND(11,7): profiles=1 demands=5118 max total e(S)+e(U)+|T| over compatible pairs = -1 ; target 54 ; pairs reaching target: 0 => PROVED
+BDRY(11): |S|=10 |U|=9 target 56 flag 2; surviving e(S) in 11-16,34-45, e(U) in 9-13,31-36
+  U: e in [9,13] from full list: lines read 274668, graphs used 3226, distinct keys 8387
+  U: e in [31,36] from full list: lines read 274668, graphs used 45, distinct keys 30
+  V-pruning: S interval [34,45] -> [38,45] (P0=49248, Vmax=18)
+  S: e in [11,16] from full list: lines read 12005168, graphs used 118210, distinct keys 731
+  S: e in [38,45] from full list: lines read 12005168, graphs used 277, distinct keys 1
+  ARGMAX prof=fffff8 eS=45 S=1fffffffffff,0 dem=1 val=10 U=30a55200,0 T=1
+RESULT BDRY(11): profiles=731 demands=8387 max total e(S)+e(U)+|T| over compatible pairs = 55 ; target 56 ; pairs reaching target: 0 => PROVED
+real 33.80
+user 30.77
+sys 0.95
