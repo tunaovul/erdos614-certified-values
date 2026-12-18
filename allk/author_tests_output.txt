@@ -1,0 +1,35 @@
+Lemma A: 329446 dense graphs tested, 0 violations
+Lemma B exhaustive M = 4..7: 8186 graphs, 0 violations
+Lemma B random M = 8..11: 620 graphs, 0 violations
+Lemma C: 6819 (graph, l, type) instances satisfying the hypotheses, 0 violations
+Lemma C: 6759 (graph, l, type) instances satisfying the hypotheses, 0 violations
+all side conditions hold for every m in [10, 700]
+  band t=1: max F_m-free two-blob edges found 17, threshold 18
+  band t=2: max F_m-free two-blob edges found 18, threshold 19
+  band t=3: max F_m-free two-blob edges found 19, threshold 20
+  bdry t=4: max F_m-free two-blob edges found 21, threshold 22
+two-blob m=7: 288 greedy-maximal F_m-free configurations, 0 at/above the threshold
+  band t=1: max F_m-free two-blob edges found 23, threshold 24
+  band t=2: max F_m-free two-blob edges found 24, threshold 25
+  band t=3: max F_m-free two-blob edges found 25, threshold 26
+  band t=4: max F_m-free two-blob edges found 26, threshold 27
+  bdry t=5: max F_m-free two-blob edges found 28, threshold 29
+two-blob m=8: 275 greedy-maximal F_m-free configurations, 0 at/above the threshold
+  band t=1: max F_m-free two-blob edges found 30, threshold 31
+  band t=2: max F_m-free two-blob edges found 31, threshold 32
+  band t=3: max F_m-free two-blob edges found 32, threshold 33
+  band t=4: max F_m-free two-blob edges found 33, threshold 34
+  band t=5: max F_m-free two-blob edges found 34, threshold 35
+  bdry t=6: max F_m-free two-blob edges found 36, threshold 37
+two-blob m=9: 138 greedy-maximal F_m-free configurations, 0 at/above the threshold
+  band t=3: max F_m-free two-blob edges found 40, threshold 41
+  band t=4: max F_m-free two-blob edges found 18, threshold 42
+  band t=5: max F_m-free two-blob edges found 42, threshold 43
+  band t=6: max F_m-free two-blob edges found 43, threshold 44
+  bdry t=7: max F_m-free two-blob edges found 45, threshold 46
+two-blob m=10: 51 greedy-maximal F_m-free configurations, 0 at/above the threshold
+  band t=3: max F_m-free two-blob edges found 49, threshold 50
+  band t=6: max F_m-free two-blob edges found 52, threshold 53
+  band t=7: max F_m-free two-blob edges found 53, threshold 54
+  bdry t=8: max F_m-free two-blob edges found 55, threshold 56
+two-blob m=11: 11 greedy-maximal F_m-free configurations, 0 at/above the threshold

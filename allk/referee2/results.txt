@@ -1,0 +1,21 @@
+# referee2 results (2026-12-17)
+## exA (Lemma A exhaustive; rerun for this release): number of labelled graphs with N vertices and E edges
+## that miss a core of each order. Lemma A's h is 6 for N = 7 (E = 13..16) and for (8,17), and 7 for (8,18), (8,22).
+exA 7 13: 203490 graphs; orders 3-6 never missed; order 7 missed by 19845
+exA 7 14: 116280 graphs; orders 3-6 never missed; order 7 missed by 4515
+exA 7 15: 54264 graphs; orders 3-6 never missed; order 7 missed by 637
+exA 7 16: 20349 graphs; orders 3-6 never missed; order 7 missed by 42
+exA 8 17: 21474180 graphs; orders 3-6 never missed; order 7 missed by 1344, order 8 by 1186416
+exA 8 18: 13123110 graphs; orders 3-7 never missed; order 8 missed by 345800
+exA 8 22: 376740 graphs; orders 3-7 never missed; order 8 missed by 56
+## lemC exhaustive
+M=10 tau=1 l=4 window=[5,9]: labelled graphs w/o window core (mindeg-feasible leaves)=4324320, cores=181440, case(a) q=0: 181440, case(b) M-q>=5: 0, (b) M-q<5 (only q<=l checked): 0, VIOLATIONS=0
+M=10 tau=2 l=4 window=[5,8]: labelled graphs w/o window core (mindeg-feasible leaves)=8275680, cores=3810240, case(a) q=0: 181440, case(b) M-q>=5: 3628800, (b) M-q<5 (only q<=l checked): 0, VIOLATIONS=0
+M=11 tau=2 l=4 window=[5,9]: labelled graphs w/o window core (mindeg-feasible leaves)=90931680, cores=41731200, case(a) q=0: 1814400, case(b) M-q>=5: 39916800, (b) M-q<5 (only q<=l checked): 0, VIOLATIONS=0
+(M=11 tau=1 stopped after 7 CPU-min: case (b) is vacuous for tau=1; M=12 not run)
+## num.py
+checked m in [10,400] full loops: 0 failures; [401,2000] end-point q: 0 failures; m=7,8,9 fail as expected
+## lemB.py
+exhaustive m-1=4..7: 8186 cores, 883302 instances, 0 violations; random m-1=8..11: 0 violations; p=m-3 at m=8: 525 failing graphs
+## sa extra
+15 9 36 | 16 9 37 | 17 10 44 | 18 10 45 | 16 10 43 | 15 8 31 (bounds 36, 37(table), 45, 46(table), 43, 31(table))

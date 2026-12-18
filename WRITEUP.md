@@ -1,5 +1,8 @@
 # Erdős Problem #614: certified values of f(n,k), and f(2k+1,k) for all k ≤ 13
 
+*Update: a hand proof for every $k\ge 2$, with the values below for $k\le 7$ as its base cases, is in
+[PROOF_ALL_K.md](PROOF_ALL_K.md). This document describes the computer certification for $k\le 13$.*
+
 ## 1. The problem
 
 [Erdős Problem #614](https://www.erdosproblems.com/614) (source: Faudree, Rousseau and Schelp, *Problems in
@@ -52,7 +55,7 @@ For $k=7$ the savings against $B$ at $n=15,\dots,19$ are $1,1,1,2,2$; for $k=8$ 
 This matches the pattern proved on paper for large $k$ (saving 1 on $[2k+1,\lceil 5k/2\rceil-1]$, 2 at
 $\lceil 5k/2\rceil$).
 
-**What is new.** The upper bounds $f\le B$ and $f(2k+1,k)\le B-1$ come from known constructions. New are the
+**What is new (as far as our search in Section 6 found).** The upper bounds $f\le B$ and $f(2k+1,k)\le B-1$ come from known constructions. New are the
 lower bounds: the single values in bold for $k=4,\dots,8$, the lower bound $f(2k+1,k)\ge\frac{3k^2-k}2-1$ for
 $7\le k\le 13$, and a machine check of the band $\frac{3k+2}2<n\le 2k$ for $7\le k\le 13$, which before was
 covered only by an unreviewed paper argument (Section 6).
@@ -253,7 +256,8 @@ original max-degree form.
   the logged runs were not affected (every list read has the expected size) and the $m=11$ run reproduces
   line for line. **No human expert has checked any of this.**
 - **Not done.** No rerun at $m=14,15$ with R3 switched off (the logic was tested end-to-end at $m=10,11$ only).
-  No uniform proof: $f(2k+1,k)$ is open for $14\le k\le 659$ (Section 6).
+  When this document was written there was no uniform proof. One for all $k\ge 2$ is now in
+  [PROOF_ALL_K.md](PROOF_ALL_K.md); it uses the values here for $k\le 7$ as its base cases.
 
 ## 6. Prior work and credits
 
