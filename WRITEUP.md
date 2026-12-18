@@ -57,7 +57,7 @@ $\lceil 5k/2\rceil$).
 
 **What is new (as far as our search in Section 6 found).** The upper bounds $f\le B$ and $f(2k+1,k)\le B-1$ come from known constructions. New are the
 lower bounds: the single values in bold for $k=4,\dots,8$, the lower bound $f(2k+1,k)\ge\frac{3k^2-k}2-1$ for
-$7\le k\le 13$, and a machine check of the band $\frac{3k+2}2<n\le 2k$ for $7\le k\le 13$, which before was
+$7\le k\le 13$, and a machine check of the band $\frac{3k+2}2< n\le 2k$ for $7\le k\le 13$, which before was
 covered only by an unreviewed paper argument (Section 6).
 
 ## 3. Reformulation
@@ -74,9 +74,9 @@ vertices).
 ### 4.1 Two exact solvers ($k\le 9$, $n\le 20$)
 
 Both solvers decide, for given $(n,m)$, a threshold $E$ and proved upper bounds $U_j\ge\mathrm{ex}^*(j,m)$
-($j<n$), whether an $F_m$-free graph on $n$ vertices with $\ge E$ edges exists, and return the maximum edge
+($j< n$), whether an $F_m$-free graph on $n$ vertices with $\ge E$ edges exists, and return the maximum edge
 count among all of them. A *chain* runs $n=m,m+1,\dots$ with $E=\mathrm{ex}^*(n-1,m)+1$ (attained by adding a
-pendant vertex, so $E\le\mathrm{ex}^*(n,m)$), $U_j=\binom j2$ for $j<m$, and for $j\ge m$ only values proved
+pendant vertex, so $E\le\mathrm{ex}^*(n,m)$), $U_j=\binom j2$ for $j< m$, and for $j\ge m$ only values proved
 earlier in the same chain. No value is taken from the literature.
 
 Both build graphs one vertex at a time and keep a graph only if it passes three rules:
@@ -279,7 +279,7 @@ original max-degree form.
   $k+2\ge 65536$); Yi Yu, Zenodo [24732919](https://zenodo.org/records/24732919), band and $2k+1$ for
   $k\ge 296099$; Henriksson, Zenodo [24988474](https://zenodo.org/records/24988474) (2026-12-08, v1, which the
   author marks as an AI-generated draft needing independent verification), an exact six-threshold formula for
-  $k\ge 2^{16}$ and $k+2\le n<\lceil 21k/5\rceil-5$, giving $\frac{3k^2-k}2-1$ at $n=2k+1$. None of these has values
+  $k\ge 2^{16}$ and $k+2\le n< \lceil 21k/5\rceil-5$, giving $\frac{3k^2-k}2-1$ at $n=2k+1$. None of these has values
   for small $k$.
 - **Small-$k$ tables.** $k=2$: $\mathrm{ex}(n,C_4)$, OEIS A006855 and A400809. $k=3$: OEIS A400627/A400628
   (Manyama, 2026-12-06; $n\le 31$). $k=4,5,6$: Shmalo, Zenodo [25072443](https://zenodo.org/records/25072443)

@@ -114,33 +114,33 @@ $m\ge 9$. Contradiction. ∎
 
 ## 5. The induction hypothesis
 
-Fix $m\ge 10$ and assume $\mathrm{BAND}(r)$ and $\mathrm{BDRY}(r)$ for all $4\le r<m$. In $\mathrm{ex}^*$ form:
+Fix $m\ge 10$ and assume $\mathrm{BAND}(r)$ and $\mathrm{BDRY}(r)$ for all $4\le r< m$. In $\mathrm{ex}^*$ form:
 
-- **(IH1)** $\mathrm{ex}^*(N,r)\le\binom{r-1}2+N-r+1$ for $4\le r<m$ and $r\le N\le 2r-4$;
-- **(IH2)** $\mathrm{ex}^*(2r-3,r)\le\binom r2$ for $4\le r<m$.
+- **(IH1)** $\mathrm{ex}^*(N,r)\le\binom{r-1}2+N-r+1$ for $4\le r< m$ and $r\le N\le 2r-4$;
+- **(IH2)** $\mathrm{ex}^*(2r-3,r)\le\binom r2$ for $4\le r< m$.
 
 Section 7 proves $\mathrm{BAND}(m)$; Section 8 then proves $\mathrm{BDRY}(m)$, using $\mathrm{BAND}(m)$. There
 is no induction on $t$.
 
 ## 6. Three lemmas
 
-**Lemma A (dense graphs have cores of all small orders).** Assume (IH1) and (IH2). Let $7\le N<m$ and let $G$
+**Lemma A (dense graphs have cores of all small orders).** Assume (IH1) and (IH2). Let $7\le N< m$ and let $G$
 be a graph on $N$ vertices with $e>N^2/4$ edges. Put $r_1=\lfloor\frac{N+3}2\rfloor$ and let $h$ be the largest
-integer in $[r_1,N]$ such that $e>\binom{r-1}2+N-r+1$ for every $r$ with $r_1<r\le h$. Then $G$ has a core of
+integer in $[r_1,N]$ such that $e>\binom{r-1}2+N-r+1$ for every $r$ with $r_1< r\le h$. Then $G$ has a core of
 order $r$ for every $3\le r\le h$.
 
 *Proof.* $r=3$: Mantel's theorem gives a triangle. $r=4$: by (F3) we need a $C_4$, and Reiman's bound
 $\mathrm{ex}(N,C_4)\le\frac N4(1+\sqrt{4N-3})$ is $\le N^2/4$ for $N\ge 6$ (this is $N^2-6N+4\ge 0$).
 
-$5\le r\le r_1$: then $N\ge 2r-3$, and $r<N<m$. Suppose $G$ is $F_r$-free. Every $(2r-3)$-subset induces an
+$5\le r\le r_1$: then $N\ge 2r-3$, and $r< N< m$. Suppose $G$ is $F_r$-free. Every $(2r-3)$-subset induces an
 $F_r$-free graph (F1), so it spans at most $\binom r2$ edges by (IH2). Averaging over all $(2r-3)$-subsets
 (each edge lies in the same number of them) gives
 $e\le\binom N2\binom r2\big/\binom{2r-3}2=\binom N2\frac{r(r-1)}{(2r-3)(2r-4)}$. The ratio
 $\frac{r(r-1)}{(2r-3)(2r-4)}$ decreases in $r$ and equals $\frac{10}{21}$ at $r=5$, so
-$e\le\frac{10}{21}\binom N2=\frac5{21}N(N-1)<\frac{N^2}4$, a contradiction.
+$e\le\frac{10}{21}\binom N2=\frac5{21}N(N-1)< \frac{N^2}4$, a contradiction.
 
-$r_1<r\le h$: then $r\ge\frac{N+4}2$, so $r\le N\le 2r-4$, and $r\le N<m$. By (IH1),
-$\mathrm{ex}^*(N,r)\le\binom{r-1}2+N-r+1<e$ by the choice of $h$, so $G$ has a core of order $r$. ∎
+$r_1< r\le h$: then $r\ge\frac{N+4}2$, so $r\le N\le 2r-4$, and $r\le N< m$. By (IH1),
+$\mathrm{ex}^*(N,r)\le\binom{r-1}2+N-r+1< e$ by the choice of $h$, so $G$ has a core of order $r$. ∎
 
 **Lemma B (growing inside an almost complete core).** Let $m\ge 5$, and let $S$ be a core of order $m-1$ whose
 induced graph misses $p\le m-4$ of the $\binom{m-1}2$ possible edges. Let $a,b\in S$ ($a=b$ allowed) and
@@ -150,7 +150,7 @@ neighbour in $W$.
 
 *Proof.* Start. If $a\ne b$: each of the $m-3$ other vertices of $S$ that is not adjacent to both $a$ and $b$
 accounts for a missing edge, and $p\le m-4$, so some $w_0$ is adjacent to both; take $W=\lbrace a,b,w_0\rbrace$. If $a=b$:
-let $x=\deg_S(a)\ge 2$. There are $m-2-x$ missing edges at $a$, so at most $p-(m-2-x)\le x-2<\binom x2$ pairs
+let $x=\deg_S(a)\ge 2$. There are $m-2-x$ missing edges at $a$, so at most $p-(m-2-x)\le x-2< \binom x2$ pairs
 of neighbours of $a$ are non-adjacent; take adjacent neighbours $w_1,w_2$ and $W=\lbrace a,w_1,w_2\rbrace$.
 
 Growth. Let $|W|=r'$ with $3\le r'\le m-3$. If no vertex outside $W$ had two neighbours in $W$, each of the
@@ -180,7 +180,7 @@ contained in $Q$ has order $\ge M-\tau+1\ge M-1$.
 (a) Every cycle is a core (F3), so every cycle has at least $M-1$ vertices. Let $C$ be a shortest cycle. If
 $|C|=M$, a chord would give a shorter cycle, so $G=C_M$. If $|C|=M-1$, the remaining vertex $v$ has two
 neighbours on $C$. They cut $C$ into two arcs with $M+1$ vertices in total (the two neighbours counted twice),
-and $v$ together with the shorter arc is a cycle on at most $\frac{M+1}2+1<M-1$ vertices (as $M\ge 6$). This
+and $v$ together with the shorter arc is a cycle on at most $\frac{M+1}2+1< M-1$ vertices (as $M\ge 6$). This
 contradicts the first sentence.
 
 (b) $Q$ is a core, so $q\ge 3$, and $q\le\ell$. A vertex $v\notin Q$ with two neighbours in $Q$ would make
@@ -233,7 +233,7 @@ Lemma B as used above.
 $3\le q\le t+1\le m-3$. By (F4), $e_U\le\binom q2+t+1-q$. Since $Q$ is a core of order $q$, by (F2) $S$ has no
 core of order $m-q$.
 
-*Case 2a: $q\le\frac{m-3}2$.* Then $r=m-q$ satisfies $4\le r<m$ and $r\le m-1\le 2r-4$, so by (IH1),
+*Case 2a: $q\le\frac{m-3}2$.* Then $r=m-q$ satisfies $4\le r< m$ and $r\le m-1\le 2r-4$, so by (IH1),
 $e_S\le\binom{m-q-1}2+q$. Hence
 $e(H)\le\binom{m-q-1}2+\binom q2+2t+2=\binom{m-1}2-q(m-q-1)+2t+2$, and with (1), $q(m-q-1)\le t\le m-4$. But
 for $3\le q\le\frac{m-3}2$ the concave function $q(m-q-1)$ is at least $3(m-4)$. Contradiction.
@@ -255,7 +255,7 @@ $[m-h,m-3]$. Put $\ell=m-1-h\le\lfloor\frac{m-3}2\rfloor$. Lemma C applies to $G
 - $q_S\ge 3$: here $M-q_S\ge m-1-\ell=h\ge\frac{m+1}2\ge 5$, so Lemma C(b) gives $e_S\le\binom{q_S}2+m-q_S$.
   And $H[U]$ has no core of order $j^*=m-q_S\ge m-\ell=h+1$.
   - If $j^*\le N$: from $h\ge\lfloor\frac{N+3}2\rfloor$ we get $j^*\ge\frac{N+4}2$, so $N\le 2j^*-4$, and
-    $4\le j^*\le N<m$. By (IH1), $e_U\le\binom{m-q_S-1}2+N-m+q_S+1$. Then
+    $4\le j^*\le N< m$. By (IH1), $e_U\le\binom{m-q_S-1}2+N-m+q_S+1$. Then
     $e(H)\le\binom{q_S}2+\binom{m-q_S-1}2+2t+3=\binom{m-1}2-q_S(m-q_S-1)+2t+3$, and (1) gives
     $q_S(m-q_S-1)\le t+1\le m-3$. But $3\le q_S\le\ell\le\frac{m-3}2$ gives $q_S(m-q_S-1)\ge 3(m-4)>m-3$.
     Contradiction.
@@ -264,7 +264,7 @@ $[m-h,m-3]$. Put $\ell=m-1-h\le\lfloor\frac{m-3}2\rfloor$. Lemma C applies to $G
     $q_S(m-q_S+1)\le 2m-3-t\le 2m-4$, but $q_S(m-q_S+1)\ge 3(m-2)$ for $3\le q_S\le m-2$. Contradiction.
 
 So $\mathrm{BAND}(m)$ holds. ∎ (This step uses $\mathrm{BAND}(m-1)$, $\mathrm{BDRY}(m-1)$ and (IH1), (IH2) for
-$r<m$.)
+$r< m$.)
 
 ## 8. Boundary step: $\mathrm{BDRY}(m)$
 
@@ -280,7 +280,7 @@ as before,
 
 $$e_S+e_U+|T|=\binom{m-1}2+m,\qquad |T|\le m-2.\qquad(2)$$
 
-**Case D: $e_S>(m-1)^2/4$.** Lemma A for $H[S]$ ($N=m-1$, so $7\le N<m$): $S$ has cores of all orders
+**Case D: $e_S>(m-1)^2/4$.** Lemma A for $H[S]$ ($N=m-1$, so $7\le N< m$): $S$ has cores of all orders
 $3\le r\le h_S$, where $h_S\ge r_1=\lfloor\frac{m+2}2\rfloor$. So by (F2) $U$ has no core with order in
 $[m-h_S,m-3]$. Put $\ell=m-1-h_S\le\lfloor\frac{m-3}2\rfloor$. Lemma C applies to $H[U]$ with $M=m-2$, $\tau=1$
 (the window is $[\ell+1,M-1]=[m-h_S,m-3]$ and $2\ell\le m-3=M-1$).
@@ -302,7 +302,7 @@ $\ell=m-1-h\le\lfloor\frac{m-3}2\rfloor$ and apply Lemma C to $H[S]$ with $M=m-1
 
 - $q_S=0$: $e_S=m-1$; but (2) with $e_U\le\binom{m-2}2$ and $|T|\le m-2$ gives $e_S\ge m$. Contradiction.
 - $q_S\ge 3$: $M-q_S\ge m-1-\ell=h\ge 6$, so Lemma C(b) gives $e_S\le\binom{q_S}2+m-q_S$. $H[U]$ has no core of
-  order $j^*=m-q_S$, where $h+1\le j^*\le m-3<N$, and $N\le 2j^*-4$ because $j^*\ge h+1\ge\frac{m+3}2$. By (IH1),
+  order $j^*=m-q_S$, where $h+1\le j^*\le m-3< N$, and $N\le 2j^*-4$ because $j^*\ge h+1\ge\frac{m+3}2$. By (IH1),
   $e_U\le\binom{m-q_S-1}2+q_S-1$. So $e(H)\le\binom{m-1}2-q_S(m-q_S-1)+2m-3$, and (2) gives
   $q_S(m-q_S-1)\le m-3<3(m-4)$, against $3\le q_S\le\frac{m-3}2$. Contradiction.
 
@@ -312,19 +312,19 @@ So $\mathrm{BDRY}(m)$ holds. ∎
 
 (i) *Band, Case 2b.* There $N\le m-3$ and $\binom N2\ge e_U\ge\frac{(m-1)(m-3)}4+1$.
 - $N\ge\frac{m+1}2$: if $N\le\frac m2$ then $\binom N2\le\frac{m(m-2)}8$, and
-  $\frac{m(m-2)}8<\frac{(m-1)(m-3)}4+1$ is $m^2-6m+14>0$. True.
+  $\frac{m(m-2)}8< \frac{(m-1)(m-3)}4+1$ is $m^2-6m+14>0$. True.
 - $N\ge 7$: $\frac{(m-1)(m-3)}4+1\ge 16.75>\binom 62$ for $m\ge 10$.
 - $h\ge\lceil\frac{m+1}2\rceil=\lfloor\frac{m+2}2\rfloor$: we need $e_U>\binom{r-1}2+N-r+1$ for
-  $r_1<r\le\min(N,\lfloor\frac{m+2}2\rfloor)$ (and $N\ge\lfloor\frac{m+2}2\rfloor$ by the first item). There
+  $r_1< r\le\min(N,\lfloor\frac{m+2}2\rfloor)$ (and $N\ge\lfloor\frac{m+2}2\rfloor$ by the first item). There
   $\binom{r-1}2\le\frac{m(m-2)}8$ and $N-r+1\le\frac{N-2}2\le\frac{m-5}2$, and
-  $\frac{m(m-2)}8+\frac{m-5}2<\frac{(m-1)(m-3)}4+1$ is $m^2-10m+34>0$. True.
+  $\frac{m(m-2)}8+\frac{m-5}2< \frac{(m-1)(m-3)}4+1$ is $m^2-10m+34>0$. True.
 
 (ii) *Boundary, Case Sp.* $N=m-2$ and $r_1=\lfloor\frac{m+1}2\rfloor$. For odd $m$, $r_1=\lceil\frac{m+1}2\rceil$
 already. For even $m$ one more value $r=\frac m2+1$ is needed:
-$\binom{m/2}2+m-2-\frac m2=\frac{m^2+2m-16}8<\frac{(m-1)(m-3)}4+2$ is $m^2-10m+38>0$. True.
+$\binom{m/2}2+m-2-\frac m2=\frac{m^2+2m-16}8< \frac{(m-1)(m-3)}4+2$ is $m^2-10m+38>0$. True.
 
 (iii) *Ranges.* Lemma A needs $N\ge 7$ (the $C_4$ bound needs $N\ge 6$); Lemma C(a) needs $M\ge 6$ and (b) needs
-$M-q\ge 5$; Lemma 4 needs $m\ge 9$; (IH1) and (IH2) are used only with $4\le r<m$ (in fact (IH1) only with
+$M-q\ge 5$; Lemma 4 needs $m\ge 9$; (IH1) and (IH2) are used only with $4\le r< m$ (in fact (IH1) only with
 $r\ge 6$ and (IH2) only with $5\le r\le\frac{m+2}2$). All of this holds for $m\ge 10$. For $m=9$ one sub-case
 of Case 2b ($N=6$) falls outside, which is why the base goes up to $m=9$.
 
@@ -335,7 +335,7 @@ independently, for all $t$, $q$, $q_S$ and every admissible $h$ (Section 11).
 ## 10. Base cases and conclusion
 
 The step of Sections 7 and 8 works for every $m\ge 10$ and uses $\mathrm{BAND}(r)$, $\mathrm{BDRY}(r)$ for
-$4\le r<m$. So the induction needs exactly $\mathrm{BAND}(r)$ and $\mathrm{BDRY}(r)$ for $4\le r\le 9$ ($k\le 7$),
+$4\le r< m$. So the induction needs exactly $\mathrm{BAND}(r)$ and $\mathrm{BDRY}(r)$ for $4\le r\le 9$ ($k\le 7$),
 that is, the values $\mathrm{ex}^*(n,r)$ for $r\le n\le 2r-3$, $4\le r\le 9$ (at most 15 vertices):
 
 | $r$ ($k$) | $n=r,\dots,2r-3$ | $\mathrm{ex}^*(n,r)$ |
