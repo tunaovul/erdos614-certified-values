@@ -1,0 +1,32 @@
+ex7(1..20): 0 1 2 3 4 5 7 8 9 11 12 14 15 17 18 20 22 23 25 27
+(a) X_F(2..8) agree with the direct filter for all 15 sets F
+(b) growth lemma verified for 948 dense graphs
+cell v=22 E=47
+  1. 8-core with >=19 edges: contraction needs >= 19 edges on 15 vertices, girth>=7 allows 18: excluded
+  2. closed 7-core with >=14 edges: contraction needs >= 26 edges on 16 vertices, girth>=7 allows 20: excluded
+cell v=22 E=47: surviving (t,s):count [((7, 7), 1), ((8, 8), 1)]
+  c8=8 c7=7 -> CAP8=8 CAP7=7
+  4. class search with CAP7=7 CAP8=8: NONE  -> X(22,9) <= 46
+cell v=23 E=48
+  1. 8-core with >=19 edges: p=0 forced (20 = max for girth>=7 on 16 vertices); graphs with z: 0 of 86 ; candidates written: 0; 0 candidates K_8+G, all contain a 9-core: excluded
+  2. closed 7-core with >=14 edges: contraction needs >= 27 edges on 17 vertices, girth>=7 allows 22: excluded
+cell v=23 E=48: surviving (t,s):count [((7, 7), 1), ((8, 8), 1), ((8, 9), 1)]
+  c8=9 c7=7 -> CAP8=9 CAP7=7
+  4. class search with CAP7=7 CAP8=9: NONE  -> X(23,9) <= 47
+cell v=24 E=50
+  1. 8-core with >=19 edges: p=0 forced (22 = max for girth>=7 on 17 vertices); graphs with z: 0 of 13 ; candidates written: 0; 0 candidates K_8+G, all contain a 9-core: excluded
+  2. closed 7-core with >=14 edges: contraction needs >= 29 edges on 18 vertices, girth>=7 allows 23: excluded
+cell v=24 E=50: surviving (t,s):count [((7, 7), 1), ((8, 8), 1), ((8, 9), 1), ((8, 10), 3)]
+  c8=10 c7=7 -> CAP8=10 CAP7=8
+  4. class search with CAP7=8 CAP8=10: NONE  -> X(24,9) <= 49
+cell v=25 E=51
+  1. 8-core with >=19 edges: p=0 forced (23 = max for girth>=7 on 18 vertices); graphs with z: 211 of 1237 ; candidates written: 598; 598 candidates K_8+G, all contain a 9-core: excluded
+  2. closed 7-core with >=14 edges: contraction needs >= 30 edges on 19 vertices, girth>=7 allows 25: excluded
+cell v=25 E=51: surviving (t,s):count [((7, 7), 1), ((7, 8), 2), ((8, 8), 1), ((8, 9), 5), ((8, 10), 3)]
+  c8=10 c7=8 -> CAP8=10 CAP7=8
+  4. class search with CAP7=8 CAP8=10: NONE  -> X(25,9) <= 50
+line 1: n=22 e=46 OK no 9-core (497420 subsets)
+line 2: n=23 e=47 OK no 9-core (817190 subsets)
+line 3: n=24 e=49 OK no 9-core (1307504 subsets)
+line 4: n=26 e=52 OK no 9-core (3124550 subsets)
+ALL CHECKS PASSED

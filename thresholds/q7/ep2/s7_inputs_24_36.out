@@ -1,0 +1,15 @@
+refereed inputs only  k=24 : saving<=6 at N=H_7-1: False ; saving<=7 at N=H_7: not tried
+refereed inputs only  k=25 : saving<=6 at N=H_7-1: False ; saving<=7 at N=H_7: not tried
+refereed inputs only  k=26 : saving<=6 at N=H_7-1: False ; saving<=7 at N=H_7: not tried
+refereed inputs only  k=27 : saving<=6 at N=H_7-1: False ; saving<=7 at N=H_7: not tried
+refereed inputs only  k=28 : saving<=6 at N=H_7-1: True ; saving<=7 at N=H_7: False
+refereed inputs only  k=29 : saving<=6 at N=H_7-1: False ; saving<=7 at N=H_7: not tried
+refereed inputs only  k=30 : saving<=6 at N=H_7-1: True ; saving<=7 at N=H_7: True
+refereed inputs only  k=31 : saving<=6 at N=H_7-1: True ; saving<=7 at N=H_7: True
+refereed inputs only  k=32 : saving<=6 at N=H_7-1: True ; saving<=7 at N=H_7: True
+refereed inputs only  k=33 : saving<=6 at N=H_7-1: True ; saving<=7 at N=H_7: True
+refereed inputs only  k=34 : saving<=6 at N=H_7-1: True ; saving<=7 at N=H_7: True
+refereed inputs only  k=35 : saving<=6 at N=H_7-1: True ; saving<=7 at N=H_7: True
+refereed inputs only  k=36 : saving<=6 at N=H_7-1: True ; saving<=7 at N=H_7: True
+certified pre-jump k: [28, 30, 31, 32, 33, 34, 35, 36]
+certified jump k: [30, 31, 32, 33, 34, 35, 36]

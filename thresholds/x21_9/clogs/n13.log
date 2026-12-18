@@ -1,0 +1,31 @@
+# exact n=13 m=9 E>=22 ; assumed upper bounds U_j (j=1..12): 0 1 3 6 10 15 16 17 18 19 20 21
+# level 1 feasible edge window [0,0]
+# level 2 feasible edge window [1,1]
+# level 3 feasible edge window [2,3]
+# level 4 feasible edge window [3,6]
+# level 5 feasible edge window [4,10]
+# level 6 feasible edge window [6,15]
+# level 7 feasible edge window [8,16]
+# level 8 feasible edge window [10,17]
+# level 9 feasible edge window [12,18]
+# level 10 feasible edge window [14,19]
+# level 11 feasible edge window [16,20]
+# level 12 feasible edge window [19,21]
+# level 13 feasible edge window [22,-1]
+# class constraint: nocap=0 CAP7=9 CAP8=11
+# level 1 -> 2 : parents=1 candidates=1 Ffree=1 distinct=1 ; by edges: 1:1 ; t=0.0s
+# level 2 -> 3 : parents=1 candidates=3 Ffree=3 distinct=2 ; by edges: 2:1 3:1 ; t=0.0s
+# level 3 -> 4 : parents=2 candidates=12 Ffree=12 distinct=7 ; by edges: 3:3 4:2 5:1 6:1 ; t=0.0s
+# level 4 -> 5 : parents=7 candidates=56 Ffree=56 distinct=24 ; by edges: 4:4 5:6 6:6 7:4 8:2 9:1 10:1 ; t=0.0s
+# level 5 -> 6 : parents=24 candidates=292 Ffree=292 distinct=117 ; by edges: 6:15 7:24 8:24 9:21 10:15 11:9 12:5 13:2 14:1 15:1 ; t=0.0s
+# level 6 -> 7 : parents=117 candidates=2279 Ffree=804 distinct=407 ; by edges: 8:73 9:131 10:85 11:59 12:34 13:15 14:6 15:3 16:1 ; t=0.0s
+# level 7 -> 8 : parents=407 candidates=4396 Ffree=3481 distinct=1555 ; by edges: 10:515 11:575 12:238 13:133 14:59 15:23 16:9 17:3 ; t=0.0s
+# level 8 -> 9 : parents=1555 candidates=7703 Ffree=7703 distinct=3944 ; by edges: 12:2387 13:823 14:445 15:190 16:68 17:24 18:7 ; t=0.0s
+# level 9 -> 10 : parents=3944 candidates=12356 Ffree=12356 distinct=4554 ; by edges: 14:2353 15:1285 16:614 17:213 18:70 19:19 ; t=0.0s
+# level 10 -> 11 : parents=4554 candidates=8278 Ffree=8276 distinct=2449 ; by edges: 17:1659 18:552 19:191 20:47 ; t=0.0s
+# level 11 -> 12 : parents=2449 candidates=2428 Ffree=2428 distinct=618 ; by edges: 20:491 21:127 ; t=0.0s
+WITNESS n=13 m=9 edges=22 : 0-5 0-12 1-4 1-11 1-12 2-3 2-5 3-4 6-7 6-8 6-9 6-10 7-8 7-9 7-10 7-11 8-9 8-10 8-11 9-10 9-11 10-11
+WITNESS n=13 m=9 edges=23 : 0-5 0-12 1-4 1-11 1-12 2-3 2-5 3-4 6-7 6-8 6-9 6-10 6-11 7-8 7-9 7-10 7-11 8-9 8-10 8-11 9-10 9-11 10-11
+# level 12 -> 13 : parents=618 candidates=1550 Ffree=1550 ; t=0.0s
+RESULT n=13 m=9 E=22 : FOUND max_edges=23 ; labelled-extension counts: 22:1543 23:7
+# total time 0.0s

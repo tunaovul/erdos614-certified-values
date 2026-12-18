@@ -1,0 +1,8 @@
+# exact n=2 m=9 E>=1 ; assumed upper bounds U_j (j=1..1): 0
+# level 1 feasible edge window [0,0]
+# level 2 feasible edge window [1,-1]
+# class constraint: nocap=0 CAP7=9 CAP8=11
+WITNESS n=2 m=9 edges=1 : 0-1
+# level 1 -> 2 : parents=1 candidates=1 Ffree=1 ; t=0.0s
+RESULT n=2 m=9 E=1 : FOUND max_edges=1 ; labelled-extension counts: 1:1
+# total time 0.0s

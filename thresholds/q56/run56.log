@@ -1,0 +1,37 @@
+stage 5  k= 7 m= 9 N=H_5-1=15 lam=5: not excluded
+stage 5  k= 8 m=10 N=H_5-1=17 lam=5: not excluded
+stage 5  k= 9 m=11 N=H_5-1=20 lam=5: not excluded
+stage 5  k=10 m=12 N=H_5-1=22 lam=5: not excluded
+stage 5  k=11 m=13 N=H_5-1=25 lam=5: not excluded
+stage 5  k=12 m=14 N=H_5-1=27 lam=5: not excluded
+stage 5  k=13 m=15 N=H_5-1=31 lam=5: not excluded
+stage 5  k=14 m=16 N=H_5-1=33 lam=5: EXCLUDED  => Q_5 = H_5 = 34
+stage 5  k=15 m=17 N=H_5-1=36 lam=5: EXCLUDED  => Q_5 = H_5 = 37
+stage 5  k=16 m=18 N=H_5-1=38 lam=5: EXCLUDED  => Q_5 = H_5 = 39
+stage 5  k=17 m=19 N=H_5-1=41 lam=5: EXCLUDED  => Q_5 = H_5 = 42
+stage 5  k=18 m=20 N=H_5-1=43 lam=5: EXCLUDED  => Q_5 = H_5 = 44
+stage 5  k=19 m=21 N=H_5-1=47 lam=5: EXCLUDED  => Q_5 = H_5 = 48
+stage 5  k=20 m=22 N=H_5-1=49 lam=5: EXCLUDED  => Q_5 = H_5 = 50
+stage 5 certified k: [14, 15, 16, 17, 18, 19, 20]
+stage 6  k= 7 m= 9 H_6=16  construction at 18;  saving<=5 proved up to N=None  => no exclusion at N=15
+stage 6  k= 8 m=10 H_6=19  construction at 19;  saving<=5 proved up to N=None  => no exclusion at N=18
+stage 6  k= 9 m=11 H_6=22  construction at 22;  saving<=5 proved up to N=None  => no exclusion at N=21
+stage 6  k=10 m=12 H_6=25  construction at 27;  saving<=5 proved up to N=None  => no exclusion at N=24
+stage 6  k=11 m=13 H_6=28  construction at 28;  saving<=5 proved up to N=None  => no exclusion at N=27
+stage 6  k=12 m=14 H_6=31  construction at 31;  saving<=5 proved up to N=None  => no exclusion at N=30
+stage 6  k=13 m=15 H_6=34  construction at 34;  saving<=5 proved up to N=None  => no exclusion at N=33
+stage 6  k=14 m=16 H_6=37  construction at 38;  saving<=5 proved up to N=None  => no exclusion at N=36
+stage 6  k=15 m=17 H_6=40  construction at 40;  saving<=5 proved up to N=None  => no exclusion at N=39
+stage 6  k=16 m=18 H_6=43  construction at 43;  saving<=5 proved up to N=None  => no exclusion at N=42
+stage 6  k=17 m=19 H_6=46  construction at 46;  saving<=5 proved up to N=None  => no exclusion at N=45
+stage 6  k=18 m=20 H_6=49  construction at 49;  saving<=5 proved up to N=48  => Q_6 = 49
+stage 6  k=19 m=21 H_6=52  construction at 52;  saving<=5 proved up to N=None  => no exclusion at N=51
+stage 6  k=20 m=22 H_6=55  construction at 55;  saving<=5 proved up to N=54  => Q_6 = 55
+stage 6  k=21 m=23 H_6=58  construction at 58;  saving<=5 proved up to N=57  => Q_6 = 58
+stage 6  k=22 m=24 H_6=61  construction at 61;  saving<=5 proved up to N=60  => Q_6 = 61
+stage 6  k=23 m=25 H_6=64  construction at 64;  saving<=5 proved up to N=63  => Q_6 = 64
+stage 6  k=24 m=26 H_6=67  construction at 67;  saving<=5 proved up to N=66  => Q_6 = 67
+stage 6  k=25 m=27 H_6=70  construction at 70;  saving<=5 proved up to N=69  => Q_6 = 70
+stage 6  k=26 m=28 H_6=73  construction at 73;  saving<=5 proved up to N=72  => Q_6 = 73
+stage 6  k=27 m=29 H_6=76  construction at 76;  saving<=5 proved up to N=75  => Q_6 = 76
+python3 -B s56.py run  6.22s user 0.10s system 82% cpu 7.641 total

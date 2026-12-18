@@ -1,0 +1,94 @@
+# exact n=10 m=30 E>=10 ; assumed upper bounds U_j (j=1..9): 0 1 2 3 4 5 7 8 9
+# level 1 feasible edge window [0,0]
+# level 2 feasible edge window [1,1]
+# level 3 feasible edge window [2,2]
+# level 4 feasible edge window [3,3]
+# level 5 feasible edge window [4,4]
+# level 6 feasible edge window [5,5]
+# level 7 feasible edge window [6,7]
+# level 8 feasible edge window [7,8]
+# level 9 feasible edge window [8,9]
+# level 10 feasible edge window [10,-1]
+# caps 3..8: 999 999 999 999 9 11
+# class constraint: nocap=1 CAP7=9 CAP8=11
+# level 1 -> 2 : parents=1 candidates=1 Ffree=1 distinct=1 ; by edges: 1:1 ; t=0.0s
+# level 2 -> 3 : parents=1 candidates=2 Ffree=2 distinct=1 ; by edges: 2:1 ; t=0.0s
+# level 3 -> 4 : parents=1 candidates=3 Ffree=3 distinct=2 ; by edges: 3:2 ; t=0.0s
+# level 4 -> 5 : parents=2 candidates=8 Ffree=8 distinct=3 ; by edges: 4:3 ; t=0.0s
+# level 5 -> 6 : parents=3 candidates=15 Ffree=15 distinct=6 ; by edges: 5:6 ; t=0.0s
+# level 6 -> 7 : parents=6 candidates=37 Ffree=37 distinct=12 ; by edges: 6:11 7:1 ; t=0.0s
+# level 7 -> 8 : parents=12 candidates=86 Ffree=86 distinct=26 ; by edges: 7:24 8:2 ; t=0.0s
+# level 8 -> 9 : parents=26 candidates=202 Ffree=202 distinct=55 ; by edges: 8:48 9:7 ; t=0.0s
+FINAL 10 300 280 140 a0 60 18 14 a 5 3
+WITNESS n=10 m=30 edges=10 : 0-8 0-9 1-7 1-9 2-6 2-8 3-5 3-7 4-5 4-6
+FINAL 10 380 140 a0 50 28 14 a 5 3 1
+FINAL 10 180 340 a0 50 28 14 a 5 3 2
+FINAL 10 180 140 2a0 50 28 14 a 5 3 4
+FINAL 10 180 140 a0 250 28 14 a 5 3 8
+FINAL 10 180 140 a0 50 228 14 a 5 3 10
+FINAL 10 180 140 a0 50 28 214 a 5 3 20
+FINAL 10 180 140 a0 50 28 14 20a 5 3 40
+FINAL 10 180 140 a0 50 28 14 a 205 3 80
+FINAL 10 180 140 a0 50 28 14 a 5 203 100
+FINAL 10 300 180 140 a0 60 18 14 a 7 1
+FINAL 10 100 380 140 a0 60 18 14 a 7 2
+FINAL 10 100 180 340 a0 60 18 14 a 7 4
+FINAL 10 100 180 140 2a0 60 18 14 a 7 8
+FINAL 10 100 180 140 a0 260 18 14 a 7 10
+FINAL 10 100 180 140 a0 60 218 14 a 7 20
+FINAL 10 100 180 140 a0 60 18 214 a 7 40
+FINAL 10 100 180 140 a0 60 18 14 20a 7 80
+FINAL 10 100 180 140 a0 60 18 14 a 207 100
+FINAL 11 300 180 140 a0 60 218 14 a 7 21
+WITNESS n=10 m=30 edges=11 : 0-8 0-9 1-7 1-8 2-6 2-8 3-5 3-7 4-5 4-6 5-9
+FINAL 10 280 140 120 50 28 14 a 101 86 1
+FINAL 10 80 340 120 50 28 14 a 101 86 2
+FINAL 10 80 140 320 50 28 14 a 101 86 4
+FINAL 10 80 140 120 250 28 14 a 101 86 8
+FINAL 10 80 140 120 50 228 14 a 101 86 10
+FINAL 10 80 140 120 50 28 214 a 101 86 20
+FINAL 10 80 140 120 50 28 14 20a 101 86 40
+FINAL 10 80 140 120 50 28 14 a 301 86 80
+FINAL 10 80 140 120 50 28 14 a 101 286 100
+FINAL 11 280 140 120 250 28 14 a 101 86 9
+FINAL 11 280 140 120 50 228 14 a 101 86 11
+FINAL 10 300 80 140 a0 60 18 14 10a 85 1
+FINAL 10 100 280 140 a0 60 18 14 10a 85 2
+FINAL 10 100 80 340 a0 60 18 14 10a 85 4
+FINAL 10 100 80 140 2a0 60 18 14 10a 85 8
+FINAL 10 100 80 140 a0 260 18 14 10a 85 10
+FINAL 10 100 80 140 a0 60 218 14 10a 85 20
+FINAL 10 100 80 140 a0 60 18 214 10a 85 40
+FINAL 10 100 80 140 a0 60 18 14 30a 85 80
+FINAL 10 100 80 140 a0 60 18 14 10a 285 100
+FINAL 10 300 80 140 c0 120 90 c 2a 15 1
+FINAL 10 100 280 140 c0 120 90 c 2a 15 2
+FINAL 10 100 80 340 c0 120 90 c 2a 15 4
+FINAL 10 100 80 140 2c0 120 90 c 2a 15 8
+FINAL 10 100 80 140 c0 320 90 c 2a 15 10
+FINAL 10 100 80 140 c0 120 290 c 2a 15 20
+FINAL 10 100 80 140 c0 120 90 20c 2a 15 40
+FINAL 10 100 80 140 c0 120 90 c 22a 15 80
+FINAL 10 100 80 140 c0 120 90 c 2a 215 100
+FINAL 11 300 280 140 c0 120 90 c 2a 15 3
+FINAL 10 300 80 180 140 a0 50 28 16 d 1
+FINAL 10 100 280 180 140 a0 50 28 16 d 2
+FINAL 10 100 80 380 140 a0 50 28 16 d 4
+FINAL 10 100 80 180 340 a0 50 28 16 d 8
+FINAL 10 100 80 180 140 2a0 50 28 16 d 10
+FINAL 10 100 80 180 140 a0 250 28 16 d 20
+FINAL 10 100 80 180 140 a0 50 228 16 d 40
+FINAL 10 100 80 180 140 a0 50 28 216 d 80
+FINAL 10 100 80 180 140 a0 50 28 16 20d 100
+FINAL 10 300 100 180 140 a0 50 28 14 f 1
+FINAL 10 100 300 180 140 a0 50 28 14 f 2
+FINAL 10 100 100 380 140 a0 50 28 14 f 4
+FINAL 10 100 100 180 340 a0 50 28 14 f 8
+FINAL 10 100 100 180 140 2a0 50 28 14 f 10
+FINAL 10 100 100 180 140 a0 250 28 14 f 20
+FINAL 10 100 100 180 140 a0 50 228 14 f 40
+FINAL 10 100 100 180 140 a0 50 28 214 f 80
+FINAL 10 100 100 180 140 a0 50 28 14 20f 100
+# level 9 -> 10 : parents=55 candidates=121 Ffree=68 ; t=0.0s
+RESULT n=10 m=30 E=10 : FOUND max_edges=11 ; labelled-extension counts: 10:64 11:4
+# total time 0.0s

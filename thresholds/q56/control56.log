@@ -1,0 +1,9 @@
+table cells: 82 tested, 0 wrong exclusions, 27 tight (X+1 excluded by decide alone)
+k=14: lambda=4 at H5-1 excluded False (must be False); lambda=5 at H5 excluded False (must be False)
+k=15: lambda=4 at H5-1 excluded False (must be False); lambda=5 at H5 excluded False (must be False)
+k=16: lambda=4 at H5-1 excluded False (must be False); lambda=5 at H5 excluded False (must be False)
+k=17: lambda=4 at H5-1 excluded False (must be False); lambda=5 at H5 excluded False (must be False)
+k=18: lambda=4 at H5-1 excluded False (must be False); lambda=5 at H5 excluded False (must be False)
+k=19: lambda=4 at H5-1 excluded False (must be False); lambda=5 at H5 excluded False (must be False)
+k=20: lambda=4 at H5-1 excluded False (must be False); lambda=5 at H5 excluded False (must be False)
+total wrong exclusions: 0

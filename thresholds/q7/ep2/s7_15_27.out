@@ -1,0 +1,12 @@
+stage 7  k=15 m=17 H_7=45 : saving<=6 at N=H_7-1: False ; saving<=7 at N=H_7: not tried
+stage 7  k=16 m=18 H_7=48 : saving<=6 at N=H_7-1: False ; saving<=7 at N=H_7: not tried
+stage 7  k=17 m=19 H_7=52 : saving<=6 at N=H_7-1: False ; saving<=7 at N=H_7: not tried
+stage 7  k=18 m=20 H_7=54 : saving<=6 at N=H_7-1: False ; saving<=7 at N=H_7: not tried
+stage 7  k=19 m=21 H_7=59 : saving<=6 at N=H_7-1: False ; saving<=7 at N=H_7: not tried
+stage 7  k=20 m=22 H_7=61 : saving<=6 at N=H_7-1: False ; saving<=7 at N=H_7: not tried
+stage 7  k=21 m=23 H_7=65 : saving<=6 at N=H_7-1: False ; saving<=7 at N=H_7: not tried
+stage 7  k=22 m=24 H_7=68 : saving<=6 at N=H_7-1: False ; saving<=7 at N=H_7: not tried
+stage 7  k=23 m=25 H_7=72 : saving<=6 at N=H_7-1: False ; saving<=7 at N=H_7: not tried
+stage 7  k=24 m=26 H_7=74 : saving<=6 at N=H_7-1: True ; saving<=7 at N=H_7: False
+stage 7  k=25 m=27 H_7=79 : saving<=6 at N=H_7-1: False ; saving<=7 at N=H_7: not tried
+stage 7  k=26 m=28 H_7=81 : saving<=6 at N=H_7-1: True ; saving<=7 at N=H_7: True

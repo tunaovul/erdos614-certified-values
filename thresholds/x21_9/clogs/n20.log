@@ -1,0 +1,45 @@
+# exact n=20 m=9 E>=32 ; assumed upper bounds U_j (j=1..19): 0 1 3 6 10 15 16 17 18 19 20 21 23 24 25 27 28 30 31
+# level 1 feasible edge window [0,0]
+# level 2 feasible edge window [1,1]
+# level 3 feasible edge window [2,3]
+# level 4 feasible edge window [3,6]
+# level 5 feasible edge window [4,10]
+# level 6 feasible edge window [5,15]
+# level 7 feasible edge window [6,16]
+# level 8 feasible edge window [7,17]
+# level 9 feasible edge window [8,18]
+# level 10 feasible edge window [10,19]
+# level 11 feasible edge window [12,20]
+# level 12 feasible edge window [14,21]
+# level 13 feasible edge window [16,23]
+# level 14 feasible edge window [18,24]
+# level 15 feasible edge window [20,25]
+# level 16 feasible edge window [22,27]
+# level 17 feasible edge window [24,28]
+# level 18 feasible edge window [26,30]
+# level 19 feasible edge window [29,31]
+# level 20 feasible edge window [32,-1]
+# class constraint: nocap=0 CAP7=9 CAP8=11
+# level 1 -> 2 : parents=1 candidates=1 Ffree=1 distinct=1 ; by edges: 1:1 ; t=0.0s
+# level 2 -> 3 : parents=1 candidates=3 Ffree=3 distinct=2 ; by edges: 2:1 3:1 ; t=0.0s
+# level 3 -> 4 : parents=2 candidates=12 Ffree=12 distinct=7 ; by edges: 3:3 4:2 5:1 6:1 ; t=0.0s
+# level 4 -> 5 : parents=7 candidates=58 Ffree=58 distinct=26 ; by edges: 4:6 5:6 6:6 7:4 8:2 9:1 10:1 ; t=0.0s
+# level 5 -> 6 : parents=26 candidates=326 Ffree=326 distinct=138 ; by edges: 5:15 6:21 7:24 8:24 9:21 10:15 11:9 12:5 13:2 14:1 15:1 ; t=0.0s
+# level 6 -> 7 : parents=138 candidates=2505 Ffree=1030 distinct=537 ; by edges: 6:41 7:65 8:97 9:131 10:85 11:59 12:34 13:15 14:6 15:3 16:1 ; t=0.0s
+# level 7 -> 8 : parents=537 candidates=5862 Ffree=4947 distinct=2378 ; by edges: 7:115 8:221 9:402 10:600 11:575 12:238 13:133 14:59 15:23 16:9 17:3 ; t=0.0s
+# level 8 -> 9 : parents=2378 candidates=17492 Ffree=17492 distinct=9244 ; by edges: 8:124 9:767 10:1549 11:2622 12:2625 13:823 14:445 15:190 16:68 17:24 18:7 ; t=0.0s
+# level 9 -> 10 : parents=9244 candidates=72915 Ffree=72915 distinct=34518 ; by edges: 10:1126 11:6000 12:10739 13:11464 14:2798 15:1475 16:614 17:213 18:70 19:19 ; t=0.1s
+# level 10 -> 11 : parents=34518 candidates=290579 Ffree=290549 distinct=114409 ; by edges: 12:11575 13:41544 14:44876 15:9062 16:4620 17:1872 18:622 19:191 20:47 ; t=0.3s
+# level 11 -> 12 : parents=114409 candidates=985850 Ffree=985712 distinct=328756 ; by edges: 14:108995 15:168020 16:29234 17:14305 18:5698 19:1839 20:538 21:127 ; t=1.1s
+# level 12 -> 13 : parents=328756 candidates=2495497 Ffree=2493793 distinct=732622 ; by edges: 16:570901 17:94106 18:43431 19:17002 20:5345 21:1500 22:335 23:2 ; t=4.3s
+# level 13 -> 14 : parents=732622 candidates=1897195 Ffree=1883192 distinct=471393 ; by edges: 18:268058 19:131540 20:50873 21:15700 22:4275 23:932 24:15 ; t=11.5s
+# level 14 -> 15 : parents=471393 candidates=2589607 Ffree=2561594 distinct=562984 ; by edges: 20:348396 21:152845 22:46571 23:12410 24:2670 25:92 ; t=21.1s
+# level 15 -> 16 : parents=562984 candidates=2978003 Ffree=2951612 distinct=608912 ; by edges: 22:420877 23:141938 24:37461 25:8133 26:496 27:7 ; t=38.9s
+# level 16 -> 17 : parents=608912 candidates=2848475 Ffree=2803552 distinct=550803 ; by edges: 24:411283 25:110507 26:26428 27:2502 28:83 ; t=69.9s
+# level 17 -> 18 : parents=550803 candidates=591814 Ffree=514478 distinct=105361 ; by edges: 26:1935 27:90488 28:12193 29:738 30:7 ; t=113.8s
+# level 18 -> 19 : parents=105361 candidates=57307 Ffree=26731 distinct=6445 ; by edges: 29:877 30:5443 31:125 ; t=129.7s
+WITNESS n=20 m=9 edges=32 : 0-11 0-12 0-19 1-10 1-12 2-9 2-11 3-8 3-18 3-19 4-7 4-12 5-6 5-11 6-10 7-9 8-9 8-10 13-14 13-15 13-16 13-17 14-15 14-16 14-17 14-18 15-16 15-17 15-18 16-17 16-18 17-18
+WITNESS n=20 m=9 edges=33 : 0-11 0-12 0-19 1-10 1-12 2-9 2-11 3-8 3-18 3-19 4-7 4-12 5-6 5-11 6-10 7-9 8-9 8-10 13-14 13-15 13-16 13-17 13-18 14-15 14-16 14-17 14-18 15-16 15-17 15-18 16-17 16-18 17-18
+# level 19 -> 20 : parents=6445 candidates=16937 Ffree=6727 ; t=133.4s
+RESULT n=20 m=9 E=32 : FOUND max_edges=33 ; labelled-extension counts: 32:6676 33:51
+# total time 133.4s

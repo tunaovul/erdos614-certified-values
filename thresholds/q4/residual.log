@@ -1,0 +1,129 @@
+m=11 k=9 N=17 n=27 E=66
+   Z(1): survivors (s, b>=): [(15, 34), (16, 33)]  first fs,fu=[([4, 5, 11], [5, 8, 11])]
+   Z(2): survivors (s, b>=): [(18, 32)]  first fs,fu=[([3, 7, 11], [5, 6, 7, 11])]
+   Z(3): survivors (s, b>=): [(9, 41), (16, 33)]  first fs,fu=[([3, 4, 5, 7, 11], [3, 5, 11])]
+   Z(4): clean
+   Z(5): clean
+   Z(6): clean
+m=12 k=10 N=19 n=30 E=78
+   Z(1): clean
+   Z(2): clean
+   Z(3): clean
+   Z(4): clean
+   Z(5): clean
+   Z(6): clean
+   D0=1: direct chain None; max-order survivors (d,s) [(2, 10)]; chains for all r1: None
+   D0=2: direct chain None; max-order survivors (d,s) []; chains for all r1: None
+   D0=3: direct chain None; max-order survivors (d,s) []; chains for all r1: [(9, 10, 9), (10, 9, 9), (11, 9, 9)]
+   D0=4: direct chain None; max-order survivors (d,s) []; chains for all r1: [(8, 8, 8), (9, 8, 8), (10, 8, 8), (11, 8, 8)]
+   D0=5: direct chain None; max-order survivors (d,s) []; chains for all r1: [(7, 8, 7), (8, 7, 7), (9, 7, 7), (10, 7, 7), (11, 7, 7)]
+   D0=6: direct chain None; max-order survivors (d,s) []; chains for all r1: None
+m=13 k=11 N=22 n=34 E=92
+   Z(1): survivors (s, b>=): [(19, 51), (20, 50)]  first fs,fu=[([5, 6, 7, 13], [5, 9, 13])]
+   Z(2): survivors (s, b>=): [(12, 60), (17, 55), (18, 54)]  first fs,fu=[([3, 4, 5, 6, 7, 9, 13], [5, 13])]
+   Z(3): survivors (s, b>=): [(11, 60), (12, 59), (13, 58), (14, 57), (15, 56), (16, 55), (17, 54), (19, 52), (23, 48), (24, 47)]  first fs,fu=[([3, 5, 6, 7, 9, 13], [3, 9, 13])]
+   Z(4): clean
+   Z(5): clean
+   Z(6): clean
+m=14 k=12 N=23 n=36 E=105
+   Z(1): clean
+   Z(2): clean
+   Z(3): clean
+   Z(4): clean
+   Z(5): clean
+   Z(6): clean
+   D0=1: direct chain None; max-order survivors (d,s) [(2, 12)]; chains for all r1: None
+   D0=2: direct chain None; max-order survivors (d,s) []; chains for all r1: None
+   D0=3: direct chain None; max-order survivors (d,s) []; chains for all r1: [(11, 11, 11), (12, 11, 11), (13, 11, 11)]
+   D0=4: direct chain None; max-order survivors (d,s) []; chains for all r1: [(10, 10, 10), (11, 10, 10), (12, 10, 10), (13, 10, 10)]
+   D0=5: direct chain None; max-order survivors (d,s) []; chains for all r1: [(9, 10, 9), (10, 9, 9), (11, 9, 9), (12, 9, 9), (13, 9, 9)]
+   D0=6: direct chain None; max-order survivors (d,s) []; chains for all r1: [(8, 8, 9), (9, 8, 8), (10, 8, 8), (11, 8, 8), (12, 8, 8), (13, 8, 8)]
+m=15 k=13 N=26 n=40 E=121
+   Z(1): survivors (s, b>=): [(25, 70)]  first fs,fu=[([4, 5, 7, 8, 9, 15], [9, 15])]
+   Z(2): survivors (s, b>=): [(24, 73), (33, 64)]  first fs,fu=[([4, 5, 7, 8, 9, 15], [9, 12, 15])]
+   Z(3): survivors (s, b>=): [(22, 74), (25, 71), (26, 70), (28, 68), (29, 67), (30, 66), (31, 65), (32, 64)]  first fs,fu=[([7, 8, 9, 11, 15], [3, 9, 10, 11, 15])]
+   Z(4): clean
+   Z(5): clean
+   Z(6): clean
+m=16 k=14 N=28 n=43 E=137
+   Z(1): clean
+   Z(2): clean
+   Z(3): survivors (s, b>=): [(33, 77)]  first fs,fu=[([9, 10, 16], [3, 8, 9, 10, 11, 12, 16])]
+   Z(4): clean
+   Z(5): clean
+   Z(6): clean
+   D0=1: direct chain None; max-order survivors (d,s) [(2, 14)]; chains for all r1: None
+   D0=2: direct chain None; max-order survivors (d,s) []; chains for all r1: None
+m=17 k=15 N=31 n=47 E=155
+   Z(1): survivors (s, b>=): [(42, 82), (43, 81)]  first fs,fu=[([3, 10, 11, 17], [8, 9, 10, 11, 12, 13, 17])]
+   Z(2): survivors (s, b>=): [(39, 87), (40, 86), (41, 85), (42, 84)]  first fs,fu=[([3, 10, 11, 17], [8, 9, 10, 11, 12, 13, 17])]
+   Z(3): survivors (s, b>=): [(26, 100), (27, 99), (33, 92), (34, 91), (35, 90), (36, 89), (37, 88), (38, 87), (39, 86), (40, 85), (41, 84)]  first fs,fu=[([4, 5, 9, 10, 11, 13, 17], [3, 10, 11, 14, 17])]
+   Z(4): clean
+   Z(5): clean
+   Z(6): clean
+m=18 k=16 N=32 n=49 E=172
+   Z(1): clean
+   Z(2): clean
+   Z(3): clean
+   Z(4): clean
+   Z(5): clean
+   Z(6): clean
+   D0=1: direct chain None; max-order survivors (d,s) [(2, 16)]; chains for all r1: None
+   D0=2: direct chain None; max-order survivors (d,s) []; chains for all r1: None
+   D0=3: direct chain None; max-order survivors (d,s) []; chains for all r1: [(15, 15, 15), (16, 15, 15), (17, 15, 15)]
+   D0=4: direct chain None; max-order survivors (d,s) []; chains for all r1: [(14, 14, 14), (15, 14, 14), (16, 14, 14), (17, 14, 14)]
+   D0=5: direct chain None; max-order survivors (d,s) []; chains for all r1: [(13, 13, 13), (14, 13, 13), (15, 13, 13), (16, 13, 13), (17, 13, 13)]
+   D0=6: direct chain None; max-order survivors (d,s) []; chains for all r1: [(12, 12, 12), (13, 12, 12), (14, 12, 12), (15, 12, 12), (16, 12, 12), (17, 12, 12)]
+m=19 k=17 N=35 n=53 E=192
+   Z(1): clean
+   Z(2): clean
+   Z(3): survivors (s, b>=): [(50, 109), (51, 108)]  first fs,fu=[([3, 11, 13, 19], [3, 9, 10, 11, 12, 13, 14, 15, 19])]
+   Z(4): clean
+   Z(5): clean
+   Z(6): clean
+   D0=1: direct chain None; max-order survivors (d,s) [(2, 17)]; chains for all r1: None
+   D0=2: direct chain None; max-order survivors (d,s) []; chains for all r1: None
+m=20 k=18 N=37 n=56 E=212
+   Z(1): clean
+   Z(2): clean
+   Z(3): clean
+   Z(4): clean
+   Z(5): clean
+   Z(6): clean
+   D0=1: direct chain None; max-order survivors (d,s) [(2, 18)]; chains for all r1: None
+   D0=2: direct chain None; max-order survivors (d,s) []; chains for all r1: None
+   D0=3: direct chain None; max-order survivors (d,s) []; chains for all r1: [(17, 18, 17), (18, 17, 17), (19, 17, 17)]
+   D0=4: direct chain None; max-order survivors (d,s) []; chains for all r1: [(16, 16, 16), (17, 16, 16), (18, 16, 16), (19, 16, 16)]
+   D0=5: direct chain None; max-order survivors (d,s) []; chains for all r1: [(15, 15, 15), (16, 15, 15), (17, 15, 15), (18, 15, 15), (19, 15, 15)]
+   D0=6: direct chain None; max-order survivors (d,s) []; chains for all r1: [(14, 14, 14), (15, 14, 14), (16, 14, 14), (17, 14, 14), (18, 14, 14), (19, 14, 14)]
+m=21 k=19 N=40 n=60 E=234
+   Z(1): clean
+   Z(2): clean
+   Z(3): survivors (s, b>=): [(57, 139), (58, 138), (59, 137), (60, 136), (61, 135), (62, 134)]  first fs,fu=[([3, 12, 15, 17, 21], [3, 10, 11, 12, 13, 14, 15, 16, 17, 21])]
+   Z(4): clean
+   Z(5): clean
+   Z(6): clean
+   D0=1: direct chain None; max-order survivors (d,s) [(2, 19), (2, 171)]; chains for all r1: None
+   D0=2: direct chain None; max-order survivors (d,s) []; chains for all r1: None
+m=22 k=20 N=41 n=62 E=255
+   Z(1): clean
+   Z(2): clean
+   Z(3): clean
+   Z(4): clean
+   Z(5): clean
+   Z(6): clean
+   D0=1: direct chain None; max-order survivors (d,s) [(2, 20)]; chains for all r1: None
+   D0=2: direct chain None; max-order survivors (d,s) []; chains for all r1: None
+   D0=3: direct chain None; max-order survivors (d,s) []; chains for all r1: [(19, 19, 19), (20, 19, 19), (21, 19, 19)]
+   D0=4: direct chain None; max-order survivors (d,s) []; chains for all r1: [(18, 18, 18), (19, 18, 18), (20, 18, 18), (21, 18, 18)]
+   D0=5: direct chain None; max-order survivors (d,s) []; chains for all r1: [(17, 17, 17), (18, 17, 17), (19, 17, 17), (20, 17, 17), (21, 17, 17)]
+   D0=6: direct chain None; max-order survivors (d,s) []; chains for all r1: [(16, 16, 16), (17, 16, 16), (18, 16, 16), (19, 16, 16), (20, 16, 16), (21, 16, 16)]
+m=23 k=21 N=44 n=66 E=279
+   Z(1): clean
+   Z(2): clean
+   Z(3): survivors (s, b>=): [(72, 165), (73, 164), (74, 163)]  first fs,fu=[([3, 13, 17, 19, 23], [3, 11, 12, 13, 14, 15, 16, 17, 18, 19, 23])]
+   Z(4): clean
+   Z(5): clean
+   Z(6): clean
+   D0=1: direct chain None; max-order survivors (d,s) [(2, 21), (2, 210)]; chains for all r1: None
+   D0=2: direct chain None; max-order survivors (d,s) []; chains for all r1: None

@@ -1,0 +1,55 @@
+# exact n=11 m=30 E>=12 ; assumed upper bounds U_j (j=1..10): 0 1 2 3 4 5 7 8 9 11
+# level 1 feasible edge window [0,0]
+# level 2 feasible edge window [1,1]
+# level 3 feasible edge window [2,2]
+# level 4 feasible edge window [3,3]
+# level 5 feasible edge window [4,4]
+# level 6 feasible edge window [5,5]
+# level 7 feasible edge window [6,7]
+# level 8 feasible edge window [7,8]
+# level 9 feasible edge window [8,9]
+# level 10 feasible edge window [10,11]
+# level 11 feasible edge window [12,-1]
+# caps 3..8: 999 999 999 999 9 11
+# class constraint: nocap=1 CAP7=9 CAP8=11
+# level 1 -> 2 : parents=1 candidates=1 Ffree=1 distinct=1 ; by edges: 1:1 ; t=0.0s
+# level 2 -> 3 : parents=1 candidates=2 Ffree=2 distinct=1 ; by edges: 2:1 ; t=0.0s
+# level 3 -> 4 : parents=1 candidates=3 Ffree=3 distinct=2 ; by edges: 3:2 ; t=0.0s
+# level 4 -> 5 : parents=2 candidates=8 Ffree=8 distinct=3 ; by edges: 4:3 ; t=0.0s
+# level 5 -> 6 : parents=3 candidates=15 Ffree=15 distinct=6 ; by edges: 5:6 ; t=0.0s
+# level 6 -> 7 : parents=6 candidates=37 Ffree=37 distinct=12 ; by edges: 6:11 7:1 ; t=0.0s
+# level 7 -> 8 : parents=12 candidates=86 Ffree=86 distinct=26 ; by edges: 7:24 8:2 ; t=0.0s
+# level 8 -> 9 : parents=26 candidates=202 Ffree=202 distinct=55 ; by edges: 8:48 9:7 ; t=0.0s
+# level 9 -> 10 : parents=55 candidates=121 Ffree=68 distinct=23 ; by edges: 10:22 11:1 ; t=0.0s
+FINAL 12 700 280 140 a0 60 418 14 a 5 3 21
+WITNESS n=11 m=30 edges=12 : 0-8 0-9 0-10 1-7 1-9 2-6 2-8 3-5 3-7 4-5 4-6 5-10
+FINAL 12 300 680 140 a0 60 18 414 a 5 3 42
+FINAL 12 300 280 540 a0 60 18 14 40a 5 3 84
+FINAL 12 300 280 140 4a0 60 18 14 a 405 3 108
+FINAL 12 300 280 140 a0 460 18 14 a 5 403 210
+FINAL 12 600 300 280 140 a0 450 28 14 a 7 21
+FINAL 12 600 300 280 140 a0 50 428 14 a 7 41
+FINAL 12 500 280 240 4a0 60 18 14 a 201 106 9
+FINAL 12 500 280 240 a0 460 18 14 a 201 106 11
+FINAL 12 500 280 240 a0 60 418 14 a 201 106 21
+FINAL 12 600 500 280 140 220 110 88 44 2a 15 3
+FINAL 12 600 500 280 240 180 140 28 14 32 d 3
+FINAL 12 680 240 180 140 220 110 a 5 2c 13 1
+FINAL 12 280 640 180 140 220 110 a 5 2c 13 2
+FINAL 12 280 240 580 140 220 110 a 5 2c 13 4
+FINAL 12 280 240 180 540 220 110 a 5 2c 13 8
+FINAL 12 280 240 180 140 620 110 a 5 2c 13 10
+FINAL 12 280 240 180 140 220 510 a 5 2c 13 20
+FINAL 12 280 240 180 140 220 110 40a 5 2c 13 40
+FINAL 12 280 240 180 140 220 110 a 405 2c 13 80
+FINAL 12 280 240 180 140 220 110 a 5 42c 13 100
+FINAL 12 280 240 180 140 220 110 a 5 2c 413 200
+FINAL 12 500 300 280 240 4a0 50 28 14 3 e 11
+FINAL 12 500 300 280 240 a0 450 28 14 3 e 21
+FINAL 12 500 300 280 240 a0 50 428 14 3 e 41
+FINAL 12 500 300 280 240 a0 50 28 414 3 e 81
+FINAL 12 600 480 240 140 220 110 c 102 a8 15 3
+FINAL 12 600 480 300 240 120 50 28 102 94 d 3
+# level 10 -> 11 : parents=23 candidates=137 Ffree=28 ; t=0.0s
+RESULT n=11 m=30 E=12 : FOUND max_edges=12 ; labelled-extension counts: 12:28
+# total time 0.0s

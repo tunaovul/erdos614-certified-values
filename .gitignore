@@ -11,3 +11,18 @@ scratch/
 __pycache__/
 .venv/
 .DS_Store
+# thresholds/: compiled searches, regenerated lists and caches
+thresholds/x21_9/class
+thresholds/x21_9/exact0
+thresholds/x21_9/all8.txt
+thresholds/x21_9/bad15.txt
+thresholds/x22_25_9/class
+thresholds/x22_25_9/class5
+thresholds/x22_25_9/exact0
+thresholds/x22_25_9/verify9
+thresholds/x22_25_9/all8.txt
+thresholds/x22_25_9/girth19.log
+thresholds/x22_25_9/girth20.log
+thresholds/q7/brute
+thresholds/q7/*.pkl
+thresholds/regime2/regime

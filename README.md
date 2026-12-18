@@ -28,6 +28,39 @@ every size from 3 up to at least about $N/2$ (Mantel, the $C_4$ bound, and avera
 Then the other side has none in a whole window of sizes, which forces it to be a cycle or a small dense piece
 with one path attached, and the edges no longer add up to more than the bound.
 
+## Beyond $n = 2k+1$: the first seven thresholds
+
+For fixed $k$, write $q = n-k-1$ and compare $f(n,k)$ with the baseline $F(n,k) = \frac{(n-k-1)(n+k-2)}{2}$. The
+saving $F - f$ starts at 0 and goes up in steps as $q$ grows. The theorem above is about the first step, at $q = k$.
+[THRESHOLDS.md](THRESHOLDS.md) collects what we have on the first seven. Let $Q_j(k)$ be the first $q$ with saving at
+least $j$, and let $[P]$ be 1 if $P$ holds and 0 otherwise.
+
+| $j$ | $Q_j(k)$ | for |
+|---|---|---|
+| 1 | $k$ | every $k \ge 2$ |
+| 2 | $\lceil 3k/2 \rceil - 1$ | every $k \ge 4$ |
+| 3 | $2k-2$ | every $k \ge 6$ |
+| 4 | $\lceil 9k/4 \rceil - 3 + [k \equiv 3 \pmod 4]$ | every $k \ge 7$ |
+| 5 | $\lceil 8k/3 \rceil - 4 + [k \bmod 6 \in \lbrace 1,3 \rbrace]$ | every $k \ge 21$ |
+| 6 | $3k-5$ | every $k \ge 28$ |
+| 7 | $\lceil 10k/3 \rceil - 6 + [k \text{ odd}]$ | $k = 28$ and every $k \ge 30$ |
+
+At $k = 7$ the sixth formula fails: there $Q_6 = 18$ and not 16.
+
+**Status:** a claim, not a checked theorem. No human expert has checked any of it and none of it is formalized in
+Lean. The second to sixth thresholds were proved by GPT-6.3 Astra (OpenAI), the fourth a second time and the seventh by
+Claude, all starting from the theorem and the tables of this repository. Thirteen separate AI sessions refereed the
+material; their reports and code are included, and THRESHOLDS.md says for each statement how it was checked and what
+it depends on.
+
+**Compared with others:** Henriksson claims the first six formulas for $k \ge 2^{16}$, and Koch determines every
+fixed threshold for large $k$ (from $k+2 \ge 65\,536$ on) in terms of certain graph constants, both in unrefereed
+preprints; Caleshu claims the second one for $k \ge 660$. Ours reach down to small $k$, and as far as we could find
+that part is new. The
+constants behind the formulas, $1, \frac32, 2, \frac94, \frac83, 3, \frac{10}3$, are not new: they are a theorem of
+Kennard, Wiemeler and Wilking ([arXiv:2212.08152](https://arxiv.org/abs/2212.08152), JEMS 2025), found in a different
+context. Details are in [THRESHOLDS.md, Section 5](THRESHOLDS.md#5-comparison-with-the-preprints).
+
 ## Exact values for small $k$
 
 The first part of this repository computes and certifies $f(n,k)$ for small $k$ by computer. It gives the
@@ -238,12 +271,25 @@ tries to beat the $\mathrm{ex}^*$ values used (`anneal.c`, `adrv.sh`), and end-t
 loses the true maximum (`run_m_t.py`, `m11.sh`). Run them from a scratch directory that contains a `blob3` build;
 their outputs are the `*.txt` files next to them.
 
+### The seven thresholds (about 40 minutes in total)
+
+The commands, with times and expected last lines, are in
+[THRESHOLDS.md, Section 7](THRESHOLDS.md#7-how-to-reproduce). A quick taste, from the root of the repository:
+
+```
+python3 -B thresholds/kernels3.py              # 1 s, ends with "Kernel checks passed."
+python3 -B thresholds/verify3.py               # 40 s, ends with "All bounds passed."
+python3 -B thresholds/q7/ep2/verify7b.py 30 657     # 30 s, unresolved only for m = 30..38
+```
+
 ## What's here
 
 | Folder | What it is |
 |---|---|
 | `PROOF_ALL_K.md` | The proof for all $k \ge 2$: every lemma with its proof, the base cases and which logs certify them, the tests, status, prior work |
 | `allk/` | Base-case check, tests of the proof's lemmas and arithmetic, and the tests written by the two referee passes |
+| `THRESHOLDS.md` | The first seven thresholds of $f(n,k)$: statements, status, comparison with the preprints, commands |
+| `thresholds/` | Proofs, programs, logs and referee reports for THRESHOLDS.md (it has its own README) |
 | `WRITEUP.md` | The computer certification for $k \le 13$: method with all proofs, what is and isn't verified, prior work |
 | `exact/` | Solver 1 (`exact.c`), its chain driver, brute-force cross-checks, logs of every run, 105 extremal graphs |
 | `check2/` | Solver 2, written independently (`gen.c`, canonical augmentation), its logs and verifier |
@@ -270,7 +316,8 @@ work. Full references and links:
 [WRITEUP.md, Section 6](WRITEUP.md#6-prior-work-and-credits).
 
 AI use: the proof, the code, the computations, the referee passes and most of the text were done with
-Anthropic's Claude models.
+Anthropic's Claude models. The proofs of the second to sixth thresholds and their programs are by GPT-6.3 Astra
+(OpenAI).
 
 ## License
 

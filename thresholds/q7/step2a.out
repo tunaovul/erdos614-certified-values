@@ -1,0 +1,65 @@
+g=7 H7=19 candidates=41 minorder=19 extremal kernels=[0, 1, 3, 5, 6, 13, 16, 19] designated min order=20 OK
+g=8 H7=21 candidates=20 minorder=21 extremal kernels=[0, 1] designated min order=22 OK
+g=9 H7=25 candidates=20 minorder=25 extremal kernels=[0] designated min order=26 OK
+g=10 H7=28 candidates=20 minorder=28 extremal kernels=[0, 1] designated min order=29 OK
+g=11 H7=32 candidates=20 minorder=32 extremal kernels=[0] designated min order=33 OK
+g=12 H7=34 candidates=2 minorder=34 extremal kernels=[0] designated min order=35 OK
+g=13 H7=39 candidates=20 minorder=39 extremal kernels=[0, 1] designated min order=40 OK
+g=14 H7=41 candidates=2 minorder=41 extremal kernels=[0] designated min order=42 OK
+g=15 H7=45 candidates=2 minorder=45 extremal kernels=[0] designated min order=46 OK
+g=16 H7=48 candidates=2 minorder=48 extremal kernels=[0, 1] designated min order=49 OK
+g=17 H7=52 candidates=2 minorder=52 extremal kernels=[0] designated min order=53 OK
+g=18 H7=54 candidates=2 minorder=54 extremal kernels=[0] designated min order=55 OK
+g=19 H7=59 candidates=2 minorder=59 extremal kernels=[0] designated min order=60 OK
+g=20 H7=61 candidates=2 minorder=61 extremal kernels=[0] designated min order=62 OK
+g=21 H7=65 candidates=2 minorder=65 extremal kernels=[0] designated min order=66 OK
+g=22 H7=68 candidates=2 minorder=68 extremal kernels=[0] designated min order=69 OK
+g=23 H7=72 candidates=2 minorder=72 extremal kernels=[0] designated min order=73 OK
+g=24 H7=74 candidates=2 minorder=74 extremal kernels=[0] designated min order=75 OK
+g=25 H7=79 candidates=2 minorder=79 extremal kernels=[0] designated min order=80 OK
+g=26 H7=81 candidates=2 minorder=81 extremal kernels=[0] designated min order=82 OK
+g=27 H7=85 candidates=2 minorder=85 extremal kernels=[0] designated min order=86 OK
+g=28 H7=88 candidates=2 minorder=88 extremal kernels=[0] designated min order=89 OK
+g=29 H7=92 candidates=2 minorder=92 extremal kernels=[0] designated min order=93 OK
+g=30 H7=94 candidates=1 minorder=94 extremal kernels=[0] designated min order=95 OK
+g=31 H7=99 candidates=2 minorder=99 extremal kernels=[0] designated min order=100 OK
+g=32 H7=101 candidates=2 minorder=101 extremal kernels=[0] designated min order=102 OK
+g=33 H7=105 candidates=2 minorder=105 extremal kernels=[0] designated min order=106 OK
+g=34 H7=108 candidates=2 minorder=108 extremal kernels=[0] designated min order=109 OK
+g=35 H7=112 candidates=2 minorder=112 extremal kernels=[0] designated min order=113 OK
+g=36 H7=114 candidates=1 minorder=114 extremal kernels=[0] designated min order=115 OK
+g=37 H7=119 candidates=2 minorder=119 extremal kernels=[0] designated min order=120 OK
+g=38 H7=121 candidates=1 minorder=121 extremal kernels=[0] designated min order=122 OK
+g=39 H7=125 candidates=2 minorder=125 extremal kernels=[0] designated min order=126 OK
+g=40 H7=128 candidates=2 minorder=128 extremal kernels=[0] designated min order=129 OK
+g=41 H7=132 candidates=2 minorder=132 extremal kernels=[0] designated min order=133 OK
+g=42 H7=134 candidates=1 minorder=134 extremal kernels=[0] designated min order=135 OK
+g=43 H7=139 candidates=2 minorder=139 extremal kernels=[0] designated min order=140 OK
+g=44 H7=141 candidates=1 minorder=141 extremal kernels=[0] designated min order=142 OK
+g=45 H7=145 candidates=2 minorder=145 extremal kernels=[0] designated min order=146 OK
+g=46 H7=148 candidates=1 minorder=148 extremal kernels=[0] designated min order=149 OK
+g=47 H7=152 candidates=2 minorder=152 extremal kernels=[0] designated min order=153 OK
+g=48 H7=154 candidates=1 minorder=154 extremal kernels=[0] designated min order=155 OK
+g=49 H7=159 candidates=2 minorder=159 extremal kernels=[0] designated min order=160 OK
+g=50 H7=161 candidates=1 minorder=161 extremal kernels=[0] designated min order=162 OK
+g=51 H7=165 candidates=1 minorder=165 extremal kernels=[0] designated min order=166 OK
+g=52 H7=168 candidates=1 minorder=168 extremal kernels=[0] designated min order=169 OK
+g=53 H7=172 candidates=2 minorder=172 extremal kernels=[0] designated min order=173 OK
+g=54 H7=174 candidates=1 minorder=174 extremal kernels=[0] designated min order=175 OK
+g=55 H7=179 candidates=2 minorder=179 extremal kernels=[0] designated min order=180 OK
+g=56 H7=181 candidates=1 minorder=181 extremal kernels=[0] designated min order=182 OK
+g=57 H7=185 candidates=1 minorder=185 extremal kernels=[0] designated min order=186 OK
+g=58 H7=188 candidates=1 minorder=188 extremal kernels=[0] designated min order=189 OK
+g=59 H7=192 candidates=1 minorder=192 extremal kernels=[0] designated min order=193 OK
+g=60 H7=194 candidates=1 minorder=194 extremal kernels=[0] designated min order=195 OK
+g=61 H7=199 candidates=2 minorder=199 extremal kernels=[0] designated min order=200 OK
+g=62 H7=201 candidates=1 minorder=201 extremal kernels=[0] designated min order=202 OK
+g=63 H7=205 candidates=1 minorder=205 extremal kernels=[0] designated min order=206 OK
+g=64 H7=208 candidates=1 minorder=208 extremal kernels=[0] designated min order=209 OK
+g=65 H7=212 candidates=1 minorder=212 extremal kernels=[0] designated min order=213 OK
+g=66 H7=214 candidates=1 minorder=214 extremal kernels=[0] designated min order=215 OK
+g=67 H7=219 candidates=1 minorder=219 extremal kernels=[0] designated min order=220 OK
+g=68 H7=221 candidates=1 minorder=221 extremal kernels=[0] designated min order=222 OK
+g=69 H7=225 candidates=1 minorder=225 extremal kernels=[0] designated min order=226 OK
+g=70 H7=228 candidates=1 minorder=228 extremal kernels=[0] designated min order=229 OK
+mismatches: 0

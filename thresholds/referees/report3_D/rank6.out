@@ -1,0 +1,25 @@
+rank 6: 388 cubic multigraphs; smallest real W/g: [3.0, 3.0, 3.0, 3.1]
+ g=7: min W=22 (order 17) claimed order bound 16  designated min order >16 claimed 17  #extremal kernels 2 OK notsharp dnotsharp
+ g=8: min W=24 (order 19) claimed order bound 19  designated min order 20 claimed 20  #extremal kernels 3 OK sharp dsharp
+ g=9: min W=27 (order 22) claimed order bound 22  designated min order 23 claimed 23  #extremal kernels 1 OK sharp dsharp
+ g=10: min W=30 (order 25) claimed order bound 25  designated min order 26 claimed 26  #extremal kernels 1 OK sharp dsharp
+ g=11: min W=33 (order 28) claimed order bound 28  designated min order 29 claimed 29  #extremal kernels 1 OK sharp dsharp
+ g=12: min W=36 (order 31) claimed order bound 31  designated min order 32 claimed 32  #extremal kernels 3 OK sharp dsharp
+ g=13: min W=39 (order 34) claimed order bound 34  designated min order 35 claimed 35  #extremal kernels 1 OK sharp dsharp
+ g=14: min W=42 (order 37) claimed order bound 37  designated min order 38 claimed 38  #extremal kernels 1 OK sharp dsharp
+ g=15: min W=45 (order 40) claimed order bound 40  designated min order 41 claimed 41  #extremal kernels 1 OK sharp dsharp
+ g=16: min W=48 (order 43) claimed order bound 43  designated min order 44 claimed 44  #extremal kernels 3 OK sharp dsharp
+ g=17: min W=51 (order 46) claimed order bound 46  designated min order 47 claimed 47  #extremal kernels 1 OK sharp dsharp
+ g=18: min W=54 (order 49) claimed order bound 49  designated min order 50 claimed 50  #extremal kernels 1 OK sharp dsharp
+ g=19: min W=57 (order 52) claimed order bound 52  designated min order 53 claimed 53  #extremal kernels 1 OK sharp dsharp
+ g=20: min W=60 (order 55) claimed order bound 55  designated min order 56 claimed 56  #extremal kernels 3 OK sharp dsharp
+ g=21: min W=63 (order 58) claimed order bound 58  designated min order 59 claimed 59  #extremal kernels 1 OK sharp dsharp
+ g=22: min W=66 (order 61) claimed order bound 61  designated min order 62 claimed 62  #extremal kernels 1 OK sharp dsharp
+ g=23: min W=69 (order 64) claimed order bound 64  designated min order 65 claimed 65  #extremal kernels 1 OK sharp dsharp
+ g=24: min W=72 (order 67) claimed order bound 67  designated min order 68 claimed 68  #extremal kernels 3 OK sharp dsharp
+ g=25: min W=75 (order 70) claimed order bound 70  designated min order 71 claimed 71  #extremal kernels 1 OK sharp dsharp
+ g=26: min W=78 (order 73) claimed order bound 73  designated min order 74 claimed 74  #extremal kernels 1 OK sharp dsharp
+ g=27: min W=81 (order 76) claimed order bound 76  designated min order 77 claimed 77  #extremal kernels 1 OK sharp dsharp
+ g=28: min W=84 (order 79) claimed order bound 79  designated min order 80 claimed 80  #extremal kernels 3 OK sharp dsharp
+ g=29: min W=87 (order 82) claimed order bound 82  designated min order 83 claimed 83  #extremal kernels 1 OK sharp dsharp
+ g=30: min W=90 (order 85) claimed order bound 85  designated min order 86 claimed 86  #extremal kernels 1 OK sharp dsharp

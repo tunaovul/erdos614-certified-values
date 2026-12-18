@@ -1,0 +1,17 @@
+# exact n=5 m=9 E>=7 ; assumed upper bounds U_j (j=1..4): 0 1 3 6
+# level 1 feasible edge window [0,0]
+# level 2 feasible edge window [1,1]
+# level 3 feasible edge window [3,3]
+# level 4 feasible edge window [5,6]
+# level 5 feasible edge window [7,-1]
+# class constraint: nocap=0 CAP7=9 CAP8=11
+# level 1 -> 2 : parents=1 candidates=1 Ffree=1 distinct=1 ; by edges: 1:1 ; t=0.0s
+# level 2 -> 3 : parents=1 candidates=1 Ffree=1 distinct=1 ; by edges: 3:1 ; t=0.0s
+# level 3 -> 4 : parents=1 candidates=4 Ffree=4 distinct=2 ; by edges: 5:1 6:1 ; t=0.0s
+WITNESS n=5 m=9 edges=7 : 0-2 0-3 0-4 1-2 1-3 1-4 2-3
+WITNESS n=5 m=9 edges=8 : 0-2 0-3 0-4 1-2 1-3 1-4 2-3 2-4
+WITNESS n=5 m=9 edges=9 : 0-1 0-2 0-3 0-4 1-2 1-3 1-4 2-3 2-4
+WITNESS n=5 m=9 edges=10 : 0-1 0-2 0-3 0-4 1-2 1-3 1-4 2-3 2-4 3-4
+# level 4 -> 5 : parents=2 candidates=23 Ffree=23 ; t=0.0s
+RESULT n=5 m=9 E=7 : FOUND max_edges=10 ; labelled-extension counts: 7:10 8:8 9:4 10:1
+# total time 0.0s

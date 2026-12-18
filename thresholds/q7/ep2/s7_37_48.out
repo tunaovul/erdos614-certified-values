@@ -1,0 +1,14 @@
+stage 7  k=37 m=39 H_7=119 : saving<=6 at N=H_7-1: True ; saving<=7 at N=H_7: True
+stage 7  k=38 m=40 H_7=121 : saving<=6 at N=H_7-1: True ; saving<=7 at N=H_7: True
+stage 7  k=39 m=41 H_7=125 : saving<=6 at N=H_7-1: True ; saving<=7 at N=H_7: True
+stage 7  k=40 m=42 H_7=128 : saving<=6 at N=H_7-1: True ; saving<=7 at N=H_7: True
+stage 7  k=41 m=43 H_7=132 : saving<=6 at N=H_7-1: True ; saving<=7 at N=H_7: True
+stage 7  k=42 m=44 H_7=134 : saving<=6 at N=H_7-1: True ; saving<=7 at N=H_7: True
+stage 7  k=43 m=45 H_7=139 : saving<=6 at N=H_7-1: True ; saving<=7 at N=H_7: True
+stage 7  k=44 m=46 H_7=141 : saving<=6 at N=H_7-1: True ; saving<=7 at N=H_7: True
+stage 7  k=45 m=47 H_7=145 : saving<=6 at N=H_7-1: True ; saving<=7 at N=H_7: True
+stage 7  k=46 m=48 H_7=148 : saving<=6 at N=H_7-1: True ; saving<=7 at N=H_7: True
+stage 7  k=47 m=49 H_7=152 : saving<=6 at N=H_7-1: True ; saving<=7 at N=H_7: True
+stage 7  k=48 m=50 H_7=154 : saving<=6 at N=H_7-1: True ; saving<=7 at N=H_7: True
+certified pre-jump k: [37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48]
+certified jump k: [37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48]
