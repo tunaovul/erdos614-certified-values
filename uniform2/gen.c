@@ -12,7 +12,7 @@
  *
  * Method: vertex extension by a minimum-degree vertex with isomorph rejection
  * (canonical form + hash set), pruned by a feasibility table on (level, edges, min degree).
- * See context/Erdos614/attempts/exact_1.md for the soundness proof.
+ * See the exact_1 note for the soundness proof.
  */
 #include <stdio.h>
 #include <stdlib.h>

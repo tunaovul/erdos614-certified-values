@@ -1,4 +1,4 @@
-/* blob.c -- two-blob profile check for Erdos #614 (see context/Erdos614/attempts/uniform_2.md, section 2).
+/* blob.c -- two-blob profile check for Erdos #614 (see the uniform_2 note, section 2).
  * H = S u U, |S| = ns, delta(H[S]) >= 2, every u in U has <= 1 neighbour in S (T = set of attached u).
  * Necessary condition for H to be F_m-free, for X subset of U, |X| = j, W subset of S, |W| = r = m-j:
  *   X has no vertex of X-degree 0, E1(X) = {X-degree 1} subset of T, a = |E1(X)| <= 2   ("demand (r,a)")

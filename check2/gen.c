@@ -1,6 +1,6 @@
 // Independent exhaustive solver for ex*(n,m) (Erdos #614), check2.
 // Method: isomorph-free DFS by canonical augmentation (McKay-style canonical parent test),
-// no stored levels.  See ../../../../context/Erdos614/attempts/exact_check2.md for soundness.
+// no stored levels.  See the exact_check2 note for soundness.
 // usage: gen n m E U_1 ... U_{n-1} [mode [mod res splitlevel]]
 //   mode 0: decide max edges among F_m-free graphs on n vertices with >= E edges
 //   mode 1: list all classes at level n (use E=0, U_j=C(j,2)); prints classes and labelled counts per e

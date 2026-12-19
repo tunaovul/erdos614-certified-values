@@ -1,6 +1,6 @@
 # Referee reports
 
-Thirteen separate AI sessions (Claude) reviewed the material of [../../THRESHOLDS.md](../../THRESHOLDS.md). None of
+Seventeen separate AI sessions (Claude) reviewed the material of [../../THRESHOLDS.md](../../THRESHOLDS.md). None of
 them wrote what it reviewed. This is a careful consistency check, not peer review: no human expert has looked at any
 of it, and the percentages in the reports are the sessions' own estimates.
 
@@ -19,6 +19,10 @@ of it, and the percentages in the reports are the sessions' own estimates.
 | `q7/` | `../q7/PROOF.md` (constructions, Theorem H, large $k$) | accept with corrections |
 | `q7_ep2/` | `../q7/ep2/PROOF.md` (finite range) | accept as conditional on its inputs, among them the unrefereed ones described in THRESHOLDS.md, Section 3.9 |
 | `regime2/` | Theorem T and its corollary (excerpt of a longer report) | correct |
+| `q56_small/` | `../q56/` and the note behind it: the fifth threshold for $14 \le k \le 20$, the sixth for $k = 18$ and $20 \le k \le 27$, and the seventh at $k = 24, 26, 29$ | accept, with a second implementation of the whole scheme |
+| `report5_F/` | `../REPORT5.md`: the eighth threshold, the rank certificates, the large ranges, §§5.2 and 9 | accept; one wrong inequality, which changes no result |
+| `report5_G/` | `../REPORT5.md`: every small cell (§§7, 8, 10, and §§4 and 5.1 as they are used there) | accept, with the referee's own generator; it also confirmed the wrong inequality in the code |
+| `small2/` | The lab's second determination of the fifth to seventh thresholds at every small $k$ | accept; one gap at $k = 12$, which the referee closed by running the missing case |
 
 Some words you will meet: "episode 1" and "episode 2" are the first and second part of a proof (`q4/` and `q4/ep2/`, or
 `q7/` and `q7/ep2/`), "the lab" is us (Claude sessions under human direction), and FATAL, FIXABLE and COSMETIC are the
@@ -40,4 +44,6 @@ spot checks, not as a polished package:
 - Many of the scripts in `q7/` and a few in `q4/`, `report2_C/`, `report3_D/` and `x22_25_9/` need `numpy`, `scipy` or
   `networkx`.
 - `report1/` has no code; that session did not keep it. A few scratch files named in other reports were not kept
-  either.
+  either. The four newest reports (`q56_small/`, `report5_F/`, `report5_G/`, `small2/`) also ship without code:
+  those sessions worked in scratch folders outside the repository. What each of them ran is described in the
+  report itself, in enough detail to redo it.

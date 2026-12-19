@@ -28,11 +28,11 @@ every size from 3 up to at least about $N/2$ (Mantel, the $C_4$ bound, and avera
 Then the other side has none in a whole window of sizes, which forces it to be a cycle or a small dense piece
 with one path attached, and the edges no longer add up to more than the bound.
 
-## Beyond $n = 2k+1$: the first seven thresholds
+## Beyond $n = 2k+1$: the first eight thresholds
 
 For fixed $k$, write $q = n-k-1$ and compare $f(n,k)$ with the baseline $F(n,k) = \frac{(n-k-1)(n+k-2)}{2}$. The
 saving $F - f$ starts at 0 and goes up in steps as $q$ grows. The theorem above is about the first step, at $q = k$.
-[THRESHOLDS.md](THRESHOLDS.md) collects what we have on the first seven. Let $Q_j(k)$ be the first $q$ with saving at
+[THRESHOLDS.md](THRESHOLDS.md) collects what we have on the first eight. Let $Q_j(k)$ be the first $q$ with saving at
 least $j$, and let $[P]$ be 1 if $P$ holds and 0 otherwise.
 
 | $j$ | $Q_j(k)$ | for |
@@ -41,23 +41,30 @@ least $j$, and let $[P]$ be 1 if $P$ holds and 0 otherwise.
 | 2 | $\lceil 3k/2 \rceil - 1$ | every $k \ge 4$ |
 | 3 | $2k-2$ | every $k \ge 6$ |
 | 4 | $\lceil 9k/4 \rceil - 3 + [k \equiv 3 \pmod 4]$ | every $k \ge 7$ |
-| 5 | $\lceil 8k/3 \rceil - 4 + [k \bmod 6 \in \lbrace 1,3 \rbrace]$ | every $k \ge 21$ |
-| 6 | $3k-5$ | every $k \ge 28$ |
-| 7 | $\lceil 10k/3 \rceil - 6 + [k \text{ odd}]$ | $k = 28$ and every $k \ge 30$ |
+| 5 | $\lceil 8k/3 \rceil - 4 + [k \bmod 6 \in \lbrace 1,3 \rbrace]$ | every $k \ge 7$ |
+| 6 | $3k-5$ | every $k \ge 8$ except $k = 10, 14$ |
+| 7 | $\lceil 10k/3 \rceil - 6 + [k \text{ odd}]$ | every $k \ge 9$ except $k = 10, 14$ |
+| 8 | $21a + (0,6,8,12,15,20)_r - 7 + [r \in \lbrace 2,4 \rbrace]$, where $k = 6a+r$ | $k = 8$ and every $k \ge 15$ |
 
-At $k = 7$ the sixth formula fails: there $Q_6 = 18$ and not 16.
+At each exception the threshold is one higher than the formula, except $Q_8(10)$, which is two higher. Below those
+ranges the formulas fail too, and all eight positions are now known for every $2 \le k \le 14$ as well; the table is
+in THRESHOLDS.md, together with the reason every failure happens (at those $k$ the best metric graph has no integer
+realisation without a cycle of length exactly $k+2$).
 
 **Status:** a claim, not a checked theorem. No human expert has checked any of it and none of it is formalized in
-Lean. The second to sixth thresholds were proved by GPT-6.3 Astra (OpenAI), the fourth a second time and the seventh by
-Claude, all starting from the theorem and the tables of this repository. Thirteen separate AI sessions refereed the
-material; their reports and code are included, and THRESHOLDS.md says for each statement how it was checked and what
-it depends on.
+Lean. The second, third, fifth, sixth and eighth thresholds were proved by GPT-6.3 Astra (OpenAI), the fourth by
+Astra and a second time by Claude, and the seventh by Claude for large $k$ and by Astra at small $k$; Claude also
+determined the fifth to seventh at every small $k$ a second time, with its own programs, and the two sides agree
+everywhere. All of it starts from the theorem and the tables of this repository. Seventeen separate AI sessions
+refereed the material; their reports are included, and THRESHOLDS.md says for each statement how it was checked and
+what it depends on. One report, which carries eight of the eighth-threshold values and a general theorem about
+fixed rank, has no referee; THRESHOLDS.md marks it.
 
 **Compared with others:** Henriksson claims the first six formulas for $k \ge 2^{16}$, and Koch determines every
-fixed threshold for large $k$ (from $k+2 \ge 65\,536$ on) in terms of certain graph constants, both in unrefereed
+fixed threshold for large $k$ (from $k+2 \ge 65536$ on) in terms of certain graph constants, both in unrefereed
 preprints; Caleshu claims the second one for $k \ge 660$. Ours reach down to small $k$, and as far as we could find
 that part is new. The
-constants behind the formulas, $1, \frac32, 2, \frac94, \frac83, 3, \frac{10}3$, are not new: they are a theorem of
+constants behind the formulas, $1, \frac32, 2, \frac94, \frac83, 3, \frac{10}3, \frac72$, are not new: they are a theorem of
 Kennard, Wiemeler and Wilking ([arXiv:2212.08152](https://arxiv.org/abs/2212.08152), JEMS 2025), found in a different
 context. Details are in [THRESHOLDS.md, Section 5](THRESHOLDS.md#5-comparison-with-the-preprints).
 
@@ -271,10 +278,12 @@ tries to beat the $\mathrm{ex}^*$ values used (`anneal.c`, `adrv.sh`), and end-t
 loses the true maximum (`run_m_t.py`, `m11.sh`). Run them from a scratch directory that contains a `blob3` build;
 their outputs are the `*.txt` files next to them.
 
-### The seven thresholds (about 40 minutes in total)
+### The thresholds (about 40 minutes in total)
 
 The commands, with times and expected last lines, are in
-[THRESHOLDS.md, Section 7](THRESHOLDS.md#7-how-to-reproduce). A quick taste, from the root of the repository:
+[THRESHOLDS.md, Section 7](THRESHOLDS.md#7-how-to-reproduce). They cover everything up to and including the seventh
+threshold; the programs behind the two newest reports are not in this repository, as Section 7 explains. A quick
+taste, from the root of the repository:
 
 ```
 python3 -B thresholds/kernels3.py              # 1 s, ends with "Kernel checks passed."
@@ -288,7 +297,7 @@ python3 -B thresholds/q7/ep2/verify7b.py 30 657     # 30 s, unresolved only for 
 |---|---|
 | `PROOF_ALL_K.md` | The proof for all $k \ge 2$: every lemma with its proof, the base cases and which logs certify them, the tests, status, prior work |
 | `allk/` | Base-case check, tests of the proof's lemmas and arithmetic, and the tests written by the two referee passes |
-| `THRESHOLDS.md` | The first seven thresholds of $f(n,k)$: statements, status, comparison with the preprints, commands |
+| `THRESHOLDS.md` | The first eight thresholds of $f(n,k)$: statements, status, comparison with the preprints, commands |
 | `thresholds/` | Proofs, programs, logs and referee reports for THRESHOLDS.md (it has its own README) |
 | `WRITEUP.md` | The computer certification for $k \le 13$: method with all proofs, what is and isn't verified, prior work |
 | `exact/` | Solver 1 (`exact.c`), its chain driver, brute-force cross-checks, logs of every run, 105 extremal graphs |
@@ -308,7 +317,7 @@ The problem is Erdős's, from the Faudree–Rousseau–Schelp list (1997). The c
 Tang and Ma. The baseline construction and the near-diagonal cases are Erdős–Reid–Schelp–Staton (1996) and
 Pikhurko–Thomason (2002). Caleshu claims the whole range $n \le 2k$ for all $k$ (paper proof, unreviewed) and
 has a Lean proof for $n \le (3k+2)/2$. For large $k$, Caleshu ($k \ge 660$), Koch ($k \ge 1022$), Yi Yu
-($k \ge 296\,099$) and Henriksson ($k \ge 2^{16}$) give the value at $2k+1$ in unrefereed preprints; all agree
+($k \ge 296099$) and Henriksson ($k \ge 2^{16}$) give the value at $2k+1$ in unrefereed preprints; all agree
 with ours. Earlier small tables: OEIS A006855/A400809 ($k = 2$), A400627/A400628 ($k = 3$), and Shmalo
 ($k = 4, 5, 6$). The graph giving the upper bound at $n = 2k+1$ appears in Caleshu's, Yu's and Koch's
 work. Full references and links:
@@ -316,8 +325,8 @@ work. Full references and links:
 [WRITEUP.md, Section 6](WRITEUP.md#6-prior-work-and-credits).
 
 AI use: the proof, the code, the computations, the referee passes and most of the text were done with
-Anthropic's Claude models. The proofs of the second to sixth thresholds and their programs are by GPT-6.3 Astra
-(OpenAI).
+Anthropic's Claude models. The proofs of the second, third, fifth, sixth and eighth thresholds, the fourth as
+well, the seventh at small $k$, and their programs are by GPT-6.3 Astra (OpenAI).
 
 ## License
 

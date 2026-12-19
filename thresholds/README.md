@@ -8,6 +8,8 @@ in Lean.
 | Where | What |
 |---|---|
 | `REPORT.md`, `REPORT2.md`, `REPORT3.md` | The proofs by GPT-6.3 Astra (OpenAI), as written: second threshold; second to fourth; fourth to sixth |
+| `REPORT5.md` | Astra again: fifth to eighth thresholds, the rank-8 order formula, every small $k$, and all $k$ up to 699 and beyond. Its programs are **not** shipped here |
+| `REPORT8.md` | Astra again: the remaining eighth-threshold positions and the fixed-rank theorem. Programs not shipped, and **no referee has read it** |
 | `verify.py`, `check.py` | Programs of REPORT.md |
 | `verify2.py`, `audit2.py` | Programs of REPORT2.md |
 | `verify3.py`, `kernels3.py` | Programs of REPORT3.md |
@@ -16,11 +18,11 @@ in Lean.
 | `x21_9/` | The case $k = 7$ of the fourth threshold: $X(21,9) = 44$ |
 | `x22_25_9/` | $k = 7$, fifth and sixth thresholds: $X(22,9), \dots, X(25,9)$ |
 | `q7/`, `q7/ep2/` | Seventh threshold: kernels, constructions, shrink lemma, finite range |
-| `q56/` | A program that `q7/ep2/s7.py` imports. Its own results on the fifth and sixth thresholds are unrefereed and not claimed |
+| `q56/` | The program behind the fifth threshold for $14 \le k \le 20$, the sixth for $k = 18$ and $20 \le k \le 27$, and the seventh at $k = 24, 26, 29$; `q7/ep2/s7.py` imports it. A referee has now read it (`referees/q56_small/`) |
 | `regime2/` | Search program behind the examples for the parity theorem (Theorem T, proved in THRESHOLDS.md) |
-| `referees/` | The thirteen AI referee reports and the code those sessions wrote |
+| `referees/` | The seventeen AI referee reports and, for the older ones, the code those sessions wrote |
 
-## Reading the three reports
+## Reading Astra's reports
 
 - They number their formulas with `\tag`, and some formulas contain `\{ \}` or a `<` without spaces. GitHub does not
   render all of that, so they are best read in a Markdown viewer with full LaTeX support (or as plain text). We left
@@ -30,6 +32,13 @@ in Lean.
   `materials/Erdos614_uniform.md` (now [../PROOF_ALL_K.md](../PROOF_ALL_K.md)), `materials/plateau2_1.md`,
   `materials2/` and `materials3/` are the prompt and background files Astra was given: our earlier attempts and
   referee reports. The referee reports are in `referees/`.
+- The programs of `REPORT5.md` and `REPORT8.md` are not in this repository, so the eighth threshold and the
+  small-$k$ fifth to seventh thresholds cannot be re-run from here. Each report's own reproduction section names
+  its scripts and the output they should print, and the two referee reports say what those sessions ran instead.
+- `REPORT5.md` §4.3 states one inequality wrongly (too strong by a factor of two), and its programs use the wrong
+  form as well. Referee F found it in the text, referee G found it in the code, and both a proof and a full rerun
+  show that no result changes; `REPORT8.md` §1 carries the correction. See
+  [../THRESHOLDS.md](../THRESHOLDS.md#11-one-corrected-inequality), Section 1.1.
 - `REPORT.md` is the first version and is kept for the record. Its referee found two small slips, which REPORT2
   corrects. The start of REPORT3 lists the corrections to REPORT2. For the second threshold please read REPORT2.
 
