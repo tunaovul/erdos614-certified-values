@@ -74,7 +74,7 @@ Together with REPORT5 the complete row at $k=2,\ldots,14$ is
 $$9,9,13,13,19,21,23,26,32,34,35,41,45.$$
 For $k\ge15$ it is $H_8(k)+[k\bmod6\in\{2,4\}]$, with $H_8(6a+r)=21a+(0,6,8,12,15,20)_r-7$. These are positions, with no inference of an eighth jump of size one at every small $k$.
 
-**Inputs and scope.** I use REPORT5's §1 inputs, its rank and metric bounds, §§4,7–8's reductions, profiles, edge bounds and search methods with §1 above correcting §4.3, and the established earlier positions as in the question. In particular the minimum-degree-three steps use $Q_7(7),Q_7(9),Q_7(12)=20,25,34$, respectively. Section 4 below starts from $Q_6(6)=16$ and independently proves $Q_7(6)$. Thus these finite results are **CONDITIONAL** on those inputs in the same sense as REPORT5. They do not rely on Koch or on the lab's second small-$k$ computation. Section 3 is an independent general proof. **CONJECTURE** — none used or required.
+**Inputs and scope.** I use REPORT5's §1 inputs, its rank and metric bounds, §§4,7–8's reductions, profiles, edge bounds and search methods with §1 above correcting §4.3, and the established earlier positions as in the question. In particular the minimum-degree-three steps use $Q_7(7),Q_7(9),Q_7(12)=20,25,34$, respectively. Section 4 below starts from $Q_6(6)=16$ and independently proves $Q_7(6)$. Thus these finite results are **CONDITIONAL** on those inputs in the same sense as REPORT5. They do not rely on Koch or on the lab's second small $k$ computation. Section 3 is an independent general proof. **CONJECTURE** — none used or required.
 
 ### 2.1. Integer realizations first
 
@@ -217,7 +217,7 @@ The latter follows by induction from $\sigma_1=1$ and $(1+1/(3r-3))^3\ge r/(r-1)
 
 ### 3.2. A direct reduction for fixed $j$
 
-Take $k\ge2^{20}A^3$, $m=k+2$, $B=C(m-1)$. We prove independently of the large-order results of Koch that any first occurrence of saving at least $j$ uses a full clique and an exact rank-$j$ attachment after surplus edges are deleted. At that occurrence $N=Q_j$, $n=m-1+N\le Am$, $E=B+N+j$. Clearly $N\ge1$.
+Take $k\ge2^{20}A^3$, $m=k+2$, $B=C(m-1)$. We prove independently of the large-order results of Koch that any first occurrence of saving at least $j$ uses a full clique and an exact rank $j$ attachment after surplus edges are deleted. At that occurrence $N=Q_j$, $n=m-1+N\le Am$, $E=B+N+j$. Clearly $N\ge1$.
 
 In a graph avoiding order $m$, while the current order $v\ge m$, delete a vertex of degree below $b=\lfloor m/(2048A)\rfloor$. Otherwise a uniform $m$-subset has probability at most
 $$
@@ -250,7 +250,7 @@ For $k\ge7$, expand a root of a simple graph of girth at least $k$ with root cyc
 
 Each violation supplies an $m$-core. Conversely compress any clique vertices of a putative core back to the root. Outside degrees remain at least two. A cycle is necessary, since a forest with an edge has two leaves. Three or more clique vertices leave too few outside vertices for any cycle. With one or two clique vertices the root too has degree at least two. The compressed core (or entirely exterior core) has order at most $k+2<\lceil3k/2\rceil-1$, the rank-two lower bound by the theta or two cycles. Thus it is a cycle. With two clique vertices each must receive one of the two attachments. This proves the test. Equality constraints can be merged transitively before testing inequalities, with enough labels once $k$ is large.
 
-The minimum total length $W$ among connected rooted graphs of rank $j$ under this test gives $Q_j=W-j$ in §3.2's range. It is at least $T_j+1$ by contracting an edge at the root (on a cycle if possible), which saves one and keeps girth at least $k$. Thus $Q_j\ge H_j$. More precisely, equality holds exactly when some minimum order connected rank-$j$ graph of girth at least $k$ either has no $(k+2)$-cycle or admits the following repair. Split a vertex, distribute its incidences, join the parts by one unit edge and designate one part as root. Require the root girth and all three tests above. In the first case add a leaf root. Conversely contraction gives just such a graph, and an acyclic root cannot have hidden an exterior bad cycle. A cycle avoiding the split vertex would survive. In particular, if in every optimum the bad cycles form a nonempty family with no common vertex, the correction is positive. Existence of a bad cycle alone is insufficient as a test of an individual metric. The labels and new lengths matter as well.
+The minimum total length $W$ among connected rooted graphs of rank $j$ under this test gives $Q_j=W-j$ in §3.2's range. It is at least $T_j+1$ by contracting an edge at the root (on a cycle if possible), which saves one and keeps girth at least $k$. Thus $Q_j\ge H_j$. More precisely, equality holds exactly when some minimum order connected rank $j$ graph of girth at least $k$ either has no $(k+2)$-cycle or admits the following repair. Split a vertex, distribute its incidences, join the parts by one unit edge and designate one part as root. Require the root girth and all three tests above. In the first case add a leaf root. Conversely contraction gives just such a graph, and an acyclic root cannot have hidden an exterior bad cycle. A cycle avoiding the split vertex would survive. In particular, if in every optimum the bad cycles form a nonempty family with no common vertex, the correction is positive. Existence of a bad cycle alone is insufficient as a test of an individual metric. The labels and new lengths matter as well.
 
 ### 3.4. Explicit eventual periodicity
 
@@ -276,7 +276,7 @@ The removed $k$ coordinate is divisible by $q$, so repetitions of the picked gen
 
 ## 4. Independent small-order check — COMPUTED, relative to REPORT5
 
-I obtain $Q_7(6)=18$ and $Q_8(6)=19$. These calculations use my own programs, without any graph lists or exclusions from the lab's second small-$k$ computation. As throughout, $m=k+2$, $N=n-k-1$ and saving means edges minus $C(k+1)+N$, with induced minimum degree two forbidden at order $m$.
+I obtain $Q_7(6)=18$ and $Q_8(6)=19$. These calculations use my own programs, without any graph lists or exclusions from the lab's second small $k$ computation. As throughout, $m=k+2$, $N=n-k-1$ and saving means edges minus $C(k+1)+N$, with induced minimum degree two forbidden at order $m$.
 
 **Witnesses.** For stage seven use REPORT3 §8.1's stage-six graph with the extra path $(1,17,18,16)$ and the six fresh clique vertices renumbered to start at 19. For stage eight join the following edges to a clique on $12,20,21,22,23,24,25$.
 
@@ -312,5 +312,5 @@ Keep a mask of possible roots, initially all vertices or just the unique low ver
 * **COMPUTED relative to §2's inputs.** At $k=6,7,9,10,11,12,13,14$ the values of $Q_8$ are $19,21,26,32,34,35,41,45$.
 * **COMPUTED independently.** $Q_7(6)=18$ using the prior sixth position. This completes all eight rows for $k\ge2$ relative to the stated inputs.
 * **PROVED.** For every fixed rank the two orders have rational slope $\sigma_j$ and eventually periodic offsets, with explicit bounds in §3.
-* A positive correction occurs precisely when every minimum metric fails the bridge and vertex-splitting tests in the large-$k$ range.
+* A positive correction occurs precisely when every minimum metric fails the bridge and vertex-splitting tests in the large $k$ range.
 * The result agrees with Koch's claimed progressions. It uses no assumption of his uniform large-order theorem.

@@ -14,7 +14,7 @@ Status convention throughout: a heading's status applies to each statement and p
 
 Write $C(x)=x(x-1)/2$, $m=k+2$, $N=q=n-m+1$. A core is a nonempty set inducing minimum degree at least two. Put
 $$J(m)=\lceil3m/2\rceil-4,\qquad D(m)=m-1+J(m),\qquad F=q(n+k-2)/2.$$
-If $H$ is the complement of the graph in the question, a forbidden $m$-set in the original graph is exactly an $m$-core of $H$, by adding complementary degrees. Thus the saving $s=F-f$ is $\mathrm{ex}^*(n,m)-C(m-1)-N$, where $\mathrm{ex}^*$ is the maximum number of edges avoiding that order.
+If $H$ is the complement of the graph in the question, a forbidden $m$-set in the original graph is exactly an $m$-core of $H$, by adding complementary degrees. Thus the saving $s=F-f$ is $\mathrm{ex}^{\ast}(n,m)-C(m-1)-N$, where $\mathrm{ex}^{\ast}$ is the maximum number of edges avoiding that order.
 
 The comparison uses §2 of both `materials/exact_1.md` and `materials/certified_values_WRITEUP.md`. The script reads the two tables, checks their overlap, and uses the stated band formula for cells marked B. Of 153 distinct entries these are **all** the differences with $q<\lceil16k/5\rceil-6$. The prediction is the sum of the six threshold indicators in the prompt, counting coincidences.
 
@@ -41,11 +41,11 @@ For $k=2$, $Q_1=Q_2=2$ and the saving is 1 at 2 and 3, then 2 at 4. For $k=3$ it
 ## 2. Proof plan and elementary bounds — PROVED
 
 The supplied theorem used is `materials/Erdos614_uniform.md` §§1–2. For every $r\ge4$,
-$$\mathrm{ex}^*(v,r)=C(r-1)+v-r+1+[v=2r-3]\quad(r\le v\le 2r-3).$$
+$$\mathrm{ex}^{\ast}(v,r)=C(r-1)+v-r+1+[v=2r-3]\quad(r\le v\le 2r-3).$$
 I also use its Lemma A (§6) in the following weaker form. A graph on $t\ge7$ vertices with more than $t^2/4$ edges has cores of every order from 3 to $\lfloor(t+3)/2\rfloor$. Its induction assumptions now hold by the supplied theorem at every smaller order. Its Lemma B says that in a core on $t\ge4$ vertices with at most $t-3$ missing edges, for any two marked vertices, possibly equal, and any size $3\le r\le t-1$, one can choose an $r$-set containing them with every unmarked vertex having two neighbours in the set and each mark having at least one if the marks differ. Equal marks have no degree requirement.
 
 The exact data used for upper bounds are precisely the cells described in §1. In particular for $6\le m\le9$ they give
-$$\mathrm{ex}^*(m-1+N,m)=C(m-1)+N+1+[N=J(m)]\qquad(m-2\le N\le J(m)).\tag{1}$$
+$$\mathrm{ex}^{\ast}(m-1+N,m)=C(m-1)+N+1+[N=J(m)]\qquad(m-2\le N\le J(m)).\tag{1}$$
 Induct on $m$, starting the step at $m=10$. The point $N=m-2$ is the supplied boundary. Assume $m-1\le N\le J(m)$, put $\epsilon=[N=J(m)]$, and suppose $H$ has no $m$-core and
 $$e(H)\ge E=C(m-1)+N+2+\epsilon.\tag{2}$$
 We prove that this forces a dense $(m-1)$-core and exclude it. No deletion of a light pair or triple is needed.
@@ -118,7 +118,7 @@ This proves in particular that every closed dense core of order $m-2$ is impossi
 
 It remains to consider $1\le d\le3$ with $s\le\lfloor t^2/4\rfloor$. We first force an interval of orders in $U$. The interval can start above 3. This is important since there need be no triangle at the available density.
 
-**Upper bounds used to force orders.** For $3\le r<m$, let $P(v,r)$ be the following upper bound for $\mathrm{ex}^*(v,r)$, in order of precedence.
+**Upper bounds used to force orders.** For $3\le r<m$, let $P(v,r)$ be the following upper bound for $\mathrm{ex}^{\ast}(v,r)$, in order of precedence.
 
 1. Use $C(v)$ if $v<r$, and $\lfloor v^2/4\rfloor$ for $r=3$ otherwise.
 2. Use a supplied exact cell when present. For remaining $r=4$ use the floor of the four-cycle bound in §2.

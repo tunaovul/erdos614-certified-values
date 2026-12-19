@@ -98,7 +98,7 @@ it yet.
 
 ## How the computer part works
 
-Take complements: $f(n,k) = \binom n2 - \mathrm{ex}^*(n,k+2)$, where $\mathrm{ex}^*(n,m)$ is the most edges a
+Take complements: $f(n,k) = \binom n2 - \mathrm{ex}^{\ast}(n,k+2)$, where $\mathrm{ex}^{\ast}(n,m)$ is the most edges a
 graph on $n$ vertices can have if no $m$ of its vertices induce minimum degree $\ge 2$ (Tang and Ma).
 
 - Up to $n = 20$ (for $k \le 8$, and $k = 9$ up to $n = 17$), two exact solvers (`exact/`, `check2/`)
@@ -117,7 +117,7 @@ Apple-silicon laptop. Peak memory is under 1 GB.
 
 ### The proof for all $k$: base cases and tests (about 5 minutes in total)
 
-The base cases are $\mathrm{ex}^*(n,m)$ for $4 \le m \le 9$ and $m \le n \le 2m-3$ (at most 15 vertices).
+The base cases are $\mathrm{ex}^{\ast}(n,m)$ for $4 \le m \le 9$ and $m \le n \le 2m-3$ (at most 15 vertices).
 `allk/base_cases.py` reads both solvers' logs and checks them against the formulas; the two loops recompute
 every one of them from scratch (about 2 seconds per solver; they rewrite those logs, which come out equal except
 for timing numbers):
@@ -274,7 +274,7 @@ Notes:
 
 `review3/` holds the tests written by the independent review: random graphs that stress the key lemma
 (`t10.py`), the pipeline's tables against a definition-level reimplementation (`tblob.py`), a local search that
-tries to beat the $\mathrm{ex}^*$ values used (`anneal.c`, `adrv.sh`), and end-to-end checks that pruning never
+tries to beat the $\mathrm{ex}^{\ast}$ values used (`anneal.c`, `adrv.sh`), and end-to-end checks that pruning never
 loses the true maximum (`run_m_t.py`, `m11.sh`). Run them from a scratch directory that contains a `blob3` build;
 their outputs are the `*.txt` files next to them.
 

@@ -125,7 +125,7 @@ None.
 
 ## 6. Limits
 
-- For Q_6(14) and Q_7(14) the lower bound still rests on `solve` (read, tested, not reproved) and on the lab's separate small-$k$ computation, which
+- For Q_6(14) and Q_7(14) the lower bound still rests on `solve` (read, tested, not reproved) and on the lab's separate small $k$ computation, which
   agrees but is not refereed.
 - My screening uses the refereed order bounds for rank up to 7 and the report's rank 8 formula. For S = K_{k+1} and K_{k+1} minus a few edges my lists
   replace these bounds.

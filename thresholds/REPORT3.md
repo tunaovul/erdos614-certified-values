@@ -172,7 +172,7 @@ Indeed each vertex off $T$ has at most one neighbour in $T$ and $H[T]$ has maxim
 
 For $d=1,2$ suppose $p=C(t)-s\le2t-7$. REPORT2 §2.4 gives girth at least $k=m-2$ in $H/S$, with all cycles through the contracted vertex of length at least $k+1$ if $p\le t-3$.
 
-For $d=1$ this graph has $N+1$ vertices and rank at least $\lambda+p$. At our cutoffs the rank-$(j+1)$ bound in §3 is strictly greater than $H_j+1$. For $j=4$ check $k=7,\ldots,18$ and advance by 12, which increases the gap by five. For $j=5$ use $H_5\le8k/3-7/3$ and $k\ge21$, and for $j=6$ use $54k/17-6>3k-4$ for $k\ge28$. Thus the jump is impossible and before it $p=0$. The designated-vertex bound now requires at least $H_j+1$ vertices, again impossible.
+For $d=1$ this graph has $N+1$ vertices and rank at least $\lambda+p$. At our cutoffs the rank $(j+1)$ bound in §3 is strictly greater than $H_j+1$. For $j=4$ check $k=7,\ldots,18$ and advance by 12, which increases the gap by five. For $j=5$ use $H_5\le8k/3-7/3$ and $k\ge21$, and for $j=6$ use $54k/17-6>3k-4$ for $k\ge28$. Thus the jump is impossible and before it $p=0$. The designated-vertex bound now requires at least $H_j+1$ vertices, again impossible.
 
 For $d=2$ there are at most $H_j+2$ vertices and at least $N+k+\lambda$ edges. Peel down to $H_j-1$ vertices at cost at most six edges, since $H_j+2<M(k)$ ($H_j+2\le3k-3$ in these ranges and $M(7)=22$ grows by a factor at least $4/3$ per step). The remainder has rank at most $j-1$ by §3. This gives at most $H_j+j+3$ original edges, less than $H_j-1+k+j$. This disposes of the entire near-complete range.
 
@@ -290,7 +290,7 @@ Delete a vertex of degree at most two if possible. Otherwise either girth is at 
 
 ### 8.1. What is already different — PROVED
 
-The table uses “first saving at least $j$”, so a jump may cross several thresholds. The left triple is the formal extension of the three expressions, outside Henriksson's stated large-$k$ range. For the right side, subtract $C(k+1)+N$ from the complement counts in materials/exact_1.md §2 through order 20, then use the two additional constructions below.
+The table uses “first saving at least $j$”, so a jump may cross several thresholds. The left triple is the formal extension of the three expressions, outside Henriksson's stated large $k$ range. For the right side, subtract $C(k+1)+N$ from the complement counts in materials/exact_1.md §2 through order 20, then use the two additional constructions below.
 
 | $k$ | $(H_4,H_5,H_6)$ | established $(Q_4,Q_5,Q_6)$ or bounds |
 |---:|---|---|

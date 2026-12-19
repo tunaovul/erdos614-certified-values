@@ -79,7 +79,7 @@ through 20 vertices, and $X(20,9)=43$. All referees were AI sessions; their repo
 | $X(21,9)=44$, i.e. $Q_4(7)=14$ and $f(21,7)=166$ | $k=7$ | lab, and independently Astra | exhaustive search in a hereditary class; 1 session (97%), with an independent generator; REPORT3 §7.1 |
 | **Theorem F**: $Q_5=H_5$ | $k\ge 21$ | Astra | REPORT3 §§2–6; two referee sessions, each covering half of the argument (85% overall, 95% given REPORT3 §§1–4) |
 | $Q_5=H_5$ | $14\le k\le 20$ | lab | `thresholds/q56/`; 1 referee session (95%, 82%) which rebuilt the whole scheme in another language and got the same survivors in every cell |
-| $Q_5=H_5$ | $8\le k\le 13$ | Astra, and independently lab | REPORT5 §§4–5.1; the lab's own two-stage computation; 1 referee session on the lab's side ($k=8$ by its own direct search, 99%; 94% for $9\le k\le 13$). REPORT5's own small-$k$ stage-5 runs were not refereed separately |
+| $Q_5=H_5$ | $8\le k\le 13$ | Astra, and independently lab | REPORT5 §§4–5.1; the lab's own two-stage computation; 1 referee session on the lab's side ($k=8$ by its own direct search, 99%; 94% for $9\le k\le 13$). REPORT5's own small $k$ stage-5 runs were not refereed separately |
 | $Q_5(6)=14$, $Q_5(7)=16$ | $k=6,7$ | lab | exhaustive search; $k=7$: 1 session (98–99%) which re-proved the whole column; $k=6$: 1 session (99%) which redid both directions with its own generator |
 | **Theorem G**: $Q_6=3k-5$ | $k\ge 28$ | Astra | REPORT3 §§2–6; two referee sessions, each covering half of the argument (82% overall, 95% given §§1–4) |
 | $Q_6=3k-5$ | $k=18$, $20\le k\le 27$ | lab | `thresholds/q56/`; 1 referee session (95%, 82%), second implementation as above |
@@ -460,7 +460,7 @@ impossible. At $k=6$ the obstruction is coarser still: a theta graph with three 
 core of order $8=k+2$, which rules out most shapes, and all four of $Q_5,\dots,Q_8$ come out above the formulas.
 
 So the lab's reading, which the computations support for $7\le k\le 14$ and $j=5,6,7$, is that for every $k\ge 7$
-the true threshold is the least $q$ at which $K_{k+1}$ with a rank-$j$ attachment avoids order $k+2$: no other
+the true threshold is the least $q$ at which $K_{k+1}$ with a rank $j$ attachment avoids order $k+2$: no other
 structure ever does better. That is a statement about these ranks and this range, not a theorem.
 
 ### 3.12 A general theorem for every fixed rank (GPT-6.3 Astra)
@@ -599,8 +599,8 @@ in $[|S|+1,m]$, so $S$ is closed, the attached vertices form an independent set,
 large girth. Bounding the edges of $H/S$ by girth and rank bounds, and the edges inside $S$ by the band theorem
 and the earlier thresholds, contradicts the edge count.
 
-Two things make this work far down into the small-$k$ range. First, the near-complete case: if $S$ has order
-$m-1$ or $m-2$ and misses few edges, its contraction has girth at least $k$, so the rank-$(j+1)$ order bound
+Two things make this work far down into the small $k$ range. First, the near-complete case: if $S$ has order
+$m-1$ or $m-2$ and misses few edges, its contraction has girth at least $k$, so the rank $(j+1)$ order bound
 settles the jump, and the designated-vertex bound settles the plateau. Second, the finite ranges are done by
 interval verifiers: for each $(m,N,d)$ the possible edge counts of $S$ are bisected and every rejection rule is
 checked to hold for the whole interval, so a few hundred thousand interval tests cover about $5\cdot 10^9$
@@ -750,8 +750,8 @@ $k\le 6$; our own repository for $7\le k\le 13$) as the state of the art, the fo
 | Theorem H and $H_8(g)$ (integer form for every $g$) | as far as we could find, see the caveat in §3.8 | the real constants are known (Kennard, Wiemeler, Wilking); Abajo and Diánez have an infinite family |
 | Theorem T and its parity corollaries | all $n$, as far as we could find | for large $n$ it follows from Koch's Theorem 4 |
 
-Every public small value we could find agrees with our formulas, and in every small-$k$ disagreement with the
-large-$k$ formulas the true threshold comes later than the formula, never earlier. A separate matter, stated here
+Every public small value we could find agrees with our formulas, and in every small $k$ disagreement with the
+large $k$ formulas the true threshold comes later than the formula, never earlier. A separate matter, stated here
 so that it is not mistaken for a new result: the lab also has an elementary, self-contained proof that
 $X(n,m)=(1+o(1))\max\lbrace\binom{m-1}{2}+n,\ 3n/2\rbrace$ for $m\le n\le\exp(c\sqrt m)$, but Koch announced the
 exact value in a longer range first, so that work is an independent proof of a known claim and is not part of this
@@ -809,10 +809,10 @@ Apple-silicon laptop with several jobs running side by side; the whole list take
 other, and no single command takes more than 8.
 
 **What is not here yet.** The commands below cover everything up to and including the lab's seventh threshold.
-The programs behind REPORT5, REPORT8 and the lab's second small-$k$ computation are not in this repository; the
+The programs behind REPORT5, REPORT8 and the lab's second small $k$ computation are not in this repository; the
 reports themselves are (`thresholds/REPORT5.md`, `thresholds/REPORT8.md`), each with its own reproduction section
 naming its scripts and their expected output, and the referee reports in `thresholds/referees/report5_F/` and
-`report5_G/` describe what the two sessions ran. So the eighth threshold, the small-$k$ fifth to seventh
+`report5_G/` describe what the two sessions ran. So the eighth threshold, the small $k$ fifth to seventh
 thresholds and the columns of Section 3.7 cannot be re-run from this repository as it stands. We would rather say
 that than ship code nobody can check against a log.
 
@@ -921,7 +921,7 @@ feed the verifiers configurations which really exist and check that they are not
   determination of the fifth, sixth and seventh thresholds at every small $k$ (Section 1); Theorem T; this note.
 - **GPT-6.3 Astra (OpenAI):** the second, third, fifth, sixth and eighth thresholds and the fourth as well
   (REPORT, REPORT2, REPORT3, REPORT5, REPORT8), the stability proofs, $X(20,9)=43$, the integer rank-8 order
-  formula, the small-$k$ seventh threshold, the fixed-rank theorem, and the integer verifiers. Astra worked from
+  formula, the small $k$ seventh threshold, the fixed-rank theorem, and the integer verifiers. Astra worked from
   prompts and background files prepared in the lab, which included Henriksson's thresholds as a target and, for
   the last two reports, the lab's own results and a copy of Koch's version 4; it did not consult outside sources
   itself.
@@ -929,7 +929,7 @@ feed the verifiers configurations which really exist and check that they are not
   first report, three for REPORT2, two for REPORT3 (each covering half of it), three for the lab's fourth threshold,
   one for the $k=7$ fifth and sixth thresholds, two for the seventh, one for Theorem T, two for REPORT5 (F, on the
   eighth threshold, the rank certificates and the large ranges; G, on every small cell), one for the lab's `q56`
-  computation and one for the lab's second small-$k$ computation. Their reports are in
+  computation and one for the lab's second small $k$ computation. Their reports are in
   [thresholds/referees/](thresholds/referees/README.md). REPORT8 has no referee.
 - **AI use:** all of the mathematics and code in this note was produced and checked by AI systems (Claude and
   GPT-6.3 Astra) working under human direction. No human expert has checked it, it has not been peer reviewed,

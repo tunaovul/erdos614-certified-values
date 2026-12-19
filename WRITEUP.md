@@ -65,18 +65,18 @@ covered only by an unreviewed paper argument (Section 6).
 Let $H=\overline G$ and $S$ a $(k+2)$-set. For $v\in S$, $\deg_{G[S]}v+\deg_{H[S]}v=k+1$, so
 $\max\deg G[S]\ge k$ iff $\min\deg H[S]\le 1$ (Tang and Ma). Put $m=k+2$ and call $H$ *$F_m$-free* if no
 $m$-set induces a subgraph of minimum degree $\ge 2$. Then
-$$f(n,k)=\binom n2-\mathrm{ex}^*(n,m),\qquad \mathrm{ex}^*(n,m)=\max\{e(H): H \text{ on } n \text{ vertices}, F_m\text{-free}\}.$$
-Everything below works with $\mathrm{ex}^*$. Being $F_m$-free is inherited by subgraphs (fewer edges or fewer
+$$f(n,k)=\binom n2-\mathrm{ex}^{\ast}(n,m),\qquad \mathrm{ex}^{\ast}(n,m)=\max\{e(H): H \text{ on } n \text{ vertices}, F_m\text{-free}\}.$$
+Everything below works with $\mathrm{ex}^{\ast}$. Being $F_m$-free is inherited by subgraphs (fewer edges or fewer
 vertices).
 
 ## 4. Method
 
 ### 4.1 Two exact solvers ($k\le 9$, $n\le 20$)
 
-Both solvers decide, for given $(n,m)$, a threshold $E$ and proved upper bounds $U_j\ge\mathrm{ex}^*(j,m)$
+Both solvers decide, for given $(n,m)$, a threshold $E$ and proved upper bounds $U_j\ge\mathrm{ex}^{\ast}(j,m)$
 ($j< n$), whether an $F_m$-free graph on $n$ vertices with $\ge E$ edges exists, and return the maximum edge
-count among all of them. A *chain* runs $n=m,m+1,\dots$ with $E=\mathrm{ex}^*(n-1,m)+1$ (attained by adding a
-pendant vertex, so $E\le\mathrm{ex}^*(n,m)$), $U_j=\binom j2$ for $j< m$, and for $j\ge m$ only values proved
+count among all of them. A *chain* runs $n=m,m+1,\dots$ with $E=\mathrm{ex}^{\ast}(n-1,m)+1$ (attained by adding a
+pendant vertex, so $E\le\mathrm{ex}^{\ast}(n,m)$), $U_j=\binom j2$ for $j< m$, and for $j\ge m$ only values proved
 earlier in the same chain. No value is taken from the literature.
 
 Both build graphs one vertex at a time and keep a graph only if it passes three rules:
@@ -95,7 +95,7 @@ $\deg_{S'}u\ge 2$, or $\deg_{S'}u=1$ and $u\in N$. Read backwards, the same comp
 
 **Lemma 2 (nothing is lost by R1–R3).** Let $G$ be $F_m$-free on $n$ vertices with $e(G)\ge E$. Delete a vertex
 of minimum degree repeatedly: $G=G_n\supset G_{n-1}\supset\dots\supset G_1$. Each $G_j$ is $F_m$-free, so
-$e(G_j)\le\mathrm{ex}^*(j,m)\le U_j$; $\delta(G_j)\,j\le 2e(G_j)$; and $\delta(G_j)\le\delta(G_{j-1})+1$
+$e(G_j)\le\mathrm{ex}^{\ast}(j,m)\le U_j$; $\delta(G_j)\,j\le 2e(G_j)$; and $\delta(G_j)\le\delta(G_{j-1})+1$
 because deleting a vertex lowers each degree by at most one. By downward induction every $(e(G_j),\delta(G_j))$
 is feasible, and $G_j$ arises from $G_{j-1}$ by adding a vertex of minimum degree. So every such $G$ is built,
 up to isomorphism, as long as isomorph rejection only removes isomorphic copies. ∎
@@ -118,7 +118,7 @@ $n\le 9$ vertices (OEIS A000088), and for $m=4$ the numbers of $C_4$-free graphs
 $C_4$ problem and $m=3$ is Mantel: the chains reproduce $\mathrm{ex}(n,C_4)$ for $n\le 20$ (A006855) and
 $\lfloor n^2/4\rfloor$. (d) Runs without pruning ($E=0$, $U_j=\binom j2$) give the same maxima for $n\le 12$.
 (e) The four targets rerun with every $U_j$ ($j\ge m$) increased by one still find nothing above the claimed
-value. (f) Every $\mathrm{ex}^*$ value in the table for $m=4,\dots,11$ ($k\le 9$), $n\le 20$, is produced by both solvers and
+value. (f) Every $\mathrm{ex}^{\ast}$ value in the table for $m=4,\dots,11$ ($k\le 9$), $n\le 20$, is produced by both solvers and
 they agree everywhere (solver 2 does not go past $n=20$, so $k=3$, $n=21..23$ is solver 1 only; those three
 values are in OEIS A400627 and match).
 
@@ -127,10 +127,10 @@ values are in OEIS A400627 and match).
 For $m\ge 11$ the solvers run out of memory or time at $n\approx 2m$. The band and the case $n=2k+1$ are then
 proved by induction on $m$, with a computer check in each step. Notation: $n=m+t$,
 $\Phi(m,t)=\binom{m-1}2+t+1$;
-- BAND$(m,t)$: $\mathrm{ex}^*(m+t,m)\le\Phi(m,t)$, for $0\le t\le m-4$ (this is $f(n,k)\ge B(n,k)$);
-- BDRY$(m)$: $\mathrm{ex}^*(2m-3,m)\le\binom{m-1}2+m-1$ (this is $f(2k+1,k)\ge\frac{3k^2-k}2-1$).
+- BAND$(m,t)$: $\mathrm{ex}^{\ast}(m+t,m)\le\Phi(m,t)$, for $0\le t\le m-4$ (this is $f(n,k)\ge B(n,k)$);
+- BDRY$(m)$: $\mathrm{ex}^{\ast}(2m-3,m)\le\binom{m-1}2+m-1$ (this is $f(2k+1,k)\ge\frac{3k^2-k}2-1$).
 
-The lower bounds on $\mathrm{ex}^*$ (upper bounds on $f$) are Section 4.3. BAND$(m,0)$ is trivial.
+The lower bounds on $\mathrm{ex}^{\ast}$ (upper bounds on $f$) are Section 4.3. BAND$(m,0)$ is trivial.
 
 **Lemma 3 (low vertices).** If $H$ is $F_m$-free on $m+t$ vertices, at most $m-1$ vertices have degree
 $\ge t+2$. *Proof.* A vertex of an $m$-set has at most $t$ neighbours outside it, so $m$ such vertices would form
@@ -188,27 +188,27 @@ the target ($\Phi(m,t)+1$, resp. $\binom{m-1}2+m$) proves the case.
 
 To keep the candidate lists small the driver uses four further restrictions, each a one-line consequence of the
 above:
-- **R1 (dichotomy).** If $e(S)>\mathrm{ex}^*(m-1,r)$ and $e(U)>\mathrm{ex}^*(|U|,m-r)$ for some $3\le r\le m-3$,
+- **R1 (dichotomy).** If $e(S)>\mathrm{ex}^{\ast}(m-1,r)$ and $e(U)>\mathrm{ex}^{\ast}(|U|,m-r)$ for some $3\le r\le m-3$,
   then $S$ has an $r$-set and $U$ an $(m-r)$-set of minimum degree $\ge 2$; their union is a bad $m$-set. So only
-  the surviving pairs of edge counts are listed. The $\mathrm{ex}^*$ values come from the logs of both solvers
+  the surviving pairs of edge counts are listed. The $\mathrm{ex}^{\ast}$ values come from the logs of both solvers
   (the script aborts unless both certify the same value), from Mantel for $r=3$, and for $r\ge 12$ from bounds
   proved earlier in this chain.
-- **R2 (sparse side).** If every surviving partner has more than $\mathrm{ex}^*(n',m-4)$ edges, it contains an
+- **R2 (sparse side).** If every surviving partner has more than $\mathrm{ex}^{\ast}(n',m-4)$ edges, it contains an
   $(m-4)$-set of minimum degree $\ge 2$, so the sparse side has no 4-set of minimum degree $\ge 2$ (no $C_4$
   subgraph), and only $C_4$-free graphs need to be listed.
 - **R3 (V-pruning).** If $e(S)\ge\ell$ then $(r,0)\in\mathrm{profile}(S)$ for every $r$ with
-  $\ell>\mathrm{ex}^*(m-1,r)$; a compatible $(U,T)$ avoids those bits, so $e(S)\ge\mathrm{target}-V_{\max}$,
+  $\ell>\mathrm{ex}^{\ast}(m-1,r)$; a compatible $(U,T)$ avoids those bits, so $e(S)\ge\mathrm{target}-V_{\max}$,
   where $V_{\max}$ is the largest $U$-table entry avoiding them.
 - **R4.** $\delta(S)\ge 2$ gives $e(S)\ge m-1$; the conditions on $U$ give a minimum for $e(U)$.
 
 **Graph lists.** On $\le 10$ vertices the lists are all graphs (12 005 168 on 10 vertices, A000088). Larger lists
 are "all graphs with $\le c$ edges" (dense sides use complements) and "all $C_4$-free graphs with $\le c$ edges",
-produced by solver 1 with the cutoffs $U_j=\min(\binom j2,c)$ resp. $\min(\mathrm{ex}^*(j,4),c)$; Lemma 2 shows
+produced by solver 1 with the cutoffs $U_j=\min(\binom j2,c)$ resp. $\min(\mathrm{ex}^{\ast}(j,4),c)$; Lemma 2 shows
 these lists are complete. Every list was generated a second time by solver 2 with the same class counts per edge
 number; for the unrestricted lists solver 2's orbit sums equal $\binom{\binom n2}{e}$ for every $e$, which proves
 its list complete, and the full $C_4$-free lists on 11–14 vertices have the A006786 totals.
 
-**Order and outcome.** Inputs: $\mathrm{ex}^*(n,r)$ for $r\le 11$ from both solvers (including BAND$(10,\cdot)$ and
+**Order and outcome.** Inputs: $\mathrm{ex}^{\ast}(n,r)$ for $r\le 11$ from both solvers (including BAND$(10,\cdot)$ and
 BDRY$(10)$). Then $m=11,\dots,15$, each $t=1,\dots,m-4$ in order, then the boundary; every step uses only earlier
 steps. All band cases are proved; at the boundary the best compatible pair is always one edge short:
 
@@ -249,7 +249,7 @@ original max-degree form.
   (no mismatch).
 - **Independent review, by an AI.** A separate AI session that did not write the proofs re-derived every lemma,
   wrote its own tests (`review3/`: Lemma 7 and R1–R3 on 1 825 random graphs with a forced split, 0 violations;
-  a local search that reproduced exactly each of the 63 $\mathrm{ex}^*$ values the driver can query and never
+  a local search that reproduced exactly each of the 63 $\mathrm{ex}^{\ast}$ values the driver can query and never
   beat one; an end-to-end check at $m=10,11$ that the pruned pipeline still reaches the unpruned maximum), and
   found no error. It found one reproducibility hazard: an empty input list made the driver print PROVED. The
   driver now stops with an error on a missing, empty or incomplete list (`uniform3/logs/guard_negative_tests.txt`);
@@ -281,7 +281,7 @@ original max-degree form.
   author marks as an AI-generated draft needing independent verification), an exact six-threshold formula for
   $k\ge 2^{16}$ and $k+2\le n< \lceil 21k/5\rceil-5$, giving $\frac{3k^2-k}2-1$ at $n=2k+1$. None of these has values
   for small $k$.
-- **Small-$k$ tables.** $k=2$: $\mathrm{ex}(n,C_4)$, OEIS A006855 and A400809. $k=3$: OEIS A400627/A400628
+- **Small $k$ tables.** $k=2$: $\mathrm{ex}(n,C_4)$, OEIS A006855 and A400809. $k=3$: OEIS A400627/A400628
   (Manyama, 2026-12-06; $n\le 31$). $k=4,5,6$: Shmalo, Zenodo [25072443](https://zenodo.org/records/25072443)
   ($n\le 18$, $14$, $13$ respectively; one program). Our solvers reproduce all of these on their ranges.
 - **Novelty search** (2026-12-17): erdosproblems.com page and forum, OEIS (about 30 queries, including all new

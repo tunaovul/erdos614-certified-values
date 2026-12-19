@@ -29,9 +29,9 @@ $\deg_{G[X]}v+\deg_{H[X]}v=k+1$, so $\max\deg G[X]\ge k$ if and only if $\min\de
 - A **core** of a graph is a non-empty vertex set $W$ such that the induced subgraph on $W$ has minimum degree
   $\ge 2$. Its **order** is $|W|$.
 - A graph is **$F_r$-free** if it has no core of order $r$.
-- $\mathrm{ex}^*(N,r)$ is the largest number of edges of an $F_r$-free graph on $N$ vertices.
+- $\mathrm{ex}^{\ast}(N,r)$ is the largest number of edges of an $F_r$-free graph on $N$ vertices.
 
-Then $f(n,k)=\binom n2-\mathrm{ex}^*(n,k+2)$. We use these facts throughout.
+Then $f(n,k)=\binom n2-\mathrm{ex}^{\ast}(n,k+2)$. We use these facts throughout.
 
 - **(F1)** Every subgraph of an $F_r$-free graph is $F_r$-free (a core of a subgraph is a core of the graph).
   So deleting edges or vertices keeps a graph $F_r$-free.
@@ -46,8 +46,8 @@ Then $f(n,k)=\binom n2-\mathrm{ex}^*(n,k+2)$. We use these facts throughout.
 
 Write $n=m+t$ and $\Phi(m,t)=\binom{m-1}2+t+1$, and define
 
-- $\mathrm{BAND}(m)$: $\mathrm{ex}^*(m+t,m)\le\Phi(m,t)$ for every $0\le t\le m-4$;
-- $\mathrm{BDRY}(m)$: $\mathrm{ex}^*(2m-3,m)\le\binom{m-1}2+m-1=\binom m2$.
+- $\mathrm{BAND}(m)$: $\mathrm{ex}^{\ast}(m+t,m)\le\Phi(m,t)$ for every $0\le t\le m-4$;
+- $\mathrm{BDRY}(m)$: $\mathrm{ex}^{\ast}(2m-3,m)\le\binom{m-1}2+m-1=\binom m2$.
 
 **Theorem (complement form).** For every $m\ge 4$, $\mathrm{BAND}(m)$ and $\mathrm{BDRY}(m)$ hold, and both
 bounds are attained.
@@ -60,7 +60,7 @@ $\mathrm{BAND}(m)$ at $t=0$ is trivial: a graph on $m$ vertices with more than $
 vertex of degree $\le 1$ (deleting it would leave more than $\binom{m-1}2$ edges on $m-1$ vertices), so all
 $m$ vertices form a core.
 
-## 3. The constructions (lower bounds on $\mathrm{ex}^*$)
+## 3. The constructions (lower bounds on $\mathrm{ex}^{\ast}$)
 
 These are known (Erdős–Reid–Schelp–Staton for the first; Caleshu, Koch and Yu for the second).
 
@@ -75,7 +75,7 @@ These are known (Erdős–Reid–Schelp–Staton for the first; Caleshu, Koch an
   exactly two clique vertices, and one of them is not $a$, so it has only one neighbour in $X$. So no $m$-set is
   a core.
 
-So $\mathrm{ex}^*(m+t,m)\ge\Phi(m,t)$ and $\mathrm{ex}^*(2m-3,m)\ge\binom{m-1}2+m-1$, and the Theorem says these
+So $\mathrm{ex}^{\ast}(m+t,m)\ge\Phi(m,t)$ and $\mathrm{ex}^{\ast}(2m-3,m)\ge\binom{m-1}2+m-1$, and the Theorem says these
 are equalities.
 
 ## 4. Four basic lemmas
@@ -114,10 +114,10 @@ $m\ge 9$. Contradiction. ∎
 
 ## 5. The induction hypothesis
 
-Fix $m\ge 10$ and assume $\mathrm{BAND}(r)$ and $\mathrm{BDRY}(r)$ for all $4\le r< m$. In $\mathrm{ex}^*$ form:
+Fix $m\ge 10$ and assume $\mathrm{BAND}(r)$ and $\mathrm{BDRY}(r)$ for all $4\le r< m$. In $\mathrm{ex}^{\ast}$ form:
 
-- **(IH1)** $\mathrm{ex}^*(N,r)\le\binom{r-1}2+N-r+1$ for $4\le r< m$ and $r\le N\le 2r-4$;
-- **(IH2)** $\mathrm{ex}^*(2r-3,r)\le\binom r2$ for $4\le r< m$.
+- **(IH1)** $\mathrm{ex}^{\ast}(N,r)\le\binom{r-1}2+N-r+1$ for $4\le r< m$ and $r\le N\le 2r-4$;
+- **(IH2)** $\mathrm{ex}^{\ast}(2r-3,r)\le\binom r2$ for $4\le r< m$.
 
 Section 7 proves $\mathrm{BAND}(m)$; Section 8 then proves $\mathrm{BDRY}(m)$, using $\mathrm{BAND}(m)$. There
 is no induction on $t$.
@@ -140,7 +140,7 @@ $\frac{r(r-1)}{(2r-3)(2r-4)}$ decreases in $r$ and equals $\frac{10}{21}$ at $r=
 $e\le\frac{10}{21}\binom N2=\frac5{21}N(N-1)< \frac{N^2}4$, a contradiction.
 
 $r_1< r\le h$: then $r\ge\frac{N+4}2$, so $r\le N\le 2r-4$, and $r\le N< m$. By (IH1),
-$\mathrm{ex}^*(N,r)\le\binom{r-1}2+N-r+1< e$ by the choice of $h$, so $G$ has a core of order $r$. ∎
+$\mathrm{ex}^{\ast}(N,r)\le\binom{r-1}2+N-r+1< e$ by the choice of $h$, so $G$ has a core of order $r$. ∎
 
 **Lemma B (growing inside an almost complete core).** Let $m\ge 5$, and let $S$ be a core of order $m-1$ whose
 induced graph misses $p\le m-4$ of the $\binom{m-1}2$ possible edges. Let $a,b\in S$ ($a=b$ allowed) and
@@ -336,9 +336,9 @@ independently, for all $t$, $q$, $q_S$ and every admissible $h$ (Section 11).
 
 The step of Sections 7 and 8 works for every $m\ge 10$ and uses $\mathrm{BAND}(r)$, $\mathrm{BDRY}(r)$ for
 $4\le r< m$. So the induction needs exactly $\mathrm{BAND}(r)$ and $\mathrm{BDRY}(r)$ for $4\le r\le 9$ ($k\le 7$),
-that is, the values $\mathrm{ex}^*(n,r)$ for $r\le n\le 2r-3$, $4\le r\le 9$ (at most 15 vertices):
+that is, the values $\mathrm{ex}^{\ast}(n,r)$ for $r\le n\le 2r-3$, $4\le r\le 9$ (at most 15 vertices):
 
-| $r$ ($k$) | $n=r,\dots,2r-3$ | $\mathrm{ex}^*(n,r)$ |
+| $r$ ($k$) | $n=r,\dots,2r-3$ | $\mathrm{ex}^{\ast}(n,r)$ |
 |---|---|---|
 | 4 (2) | 4–5 | 4 6 |
 | 5 (3) | 5–7 | 7 8 10 |
@@ -361,7 +361,7 @@ all $m\ge 4$, and Section 3 shows they are tight. This proves the Theorem.
 **Consistency.** The earlier computer certification in this repository (WRITEUP.md) covers
 $\mathrm{BAND}(m)$ and $\mathrm{BDRY}(m)$ for $m\le 15$ ($k\le 13$) by a different, computer-based method that
 does not use Lemmas A, B, C; it agrees with the Theorem for $m=10,\dots,15$, which checks the conclusions of
-the first six induction steps independently. The values also agree with the large-$k$ preprints cited in Section 13.
+the first six induction steps independently. The values also agree with the large $k$ preprints cited in Section 13.
 
 ## 11. Tests
 
@@ -381,7 +381,7 @@ they would catch a wrong lemma statement, not every possible slip in a hand argu
 | `referee2/exA.c` | second referee: Lemma A over all labelled graphs on 7 vertices with 13–16 edges and on 8 vertices with 17, 18, 22 edges | no graph misses an order in $3..h$ |
 | `referee2/lemB.py` | second referee: Lemma B, exhaustive for $m-1\le 7$ (883 302 instances), random to 11; with $p=m-3$ it finds 525 failing graphs at $m=8$, so the hypothesis $p\le m-4$ is sharp and the test is not vacuous | 0 violations |
 | `referee2/lemC.c` | second referee: Lemma C over all labelled graphs with $M=10$ ($\tau=1,2$) and $M=11$ ($\tau=2$), by a depth-first search that prunes exactly | 0 violations (e.g. 41 731 200 cores for $M=11$, $\tau=2$) |
-| `referee2/sa.c`, `ana.py` | second referee: simulated annealing for $\mathrm{ex}^*(N,r)$, all $3\le r\le N\le 14$ and six larger pairs | never above the bounds used; reaches them in every band and boundary cell for $N\le 14$ |
+| `referee2/sa.c`, `ana.py` | second referee: simulated annealing for $\mathrm{ex}^{\ast}(N,r)$, all $3\le r\le N\le 14$ and six larger pairs | never above the bounds used; reaches them in every band and boundary cell for $N\le 14$ |
 | `referee2/num.py 10 2000 400` | second referee: every range condition and final inequality, all $t$, $q$, $q_S$, $h$ | 0 failures for $10\le m\le 2000$; it does fail at $m=7,8,9$, as it should |
 
 ## 12. What is and is not verified
@@ -427,7 +427,7 @@ and has not been checked by a human expert.
   Zenodo [24732919](https://zenodo.org/records/24732919). All of these agree with the Theorem.
 - **The constructions** of Section 3: Erdős–Reid–Schelp–Staton (pendant vertices); the clique plus cycle plus
   bridge graph appears in Caleshu's notes and in Yu's and Koch's preprints.
-- **The method** (cores of every order in dense graphs via the boundary values $\mathrm{ex}^*(2r-3,r)=\binom r2$,
+- **The method** (cores of every order in dense graphs via the boundary values $\mathrm{ex}^{\ast}(2r-3,r)=\binom r2$,
   the window lemma, and induction on $k$ over the band and the boundary together): we did not find it
   elsewhere. The other proofs for large $k$ use different arguments with explicit large thresholds.
 

@@ -33,7 +33,7 @@ in Lean.
   `materials2/` and `materials3/` are the prompt and background files Astra was given: our earlier attempts and
   referee reports. The referee reports are in `referees/`.
 - The programs of `REPORT5.md` and `REPORT8.md` are not in this repository, so the eighth threshold and the
-  small-$k$ fifth to seventh thresholds cannot be re-run from here. Each report's own reproduction section names
+  small $k$ fifth to seventh thresholds cannot be re-run from here. Each report's own reproduction section names
   its scripts and the output they should print, and the two referee reports say what those sessions ran instead.
 - `REPORT5.md` §4.3 states one inequality wrongly (too strong by a factor of two), and its programs use the wrong
   form as well. Referee F found it in the text, referee G found it in the code, and both a proof and a full rerun
