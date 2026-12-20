@@ -22,6 +22,7 @@ of it, and the percentages in the reports are the sessions' own estimates.
 | `q56_small/` | `../q56/` and the note behind it: the fifth threshold for $14 \le k \le 20$, the sixth for $k = 18$ and $20 \le k \le 27$, and the seventh at $k = 24, 26, 29$ | accept, with a second implementation of the whole scheme |
 | `report5_F/` | `../REPORT5.md`: the eighth threshold, the rank certificates, the large ranges, §§5.2 and 9 | accept; one wrong inequality, which changes no result |
 | `report5_G/` | `../REPORT5.md`: every small cell (§§7, 8, 10, and §§4 and 5.1 as they are used there) | accept, with the referee's own generator; it also confirmed the wrong inequality in the code |
+| `report8/` | `../REPORT8.md`: the eight remaining eighth positions and the fixed-rank theorem (by GPT-6.3 Astra, the author's model family) | accept with repairs: the search at $k=10$ missed 6,720 cases, with no effect on the result, and several sentences of THRESHOLDS.md were too strong and have been corrected |
 | `small2/` | The lab's second determination of the fifth to seventh thresholds at every small $k$ | accept; one gap at $k = 12$, which the referee closed by running the missing case |
 
 Some words you will meet: "episode 1" and "episode 2" are the first and second part of a proof (`q4/` and `q4/ep2/`, or

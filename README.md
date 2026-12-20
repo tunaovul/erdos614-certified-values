@@ -58,7 +58,7 @@ determined the fifth to seventh at every small $k$ a second time, with its own p
 everywhere. All of it starts from the theorem and the tables of this repository. Seventeen separate AI sessions
 refereed the material; their reports are included, and THRESHOLDS.md says for each statement how it was checked and
 what it depends on. One report, which carries eight of the eighth-threshold values and a general theorem about
-fixed rank, has no referee; THRESHOLDS.md marks it.
+fixed rank, was checked later, and only by a session of the author's own model family. THRESHOLDS.md marks it.
 
 **Compared with others:** Henriksson claims the first six formulas for $k \ge 2^{16}$, and Koch determines every
 fixed threshold for large $k$ (from $k+2 \ge 65536$ on) in terms of certain graph constants, both in unrefereed

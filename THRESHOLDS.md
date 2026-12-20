@@ -1,5 +1,10 @@
 # Erdős Problem #614: the first eight thresholds of $f(n,k)$
 
+*Corrected on 19 December 2026 after a further AI referee report on REPORT8. The table of values has not
+changed. The corrected statements are the savings at $Q_8$ for small $k$, the cases $k=10$ and $k=14$ of the eighth
+threshold, the wording of the fixed-rank theorem, and some sentences on the constructions, the upper-bound plan
+and Koch's range.*
+
 ## Summary
 
 [Erdős Problem #614](https://www.erdosproblems.com/614) (Faudree, Rousseau and Schelp, *Problems in graph theory
@@ -28,18 +33,19 @@ $H_8(k)=21a+(0,6,8,12,15,20)_r-7$ for $k=6a+r$. Then, relative to the inputs lis
 - $Q_7(k)=H_7(k)$ for every $k\ge 9$ except $k=10$ and $k=14$, where it is one more ($29$ and $42$); at $k=7$
   and $k=8$ it is one more as well ($20$ and $22$).
 - $Q_8(k)=H_8(k)+[k\bmod 6\in\lbrace 2,4\rbrace]$ for $k=8$ and every $k\ge 15$. The remaining positions are
-  $Q_8=19,21,26,32,34,35,41,45$ for $k=6,7,9,10,\dots,14$. They come from one report that no referee has seen;
-  that report and the general theorem it also contains (Section 3.12) are the only unchecked parts of this note.
+  $Q_8=19,21,26,32,34,35,41,45$ for $k=6,7,9,10,\dots,14$. They come from REPORT8, which
+  one later AI referee session accepted after repairs (Section 3.10), as it did the general theorem of Section 3.12.
 - At $k=6$ all four of these formulas fail: $Q_5,\dots,Q_8=14,16,18,19$ against $H_5,\dots,H_8=12,13,14,14$. At
   $k=7$ the fifth formula holds ($Q_5=16=H_5$) and the others do not: $Q_6=18\ne 16$, $Q_7=20=H_7+1$,
   $Q_8=21=H_8+1$. Lower down the formulas fail at small $k$ too: $H_2$ at $k=2$, $H_3$ at $k=2,4,5$, $H_4$ at
   every $k\le 6$. Section 3 has the whole table of $Q_1,\dots,Q_8$ for $2\le k\le 14$.
 - So $Q_1,\dots,Q_8$ are determined for every $k\ge 2$. Because the saving is nondecreasing in $q$, and $Q_j$ is
   by definition the first $q$ at which it reaches $j$, the saving itself follows for every $q < Q_8$: it is the
-  number of $j\le 8$ with $Q_j\le q$. Whether it is exactly $8$ at $q=Q_8$ is proved for $k\ge 24$ and open
-  below that.
-- Wherever a formula fails, the cause is the same: at $q=H_j$ the extremal metric graph has no integer
-  realisation in which no cycle has length exactly $k+2$ (Section 3.11).
+  number of $j\le 8$ with $Q_j\le q$. At $q=Q_8$ itself it is exactly $8$ for $k\ge 24$, and
+  $9,9,9,8$ for $k=2,3,4,5$. For $6\le k\le 23$ this is open (Section 6).
+- In the exceptional cases that we analysed, the formula fails because at $q=H_j$ no integer realisation of the
+  extremal metric graph gives a valid attachment, usually because of a cycle of length exactly $k+2$
+  (Section 3.11).
 
 The constant $\sigma_j$ is the least total length of a connected metric graph of cycle rank $j$ all of whose
 cycles have length at least $1$. These constants are known: Kennard, Wiemeler and Wilking determined all of
@@ -95,14 +101,15 @@ through 20 vertices, and $X(20,9)=43$. All referees were AI sessions; their repo
 | $H_8(g)=21a+(0,6,8,12,15,20)_r-7$ for $g=6a+r$ | all $g\ge 4$ | Astra | REPORT5 §2.2; referee F (98%, 96%), by hand plus its own integer programs |
 | **The eighth threshold**: $Q_8=H_8+[k\bmod 6\in\lbrace 2,4\rbrace]$, and the saving is exactly 8 there | all $k\ge 24$ | Astra | REPORT5 §§2–5; referee F (94%, 83%), with its own interval verifier to $k=1400$, its own constructions and its own re-derivation of the uniform argument |
 | the same formula, positions only | $k=8$ and $15\le k\le 23$ | Astra | REPORT5 §9; referee F (92%, 81%), with its own recursion and its own witnesses |
-| $Q_8=19,21,26,32,34,35,41,45$ | $k=6,7,9,\dots,14$ | Astra | REPORT8 §2; **no referee has seen this report** |
-| **The fixed-rank theorem**: for each $j$, $H_j$ and $Q_j$ are $\sigma_j k$ plus an eventually periodic integer correction, with explicit bounds | each fixed $j$, $k$ past an explicit cutoff | Astra | REPORT8 §3; **no referee has seen this report** |
+| $Q_8=19,21,26,32,34,35,41,45$ | $k=6,7,9,\dots,14$ | Astra | REPORT8 §2; 1 later session of GPT-6.3 Astra, the author's own model family (96% at $k=10$ after a repair), see §3.10 |
+| **The fixed-rank theorem**: for each $j$, $H_j$ and $Q_j$ are $\sigma_j k$ plus an eventually periodic rational correction, and $Q_j-H_j$ is an eventually periodic integer, with explicit bounds | each fixed $j$, $k$ past an explicit cutoff | Astra | REPORT8 §3; the same later session |
 | **Theorem T**: a tight graph has at most $(3n-g)/2$ edges; parity corollaries | all $n$ | lab | hand proof; 1 session (98%, corollaries 97%), exhaustive for $n\le 11$ |
 | saving exactly 8 at $Q_8$ | $6\le k\le 23$ | | **open**; see §6 |
-| $Q_j$ for $j\ge 9$ | all $k$ | | **open**; see §6 |
+| $Q_j$ for $j\ge 9$ | all $k$ | | **open**, except that $Q_9=Q_8$ for $k=2,3,4$; see §6 |
 
 "Checked by an AI referee session" means: a separate session that did not write the proof re-derived every step,
-wrote its own tests, and reported no gap. Seventeen such sessions stand behind this note. That is a careful
+wrote its own tests, and reported no gap. Seventeen such sessions stand behind this note, and one more has since
+read REPORT8 and asked for the corrections made here. That is a careful
 consistency check, not peer review.
 
 **Two independent determinations at small $k$.** The fifth, sixth and seventh thresholds for small $k$ were
@@ -193,10 +200,11 @@ with $Q_8=H_8+[k\bmod 6\in\lbrace 2,4\rbrace]$ and $Q_j=H_j$ for $j\le 7$.
 | $Q_8$ | 9 | 9 | 13 | 13 | 19 | 21 | 23 | 26 | 32 | 34 | 35 | 41 | 45 |
 
 Equal entries in a column mean that the saving goes up by two at once there: that happens at $Q_2(3)=Q_3(3)=4$,
-at $Q_5(2)=Q_6(2)=7$, at $Q_6(3)=Q_7(3)=8$ and at $Q_7(5)=Q_8(5)=13$. Just past the table there is one more such
-place: at $k=4$ the tables give $f(18,4)=121$ against $F=130$, so the saving at $q=Q_8(4)=13$ is 9 and not 8.
-Everywhere else in the table consecutive positions differ, so the saving goes up in unit steps; for every
-$k\ge 6$ it does so all the way to $Q_8$.
+at $Q_5(2)=Q_6(2)=7$, at $Q_6(3)=Q_7(3)=8$ and at $Q_7(5)=Q_8(5)=13$. It also happens at $Q_8$
+for $k=2,3,4$. There the tables give $f(12,2)=45$, $f(13,3)=54$ and $f(18,4)=121$ against $F=54,63,130$, so the
+saving at $q=Q_8$ is 9 and $Q_9=Q_8$. At $k=5$ it is 8, since $f(19,5)=135$ and $F=143$.
+Everywhere else in the table consecutive positions differ, so the saving goes up in unit steps. For every
+$k\ge 6$ the steps up to and including $Q_7$ all have size one.
 
 ### 3.1 Theorem A (band and boundary; lab)
 
@@ -303,7 +311,7 @@ tables of [WRITEUP.md](WRITEUP.md) and the rest from the same exhaustive search:
 | saving | 4 | 4 | 5 | 5 | 6 | 6 | 7 |
 
 Hence $Q_5(6)=14$, $Q_6(6)=16$ and $Q_7(6)=18$, and the saving at $q=18$ is exactly 7. $Q_8(6)=19$ needs one more
-cell, $X(26,8)\ge 48$, which is an explicit graph from the unrefereed report of Section 3.10.
+cell, $X(26,8)\ge 48$, which is an explicit graph from REPORT8 (Section 3.10).
 
 The sixth formula therefore fails at $k=7$, and the reason is visible: the $K_{k+1}$-plus-bridge construction at
 $q=16$ would need a graph of girth at least 7 on 16 vertices with 21 edges, and the maximum is 20. (Henriksson
@@ -395,8 +403,8 @@ side reports 93–99%. $Q_7(6)=18$ is the direct $k=6$ column of Section 3.7.
 (e) *Jump.* The saving at $q=Q_7$ is exactly 7 — equivalently $Q_8 > Q_7$ — for $k=6,7$ by the exhaustive
 columns of Section 3.7; for $8\le k\le 12$ and $14\le k\le 29$ by the lab's computation, together with the
 refereed cells at $k=26,28$ (one cell at $k=12$ was left out of the run and the referee closed it); and for every
-$k\ge 24$ by REPORT5 §§5.1–5.2 with referee F's verifier above. The one $k$ where this is open is $k=13$; see
-Section 6.
+$k\ge 24$ by REPORT5 §§5.1–5.2 with referee F's verifier above. The lab's run left $k=13$ open.
+There it follows from $Q_8(13)=41$ (Section 3.10), so $X(53,15)=137$.
 
 ### 3.10 The eighth threshold (GPT-6.3 Astra)
 
@@ -412,32 +420,38 @@ the text; it also reports, without this being claimed in the report, that the sa
 $17\le k\le 23$ as well.
 
 The new feature here is that the formula needs a correction in two residue classes and that this correction never
-goes away: at $k\equiv 2$ and $k\equiv 4\pmod 6$ the position is one above $H_8$ for **every** such $k\ge 8$.
+goes away: at $k\equiv 2$ and $k\equiv 4\pmod 6$ the position is above $H_8$ for **every** such $k\ge 8$. It is one
+above, except at $k=10$, where it is three above, and at $k=14$, where it is two above.
 Both referee F and the author list all optimum integer metrics of total $T_8$ at those residues — 21 of them at
 $r=2$ and 42 at $r=4$ — and in every one of them exactly four of the 28 hexagons have length $k+2$, and those
-four have no common vertex. One cycle of length $k+2$ can be absorbed by splitting a vertex (which is what the
-identification constructions do), four with no common vertex cannot, so no graph of that total length can serve.
+four have no common vertex. One cycle of length $k+2$ can sometimes be absorbed by splitting a vertex on it, which is what the
+identification constructions do when the other conditions of Section 4.1 hold. Four with no common vertex cannot, so
+no graph of that total length can serve.
 Referee F obtained the list without the author's parity shortcut, which makes this the best-checked single point
 of the eighth step.
 
-**The remaining positions are unrefereed.** A later report, REPORT8 §2, computes
+**The remaining positions.** A later report, REPORT8 §2, computes
 
 $$Q_8=19,\ 21,\ 26,\ 32,\ 34,\ 35,\ 41,\ 45\qquad\text{for } k=6,\ 7,\ 9,\ 10,\ 11,\ 12,\ 13,\ 14,$$
 
 by the same scheme, using the seventh-threshold values as input, with explicit witnesses checked circuit by
-circuit and exhaustive exclusions for the rest. No referee has read that report, so these eight values, together
-with the general theorem of Section 3.12, are the only part of this note with no referee session behind it.
+circuit and exhaustive exclusions for the rest. One later AI referee session, run with GPT-6.3 Astra
+itself in a separate session, accepted the eight values relative to the same inputs. It is of the same model family
+as the author, so it is a weaker check than the others. It had to rebuild some of the programs, because they were
+not supplied. It found that the search at $k=10$ in REPORT8 §2 misses 6,720 integer solutions: there are 119,889
+of girth at least ten, not 113,169. Two recounts agree, and none of the 119,889 can be repaired, so $Q_8(10)=32$ stands.
 Taken with the refereed range, the eighth formula holds for every $k\ge 8$ except $k=10$, where $Q_8$ is two
 above it, and $k=14$, where it is one above — the same two exceptions as at the sixth and seventh thresholds.
 
 ### 3.11 Why the formulas fail where they do
 
-For $j\le 8$ the pattern behind every exception is the same. The best construction known at a given rank $j$ is
+For $j\le 8$ the exceptions that we analysed follow one pattern. The best construction known at a given rank $j$ is
 $K_{k+1}$ with an attachment: a graph of girth at least $k$ and cycle rank $j$, joined by one bridge or by
 identifying an internal vertex of a marked path with a clique vertex (Section 4.1). The attachment is a
 subdivision of a kernel with integer edge lengths, so the question "is the formula right at $k$?" becomes "does
-the extremal metric graph have an integer realisation of the optimal total length in which no cycle has length
-exactly $k+2$?" — a cycle of length exactly $k+2$ is itself a forbidden core.
+the extremal metric graph have an integer realisation of the optimal total length that can be attached?" For a
+bridge this means that no cycle has length exactly $k+2$, because such a cycle is itself a forbidden core. For an
+identification the root and the labels at it matter too, and one such cycle through the root can be allowed.
 
 The lab listed, for each exceptional pair, **all** graphs of the required order, rank and girth and tried every
 way of attaching them, and Astra proved the same exclusions from cycle-packing certificates. The outcome:
@@ -451,12 +465,17 @@ way of attaching them, and Astra proved the same exclusions from cycle-packing c
 | $(7,8)$ | 21 | the same | 22 |
 | $(7,10)$ | 28 | the same | 29 |
 | $(7,14)$ | 41 | the same | 42 |
-| $(8,k)$, $k\equiv 2,4 \pmod 6$ | $H_8$ | four such cycles with no common vertex (Section 3.10) | $H_8+1$ |
+| $(8,k)$, $k\equiv 2,4 \pmod 6$, $k\ge 8$, $k\ne 10,14$ | $H_8$ | four such cycles with no common vertex (Section 3.10) | $H_8+1$ |
+| $(8,10)$ | 29 | the same at $q=29$, and REPORT8 excludes $30$ and $31$ | 32 |
+| $(8,14)$ | 43 | the same at $q=43$, and REPORT8 excludes $44$ | 45 |
+
+In this table $H_j$ is the value of the formula in the Summary, also where a graph of that order does not exist. The
+eighth threshold is also one above the formula at $k=7$ ($Q_8=21$, $H_8=20$, REPORT8).
 
 This is the obstruction already met at the fourth threshold, where $k\equiv 2\pmod 4$ forces one 4-cycle of
-$K_{3,3}$ to have length exactly $k+2$ (Section 4.1); there it could be repaired by letting the clique absorb one
-subdivision vertex, which is where $\varepsilon_4$ comes from. At the eight places above the repair is
-impossible. At $k=6$ the obstruction is coarser still: a theta graph with three paths of length 3 is itself a
+$K_{3,3}$ to have length exactly $k+2$ (Section 4.1). There it can be repaired by letting the clique absorb one
+subdivision vertex. (The correction $\varepsilon_4$ is a different matter. It comes from integrality at
+$k\equiv 3\pmod 4$.) At the places in the table the repair is impossible. At $k=6$ the obstruction is coarser still: a theta graph with three paths of length 3 is itself a
 core of order $8=k+2$, which rules out most shapes, and all four of $Q_5,\dots,Q_8$ come out above the formulas.
 
 So the lab's reading, which the computations support for $7\le k\le 14$ and $j=5,6,7$, is that for every $k\ge 7$
@@ -466,7 +485,8 @@ structure ever does better. That is a statement about these ranks and this range
 ### 3.12 A general theorem for every fixed rank (GPT-6.3 Astra)
 
 REPORT8 §3 proves, for each fixed $j$, that both the least order $H_j$ and the threshold $Q_j$ are a rational
-slope in $k$ plus an eventually periodic integer correction. Put $A=j+2$, $D=3j+2$, $L=(D+9)^D$,
+slope in $k$ plus an eventually periodic correction, which is rational in general, and that $Q_j-H_j$ is an
+eventually periodic integer. Put $A=j+2$, $D=3j+2$, $L=(D+9)^D$,
 $K=\max\lbrace 2^{20}A^3,(D+6j+2)L^2\rbrace$ and $P=\operatorname{lcm}(1,\dots,L)$. There is a rational
 $\sigma_j$ and there are effectively computable functions $a_j,c_j$ on the residues modulo $P$ such that for
 every $k\ge K$
@@ -477,15 +497,17 @@ with $a_j,c_j\ge 0$, $c_j$ an integer, $a_j+c_j\le 6j$, and both vanishing when 
 two halves. The first shows that past $2^{20}A^3$ a first occurrence of saving $j$ must consist of a full
 $K_{k+1}$ with an attachment of rank exactly $j$, and identifies exactly which cycles matter: the expansion of a
 rooted graph of girth at least $k$ avoids order $k+2$ if and only if no cycle of length $k+2$ avoids the root,
-root cycles of length $k+1$ have equal labels at their two incidences, and root cycles of length $k+2$ have
-unequal ones. The second is a cone argument: the admissible metrics on each of the finitely many templates form
-a pointed cone whose extreme rays have integral generators with coordinates bounded by $L$, and subtracting
-multiples of one zero-defect generator pushes every optimum back below $K$, so from $K$ on the correction is the
+every cycle through the root has length at least $k+1$, root cycles of length $k+1$ have equal labels at their two incidences, and root cycles of length $k+2$ have
+unequal ones. The second is a cone argument: once one alternative is chosen in each condition, the admissible metrics on each of the finitely
+many templates form a pointed cone whose extreme rays have integral generators with coordinates bounded by $L$. The
+coefficients on the zero-defect generators can be reduced and the removed part replaced by copies of one of them, which
+brings every optimum back below $K$, so from $K$ on the correction is the
 least of a finite list of constants indexed by arithmetic progressions.
 
 The bounds are enormous and are meant only to be uniform; the theorem says that the shape of the answer is
 eventually periodic and computable, not that the periods are small. The eighth threshold is an example where the
-correction really does persist on whole residue classes. No referee has read this report either. The
+correction really does persist on whole residue classes. The later referee session of Section 3.10
+accepted the theorem and its bounds. The
 homogenization idea is credited there to Koch's version 4 (Section 5), whose claimed list of jump positions
 already implies eventual periodicity for the threshold in his much larger range; what is new here is the
 comparison with the integer girth minimum, the clique reduction proved from scratch in a fixed-rank range, and an
@@ -550,8 +572,9 @@ length $k+2$, and either join $B$ to the clique by a single bridge, or identify 
 marked path of $B$ with a clique vertex, in which case every cycle of $B$ through that path must have length at
 least $k+1$. A core meeting both sides needs at least three clique vertices and a cycle on the other side, so its
 order is at least $k+3$; a core of rank at least 2 inside $B$ has at least $\lceil 3k/2\rceil-1 > k+2$ vertices
-(this is where $k\ge 7$ is needed), and a core of rank 1 is a cycle. So the result has no core of order $k+2$, it adds $|B|$ vertices and
-$|B|+\mathrm{rank}(B)$ edges, and the saving is the cycle rank of $B$.
+(this is where $k\ge 7$ is needed), and a core of rank 1 is a cycle. So the result has no core of order $k+2$. With a bridge it adds $|B|$
+vertices and $|B|+\mathrm{rank}(B)$ edges, and with an identification one fewer of each. In both cases the saving is
+the cycle rank of $B$. For $k=6$ the graphs were checked directly.
 
 Finding the best construction of this kind therefore means: find the least number of vertices of a graph of girth
 at least $k$, cycle rank $j$, with no cycle of length $k+2$ (and, in the identification case, no short cycle through
@@ -595,8 +618,9 @@ Every upper bound in this note follows the same plan. Suppose the claim fails at
 $q$ and a complement $H$ with exactly one edge too many. Minimum degree is at least 2 (at least 3 at a jump),
 because deleting a vertex of degree at most 1 would contradict the previous value. Choose a core $S$ of order
 below $m$ maximizing the excess $e(S)-|S|$, breaking ties by largest order. Then no core containing $S$ has order
-in $[|S|+1,m]$, so $S$ is closed, the attached vertices form an independent set, and the contraction $H/S$ has
-large girth. Bounding the edges of $H/S$ by girth and rank bounds, and the edges inside $S$ by the band theorem
+in $[|S|+1,m]$, so $S$ is closed. In the cases that are needed the attached vertices form an independent set and the contraction
+$H/S$ has large girth. Closure gives this except when $S$ has order $m-1$, where the support tests of the reports
+are needed as well. Bounding the edges of $H/S$ by girth and rank bounds, and the edges inside $S$ by the band theorem
 and the earlier thresholds, contradicts the edge count.
 
 Two things make this work far down into the small $k$ range. First, the near-complete case: if $S$ has order
@@ -607,9 +631,10 @@ checked to hold for the whole interval, so a few hundred thousand interval tests
 individual configurations per stage.
 
 For the seventh threshold the near-complete case alone is not enough: the cutoff "at most $2t-7$ missing edges"
-and the attachment bound meet only while $N\le 3m$, and $H_7 > 3m$. The gap is closed by a *shrink lemma*: a
+and the attachment bound meet only while $N\le 3m$, and $H_7 > 3m$ for large $m$. The gap is closed by a *shrink lemma*: a
 closed core of order $t$ missing $p$ edges contains valid selections of every size down to about
-$\sqrt{8p/3}$, so its contraction has girth at least $m-O(\sqrt m)$ whatever $p$ is. A graph on $H_7+2$ vertices
+$\sqrt{8p/3}$, so its contraction has girth at least $m-O(\sqrt m)$ as long as $p=O(m)$, which is the
+range that is left. A graph on $H_7+2$ vertices
 with girth $m-O(\sqrt m)$ cannot carry rank $3m$, which kills the remaining band. The lemma was brute-forced on
 all graphs with up to 8 vertices where it says something, on about $2.7\cdot 10^9$ instances in total, with no failure.
 REPORT5 §4.1 sharpens the count by one term and the two referees rechecked the sharpened version exhaustively on
@@ -618,10 +643,10 @@ all labelled graphs with 5, 6 and 7 vertices.
 The seventh and eighth thresholds at small $k$ needed three more tools, all in REPORT5 §§7–8 and all re-run by
 referee G. *Terminal-set recording:* when the case analysis cannot finish, it records for each surviving pair
 (order $t$, edge count $s$) the exact set of core orders the dense piece would have to avoid, keeps only the
-inclusion-minimal sets, and hands each one to a generator that looks for such a graph; in every case there was
-none. *Hereditary search:* the class "no core of order $m$, every smaller core has excess at most $h$" is closed
-under deleting vertices and edges, so it can be built up one minimum-degree vertex at a time; it dies out at
-about 20 vertices, and that is what kills the sparse case. *Star deletion:* from the resulting cap at 20 vertices
+inclusion-minimal sets, and hands each one to a generator that looks for such a graph; where such
+graphs exist, the conditions outside the core exclude them. *Hereditary search:* the class "no core of order $m$, every smaller core has excess at most $h$" is closed
+under deleting vertices and edges, so it can be built up one minimum-degree vertex at a time. With the number
+of edges that a counterexample would need it dies out at about 20 vertices, and that is what kills the sparse case. *Star deletion:* from the resulting cap at 20 vertices
 one climbs to the target order by deleting a vertex together with its lowest-degree neighbours and bounding the
 degree lists that could survive. The lab's second computation replaces the first of these by direct searches with
 an ear-based generator and reaches the same verdicts.
@@ -699,7 +724,7 @@ relevant statements are:
   $M_m(n)=\lfloor(3n-3-\mathbf 1_{m\text{ odd}})/2\rfloor$ exactly, and $M_m(n)/n\to\max\lbrace 3/2,1+a^2/2\rbrace$
   when $m/\sqrt n\to a$.
 
-So for $k+2\ge 65536$ Koch's work determines the jump positions in principle for every fixed $j$, and his
+So for $m=k+2\ge m_j$ with $m-2 > 72j(1+\lceil\log(4j+4)\rceil)$ Koch's work determines the jump positions in principle for every fixed $j$, and his
 algorithm determines $f$ itself on $m\le n\le m^2/256$. His paper does not give any value below that cutoff, and for
 the seventh constant it states only $\sigma_7\ge 54/17=3.176\ldots$. Put together with $\sigma_7=10/3$ from Kennard,
 Wiemeler and Wilking, though, his Theorem 13 gives $Q_7\ge\lceil 10k/3\rceil-6$ for all $k+2\ge 65536$ and
@@ -746,7 +771,7 @@ $k\le 6$; our own repository for $7\le k\le 13$) as the state of the art, the fo
 | $Q_6=3k-5$, and the two exceptions $Q_6=26,38$ at $k=10,14$ | $6\le k\le 65533$ | same |
 | the columns $X(21,8),\dots,X(25,8)$ and $X(21,9),\dots,X(28,9)$, with $Q_5,\dots,Q_7$ at $k=6,7$ | $k=6,7$ | no public table reaches these cells |
 | $Q_7=\lceil 10k/3\rceil-6+[k\text{ odd}]$, and the four exceptions at $k=7,8,10,14$ | $6\le k\le 65533$; above that, the explicit formula when $6$ does not divide $k$ | nothing below the cutoffs; Henriksson's range stops below the seventh threshold; for larger $k$ see the remark after Koch's theorems |
-| $Q_8=H_8+[k\bmod 6\in\lbrace 2,4\rbrace]$ | $8\le k\le 65533$; above that, the explicit correction when $6$ does not divide $k$ | nothing below the cutoffs; above them, Koch's Theorem 13 with $\sigma_8=7/2$ gives the main term and the exact value when $6$ divides $k$ |
+| $Q_8=H_8+[k\bmod 6\in\lbrace 2,4\rbrace]$ | $8\le k\le 65533$, $k\ne 10,14$; above that, the explicit correction when $6$ does not divide $k$ | nothing below the cutoffs; above them, Koch's Theorem 13 with $\sigma_8=7/2$ gives the main term and the exact value when $6$ divides $k$ |
 | Theorem H and $H_8(g)$ (integer form for every $g$) | as far as we could find, see the caveat in §3.8 | the real constants are known (Kennard, Wiemeler, Wilking); Abajo and Diánez have an infinite family |
 | Theorem T and its parity corollaries | all $n$, as far as we could find | for large $n$ it follows from Koch's Theorem 4 |
 
@@ -771,25 +796,19 @@ would expect any overlap to be, and the two rows of the table are stated on that
 
 ## 6. What is open
 
-- **One jump value: the saving at $q=Q_7(13)=39$.** It is at least 7, and the question is whether
-  $X(53,15)$ is 137 or 138. The lab's run leaves exactly one configuration there (a core on 14 vertices with 19
-  edges) and the search with excess at most 5 was stopped after 20 minutes without an answer. REPORT8's value
-  $Q_8(13)=41$ settles it — the saving would be exactly 7 — but no referee has read that report, so we list it
-  as open. Every other step up to the seventh threshold is determined for every $k\ge 2$; in four places
-  (Section 3) the step is 2 and not 1.
 - **The saving at $q=Q_8$ for $6\le k\le 23$**, equivalently whether $Q_9 > Q_8$ there. It is proved for every
   $k\ge 24$. Referee F reports that its own program gives exactly 8 for $17\le k\le 23$ as well, but that is one
   unreviewed program and the report itself says to treat it as unrefereed. Below $k=17$ nothing is claimed here;
-  the exact tables reach far enough to answer it for $k\le 5$, and at $k=4$ they show that the answer is no (the
-  saving at $Q_8$ is 9 there, Section 3), which is a reminder not to expect unit steps at small $k$.
-- **$Q_j$ for every $j\ge 9$.** Nothing here claims a ninth threshold at any $k$. The real constant
+  the exact tables answer it for $k\le 5$, and for $k=2,3,4$ the answer is no (the saving at $Q_8$ is 9
+  there, Section 3), which is a reminder not to expect unit steps at small $k$.
+- **$Q_j$ for every $j\ge 9$.** Apart from $Q_9=Q_8$ for $k=2,3,4$, nothing here claims a ninth threshold. The real constant
   $\sigma_9=4$ is known (Kennard, Wiemeler and Wilking), and REPORT5 §2.1 recertifies it, but the integer least
   order at rank 9 is not determined for every girth, and no exclusion has been run. The fixed-rank theorem of
   Section 3.12 says what the answer must eventually look like for each $j$, with cutoffs far beyond anything one
   could enumerate.
-- **Eight positions rest on an unrefereed report:** $Q_8$ at $k=6,7,9,10,\dots,14$ (Section 3.10). They are
-  proved there relative to the same inputs as everything else, and they agree with the refereed formula at
-  $k=9,11,12,13$, but no separate session has checked them.
+- **Eight positions have a weaker check:** $Q_8$ at $k=6,7,9,10,\dots,14$ (Section 3.10). They are
+  proved relative to the same inputs as everything else, and they agree with the refereed formula at
+  $k=9,11,12,13$, but the only session that checked them is of the author's own model family.
 - **Everything past the eighth threshold** for moderate $k$. Above $q\approx 4k$ the method of Section 4.2 no
   longer forces the clique-plus-sparse structure, and the regime eventually changes completely: for
   $n\gg k^2$ the extremal complements are clique-free with about $3n/2$ edges (Koch, Theorem 4).
@@ -886,8 +905,8 @@ feed the verifiers configurations which really exist and check that they are not
   and at small $k$ they need the exact tables as well. The cells $k=28$ and $30\le k\le 36$ of the seventh
   threshold used to depend mostly on one partly reviewed program; they now also follow from REPORT5 §5.1 and from
   referee F's own interval verifier, so that particular weak point is gone.
-- Eight positions at the eighth threshold have no referee behind them (Section 3.10), and neither does the
-  fixed-rank theorem (Section 3.12).
+- Eight positions at the eighth threshold (Section 3.10) and the fixed-rank theorem (Section 3.12) were checked
+  only by a session of the author's own model family.
 - Referee F found a wrong inequality in REPORT5 §4.3 and referee G found it in the programs as well; it is in the
   direction that makes the conclusion easier. Two separate arguments and a full rerun show that it changes no
   result (Section 1.1), but it is the kind of slip that a reader should know about.
@@ -930,7 +949,8 @@ feed the verifiers configurations which really exist and check that they are not
   one for the $k=7$ fifth and sixth thresholds, two for the seventh, one for Theorem T, two for REPORT5 (F, on the
   eighth threshold, the rank certificates and the large ranges; G, on every small cell), one for the lab's `q56`
   computation and one for the lab's second small $k$ computation. Their reports are in
-  [thresholds/referees/](thresholds/referees/README.md). REPORT8 has no referee.
+  [thresholds/referees/](thresholds/referees/README.md). REPORT8 was read later by one
+  more session, of GPT-6.3 Astra, whose corrections are included here.
 - **AI use:** all of the mathematics and code in this note was produced and checked by AI systems (Claude and
   GPT-6.3 Astra) working under human direction. No human expert has checked it, it has not been peer reviewed,
   and none of it is formalized in Lean, so please read it as a claim. If you find a problem we would really like
