@@ -1,9 +1,9 @@
 # Erdős Problem #614: the first eight thresholds of $f(n,k)$
 
-*Corrected on 19 December 2026 after a further AI referee report on REPORT8. The table of values has not
+**Corrected** on 19 December 2026 after a further AI referee report on REPORT8. The table of values has not
 changed. The corrected statements are the savings at $Q_8$ for small $k$, the cases $k=10$ and $k=14$ of the eighth
 threshold, the wording of the fixed-rank theorem, and some sentences on the constructions, the upper-bound plan
-and Koch's range.*
+and Koch's range.
 
 ## Summary
 

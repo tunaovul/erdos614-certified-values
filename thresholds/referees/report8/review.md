@@ -133,15 +133,15 @@ Deleting any positive path gives the tabulated caps since $T_7=25,34,47$ respect
 
 ### Small excess (R8 124–141 and 288)
 
-The hereditary class is closed under taking subgraphs, since any violating vertex set in a subgraph would remain a violation in the original graph. Peeling a degree-zero or degree-one vertex never reduces excess. Thus every order $v\le m$ has $e\le v+h_*$, also if no core remains. It suffices to exclude exactly $B_0$ edges by edge deletion.
+The hereditary class is closed under taking subgraphs, since any violating vertex set in a subgraph would remain a violation in the original graph. Peeling a degree-zero or degree-one vertex never reduces excess. Thus every order $`v\le m`$ has $`e\le v+h_*`$, also if no core remains. It suffices to exclude exactly $`B_0`$ edges by edge deletion.
 
 I read `fast5.cpp` against R5 438–446. Reversing minimum-degree deletions gives the lower envelope $L_{i-1}=L_i-\lfloor2L_i/i\rfloor$ by monotonicity for $i\ge2$. At one vertex the lower envelope is zero. The upper envelope is the minimum of the target, complete-graph bound and applicable excess cap. A new degree $b$ requires every old degree at least $b-1$ and adjacency to all at equality. Testing the neighbour-degree tie rule in the child preserves a canonical deletion sequence. Skipping interchangeable twins is legitimate. Equality of full graph keys implies an actual isomorphism even if refinement colors collide. Every new violation contains the new vertex. Peeling preserves any sought core. At a surviving core of size at most $m$, a smaller core cannot have greater excess since the added vertices contribute at least as many edges as vertices. Above $m$ one may delete the least remaining vertex outside the sought set and continue. This handles disconnected sets.
 
-For deficits $z_j=\sum(j-\deg v)_+$, $z_b\le b$ is necessary. The old deficits fall by at most $b$ and remain at least $z_{j-1}$. Add $(j-b)_+$ for the new vertex. This update increases with the old deficits and decreases with $b$, so maximizing feasible $b$ with simulated lower bounds indeed gives an upper bound on future edges. The array cutoff $\min(n_0,\lfloor2e_0/(n+1)\rfloor)$ covers every possible future new degree. At 16 the lower envelope going from 20 is $29,27,25,23,21$, against upper bound 20 at 16.
+For deficits $`z_j=\sum(j-\deg v)_+`$, $`z_b\le b`$ is necessary. The old deficits fall by at most $`b`$ and remain at least $`z_{j-1}`$. Add $`(j-b)_+`$ for the new vertex. This update increases with the old deficits and decreases with $`b`$, so maximizing feasible $`b`$ with simulated lower bounds indeed gives an upper bound on future edges. The array cutoff $`\min(n_0,\lfloor2e_0/(n+1)\rfloor)`$ covers every possible future new degree. At 16 the lower envelope going from 20 is $`29,27,25,23,21`$, against upper bound 20 at 16.
 
 For the lift, averaging gives $\lfloor vM(v-1)/(v-2)\rfloor$ and $d_0=e-M(v-1)$ bounds minimum degree from below. Removing a centre of degree $a$ with $i$ neighbours of degree $d_0$ costs **at most** $a+(d_0-1)i$. Further overlaps help. Hence $e-a-(d_0-1)i\le M(v-i-1)$ whenever available, also for every smaller choice of $i$. The degree-list recurrence maximizes the sum of allowed neighbour counts minus $d_0$ per degree-$d_0$ vertex. The required incidence total makes a negative maximum impossible. Stopping early when $(d_0+1)v\le2e$ simply keeps a weaker bound.
 
-| $m,h_*,B_0$ | Stored | $n$ | Lifted cap | Required | Margin |
+| $`m,h_*,B_0`$ | Stored | $`n`$ | Lifted cap | Required | Margin |
 |---|---:|---:|---:|---:|---:|
 | 8,6,32 | 498,336 | 25 | 44 | 47 | 3 |
 | 9,4,32 | 293,813 | 28 | 52 | 56 | 4 |
