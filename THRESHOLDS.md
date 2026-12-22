@@ -567,7 +567,7 @@ unrefereed; the Opus referee checked both proofs in his source). Theorem A and t
 them. EXPLICIT also quotes some steps from an earlier unrefereed note, REGIME.md, which is not in this repository;
 the Fable referee re-derived the ones the ninth and tenth thresholds use.
 
-*Small $`k`$.* Below $`k=69`$ the ninth position is known only at $`k=2,3,4`$, where $`Q_9=Q_8`$ (Section 3). The
+**Small $`k`$.** Below $`k=69`$ the ninth position is known only at $`k=2,3,4`$, where $`Q_9=Q_8`$ (Section 3). The
 construction gives $`Q_9\le 4k-8`$ at the values of $`k`$ listed above, and $`Q_9>Q_8`$ holds for $`k\ge 24`$
 (Section 3.10) and, by NINTH_astra, for $`17\le k\le 23`$. The method of NINTH_opus fails below $`m=740`$, where
 its girth bound becomes too weak, and EXPLICIT claims nothing below $`k=69`$.
@@ -623,7 +623,7 @@ $`70\le k\le 169`$. The repair of Section 3.11 applies here too, since the same 
 *Inputs.* Those of the ninth threshold, together with the longest-edge inequality of NINTH_astra, which bounds
 $`\sigma_{11}`$ from below and, with Koch's Lemma 16, shows that the saving at $`Q_{10}`$ is exactly 10.
 
-*Below $`k=70`$.* The tables give $`Q_{10}=10,10,15`$ at $`k=2,3,4`$ (Section 3); nothing else is known, and
+**Below $`k=70`$.** The tables give $`Q_{10}=10,10,15`$ at $`k=2,3,4`$ (Section 3); nothing else is known, and
 $`k=69`$ is not claimed.
 
 **What is not claimed.** EXPLICIT also describes the whole clique regime and the switch to the parity formula for
