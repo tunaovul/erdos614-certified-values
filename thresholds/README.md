@@ -9,7 +9,7 @@ in Lean.
 |---|---|
 | `REPORT.md`, `REPORT2.md`, `REPORT3.md` | The proofs by GPT-6.3 Astra (OpenAI), as written: second threshold; second to fourth; fourth to sixth |
 | `REPORT5.md` | Astra again: fifth to eighth thresholds, the rank-8 order formula, every small $k$, and all $k$ up to 699 and beyond. Its programs are **not** shipped here |
-| `REPORT8.md` | Astra again: the remaining eighth-threshold positions and the fixed-rank theorem. Programs not shipped, and **no referee has read it** |
+| `REPORT8.md` | Astra again: the remaining eighth-threshold positions and the fixed-rank theorem. Programs not shipped; one later referee session, of Astra itself, has read it (`referees/report8/`) |
 | `verify.py`, `check.py` | Programs of REPORT.md |
 | `verify2.py`, `audit2.py` | Programs of REPORT2.md |
 | `verify3.py`, `kernels3.py` | Programs of REPORT3.md |
@@ -20,7 +20,8 @@ in Lean.
 | `q7/`, `q7/ep2/` | Seventh threshold: kernels, constructions, shrink lemma, finite range |
 | `q56/` | The program behind the fifth threshold for $14 \le k \le 20$, the sixth for $k = 18$ and $20 \le k \le 27$, and the seventh at $k = 24, 26, 29$; `q7/ep2/s7.py` imports it. A referee has now read it (`referees/q56_small/`) |
 | `regime2/` | Search program behind the examples for the parity theorem (Theorem T, proved in THRESHOLDS.md) |
-| `referees/` | The seventeen AI referee reports and, for the older ones, the code those sessions wrote |
+| `referees/` | The AI referee reports up to the eighth threshold and, for the older ones, the code those sessions wrote |
+| `ninth_tenth/` | The ninth and tenth thresholds: three reports (Claude Opus 5.5 and GPT-6.3 Astra), the repaired programs of the third with their outputs, and four referee reports. It has its own README |
 
 ## Reading Astra's reports
 

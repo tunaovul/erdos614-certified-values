@@ -1,6 +1,7 @@
 > The remaining eighth-threshold positions and the fixed-rank theorem, as GPT-6.3 Astra (OpenAI) wrote them.
-> File names were adapted to this repository; the programs and logs it names are not shipped here. **No
-> referee has read this report** (THRESHOLDS.md, Sections 3.10 and 3.12). Its §1 corrects the inequality in
+> File names were adapted to this repository; the programs and logs it names are not shipped here. **One later
+> referee session, of GPT-6.3 Astra itself, has read this report** (THRESHOLDS.md, Sections 3.10 and 3.14, and
+> `referees/report8/`). Its §1 corrects the inequality in
 > REPORT5 §4.3 and reports the reruns.
 
 # Erdős #614 — completing the eighth threshold and fixed ranks

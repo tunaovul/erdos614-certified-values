@@ -1,4 +1,8 @@
-# Erdős Problem #614: the first eight thresholds of $f(n,k)$
+# Erdős Problem #614: the first ten thresholds of $f(n,k)$
+
+**Updated** on 22 December 2026 with the ninth threshold for $`k\ge 69`$ and the tenth for $`k\ge 70`$ (Sections
+3.11 and 3.12), and with a claim about the saving at $`Q_8`$ for $`17\le k\le 23`$ (Section 3.11). Nothing about the
+first eight positions has changed. Sections 3.11 to 3.13 of the previous version are now 3.13 to 3.15.
 
 **Corrected** on 19 December 2026 after a further AI referee report on REPORT8. The table of values has not
 changed. The corrected statements are the savings at $Q_8$ for small $k$, the cases $k=10$ and $k=14$ of the eighth
@@ -16,7 +20,7 @@ from Memphis*, 1997):
 Erdős, Reid, Schelp and Staton gave graphs with $F(n,k)=\frac{(n-k-1)(n+k-2)}{2}$ edges and conjectured that
 $f=F$. Write $q=n-k-1$ and call $F-f$ the *saving*. For fixed $k$ the saving is a nondecreasing step function of
 $q$ that starts at $0$, so it is described by the places $Q_1(k)\le Q_2(k)\le\dots$ where it first reaches
-$1,2,\dots$. This note collects what is now known about the first eight steps. Write
+$1,2,\dots$. This note collects what is now known about the first ten steps. Write
 
 $$H_j(k)=\lceil \sigma_j k\rceil-(j-1)+\varepsilon_j(k),\qquad
 \sigma_1,\dots,\sigma_8=1,\ \tfrac32,\ 2,\ \tfrac94,\ \tfrac83,\ 3,\ \tfrac{10}3,\ \tfrac72,$$
@@ -34,7 +38,15 @@ $H_8(k)=21a+(0,6,8,12,15,20)_r-7$ for $k=6a+r$. Then, relative to the inputs lis
   and $k=8$ it is one more as well ($20$ and $22$).
 - $Q_8(k)=H_8(k)+[k\bmod 6\in\lbrace 2,4\rbrace]$ for $k=8$ and every $k\ge 15$. The remaining positions are
   $Q_8=19,21,26,32,34,35,41,45$ for $k=6,7,9,10,\dots,14$. They come from REPORT8, which
-  one later AI referee session accepted after repairs (Section 3.10), as it did the general theorem of Section 3.12.
+  one later AI referee session accepted after repairs (Section 3.10), as it did the general theorem of Section 3.14.
+- $`Q_9(k)=4k-8`$ for every $`k\ge 69`$, with no congruence correction, and for every $`k\ge 70`$, writing
+  $`k=10a+r`$ with $`0\le r<10`$,
+  ```math
+  Q_{10}(k)=\frac{42k+v_r}{10}-9=42a+(0,6,10,15,18,23,26,31,35,39)_r-9,\qquad v=(0,18,16,24,12,20,8,16,14,12).
+  ```
+  The saving at these two positions is exactly 9 and 10. Each comes from reports by one model family refereed by
+  the other (Sections 3.11 and 3.12). Below $`k=69`$ the ninth and tenth positions are known only at $`k=2,3,4`$,
+  from the tables.
 - At $k=6$ all four of these formulas fail: $Q_5,\dots,Q_8=14,16,18,19$ against $H_5,\dots,H_8=12,13,14,14$. At
   $k=7$ the fifth formula holds ($Q_5=16=H_5$) and the others do not: $Q_6=18\ne 16$, $Q_7=20=H_7+1$,
   $Q_8=21=H_8+1$. Lower down the formulas fail at small $k$ too: $H_2$ at $k=2$, $H_3$ at $k=2,4,5$, $H_4$ at
@@ -42,25 +54,31 @@ $H_8(k)=21a+(0,6,8,12,15,20)_r-7$ for $k=6a+r$. Then, relative to the inputs lis
 - So $Q_1,\dots,Q_8$ are determined for every $k\ge 2$. Because the saving is nondecreasing in $q$, and $Q_j$ is
   by definition the first $q$ at which it reaches $j$, the saving itself follows for every $q < Q_8$: it is the
   number of $j\le 8$ with $Q_j\le q$. At $q=Q_8$ itself it is exactly $8$ for $k\ge 24$, and
-  $9,9,9,8$ for $k=2,3,4,5$. For $6\le k\le 23$ this is open (Section 6).
+  $9,9,9,8$ for $k=2,3,4,5$. A newer report claims exactly $`8`$ for $`17\le k\le 23`$ as well (one referee,
+  Section 3.11). For $`6\le k\le 16`$ this is open (Section 6). For $`k\ge 70`$ the saving is now known for every
+  $`q\le Q_{10}`$.
 - In the exceptional cases that we analysed, the formula fails because at $q=H_j$ no integer realisation of the
   extremal metric graph gives a valid attachment, usually because of a cycle of length exactly $k+2$
-  (Section 3.11).
+  (Section 3.13). The tenth threshold has the same kind of correction (Section 3.12).
 
 The constant $\sigma_j$ is the least total length of a connected metric graph of cycle rank $j$ all of whose
 cycles have length at least $1$. These constants are known: Kennard, Wiemeler and Wilking determined all of
 $\sigma_1,\dots,\sigma_9$ (JEMS 2025, [arXiv:2212.08152](https://arxiv.org/abs/2212.08152), Theorem 2.1), among them
 $\sigma_7=10/3$ and $\sigma_8=7/2$. We recomputed $\sigma_7$ before we found their paper, and $\sigma_8$ and
 $\sigma_9$ afterwards; all three agree with theirs. What this note adds at the seventh and eighth steps is the
-exact integer version, with its congruence corrections, and what it says about $f(n,k)$.
+exact integer version, with its congruence corrections, and what it says about $f(n,k)$. At the ninth and tenth
+steps it adds the thresholds themselves for $`k\ge 69`$ and $`k\ge 70`$. Their paper stops at rank nine, and the
+tenth constant, $`\sigma_{10}=21/5`$, is computed here (Section 3.12); we have not found it elsewhere.
 
 The first threshold is the lab's earlier theorem. The second, third, fifth, sixth and eighth were proved by
 GPT-6.3 Astra (OpenAI), starting from that theorem and from the lab's exact tables. The fourth has two
 independent proofs, Astra's and the lab's. The seventh is the lab's for large $k$ and Astra's at small $k$; the
 lab settled the fifth, sixth and seventh thresholds at every small $k$ a second time, with its own programs, and
-the two sides agree in all 66 cells they have in common (Section 1). All of it was then checked by separate AI
-referee sessions. No human expert has checked any of this and none of it is formalized in Lean. Section 5
-compares the results with Henriksson ($k\ge 2^{16}$), Koch ($k+2\ge 65536$) and Caleshu ($k\ge 660$), who
+the two sides agree in all 66 cells they have in common (Section 1). The ninth was derived twice, by the lab
+(Claude Opus 5.5) for $`k\ge 738`$ and by Astra for $`k\ge 3200`$; Astra then brought it down to $`k\ge 69`$ and
+found the tenth. All of it was then checked by separate AI referee sessions, and each of the three reports
+behind the ninth and tenth by a model of the other family. No human expert has checked any of this and none of it
+is formalized in Lean. Section 5 compares the results with Henriksson ($k\ge 2^{16}$), Koch ($k+2\ge 65536$) and Caleshu ($k\ge 660$), who
 claim overlapping statements for large $k$ in unrefereed preprints.
 
 ## 1. Status
@@ -68,9 +86,12 @@ claim overlapping statements for large $k$ in unrefereed preprints.
 "REPORT2", "REPORT3", "REPORT5" and "REPORT8" are the full proof files `thresholds/REPORT2.md`,
 `REPORT3.md`, `REPORT5.md` and `REPORT8.md` by GPT-6.3 Astra (Section 7). Percentages are the referees' own
 estimates; where a referee gave two, the first is "correct given its stated inputs" and the second is its overall
-estimate. All statements below are relative to three inputs: the band theorem (Theorem A), the exact tables
-through 20 vertices, and $X(20,9)=43$. All referees were AI sessions; their reports are in
+estimate. All statements below up to the eighth threshold are relative to three inputs: the band theorem
+(Theorem A), the exact tables through 20 vertices, and $X(20,9)=43$. All referees were AI sessions; their reports are in
 [thresholds/referees/](thresholds/referees/README.md), and the two that read REPORT5 are called F and G there.
+"NINTH_opus", "NINTH_astra" and "EXPLICIT" are the three reports behind the ninth and tenth thresholds, in
+[thresholds/ninth_tenth/](thresholds/ninth_tenth/README.md) together with their four referee reports. Those
+rows have different inputs, listed in Sections 3.11 and 3.12.
 
 | Statement | Range of $k$ | By | How checked |
 |---|---|---|---|
@@ -104,13 +125,21 @@ through 20 vertices, and $X(20,9)=43$. All referees were AI sessions; their repo
 | $Q_8=19,21,26,32,34,35,41,45$ | $k=6,7,9,\dots,14$ | Astra | REPORT8 §2; 1 later session of GPT-6.3 Astra, the author's own model family (96% at $k=10$ after a repair), see §3.10 |
 | **The fixed-rank theorem**: for each $j$, $H_j$ and $Q_j$ are $\sigma_j k$ plus an eventually periodic rational correction, and $Q_j-H_j$ is an eventually periodic integer, with explicit bounds | each fixed $j$, $k$ past an explicit cutoff | Astra | REPORT8 §3; the same later session |
 | **Theorem T**: a tight graph has at most $(3n-g)/2$ edges; parity corollaries | all $n$ | lab | hand proof; 1 session (98%, corollaries 97%), exhaustive for $n\le 11$ |
-| saving exactly 8 at $Q_8$ | $6\le k\le 23$ | | **open**; see §6 |
-| $Q_j$ for $j\ge 9$ | all $k$ | | **open**, except that $Q_9=Q_8$ for $k=2,3,4$; see §6 |
+| saving exactly 8 at $`Q_8`$ | $`17\le k\le 23`$ | Astra | NINTH_astra; 1 session, Claude Opus 5.5 (82%), after a one-line repair of the search program, which the referee reran with identical counts. The program is not in this repository |
+| saving exactly 8 at $Q_8$ | $`6\le k\le 16`$ | | **open**; see §6 |
+| **The ninth threshold**: $`Q_9=4k-8`$, and the saving is exactly 9 there | all $`k\ge 738`$ | lab (Claude Opus 5.5) | NINTH_opus §§2–3; 1 session, GPT-6.3 Astra (99%), with its own exact rerun of the numerical scans for $`740\le m\le 10^4`$; it corrected one count in a classification that the threshold does not use |
+| the same | all $`k\ge 3200`$ | Astra | NINTH_astra; 1 session, Claude Opus 5.5 (93%), with its own kernel lists and circuit code, and a direct check of the construction for $`1875\le k\le 20000`$ |
+| the same | all $`k\ge 69`$ | Astra | EXPLICIT §§N, U with NINTH_opus; 2 sessions, Claude Opus 5.5 (80%) and Claude Fable 5.2 (95% for $`k\ge 448`$, 85% for $`78\le k<448`$, 70% for $`69\le k\le 75`$). Both found the same wrong constant; it was repaired and every certificate rerun (§3.11) |
+| $`\sigma_{10}=21/5`$, attained only on one cubic kernel $`Z`$ on 18 vertices | | Astra | EXPLICIT §O; both sessions above, each with its own LP over all 455 candidate kernels |
+| **The tenth threshold**: $`Q_{10}=(42k+v_r)/10-9`$, and the saving is exactly 10 there | all $`k\ge 70`$ | Astra | EXPLICIT §§O, U; the same 2 sessions (80%; 93% for $`k\ge 448`$, 85% for $`83\le k<448`$, 65% for $`70\le k\le 75`$), each with its own integer program for the metric part; same repair |
+| $`Q_9=9,9,13`$ and $`Q_{10}=10,10,15`$ | $`k=2,3,4`$ | lab | read off the exact tables |
+| $`Q_9`$, $`Q_{10}`$ | $`5\le k\le 68`$, $`5\le k\le 69`$ | | **open**; see §6 |
+| $`Q_j`$ for $`j\ge 11`$ | $`k\ge 4`$ | | **open**; see §6 (at $`k=2,3`$ the tables give more) |
 
 "Checked by an AI referee session" means: a separate session that did not write the proof re-derived every step,
-wrote its own tests, and reported no gap. Seventeen such sessions stand behind this note, and one more has since
-read REPORT8 and asked for the corrections made here. That is a careful
-consistency check, not peer review.
+wrote its own tests, and reported no gap. Seventeen such sessions stand behind the first eight
+thresholds, one more has since read REPORT8 and asked for the corrections made here, and four more read the reports
+behind the ninth and tenth. That is a careful consistency check, not peer review.
 
 **Two independent determinations at small $k$.** The fifth, sixth and seventh thresholds for small $k$ were
 settled twice, once by Astra (REPORT5) and once in the lab, with different programs. A cell-by-cell comparison of
@@ -184,9 +213,10 @@ $Q_{j+1} > Q_j$), and a construction at $N=Q_j$. By the previous paragraph these
 
 ## 3. Results
 
-Here is the whole answer at small $k$. The values for $2\le k\le 5$ are read off the exact tables; the rest is
-the subject of the sections below. For $k\ge 15$ all eight positions are given by the formulas of the Summary,
-with $Q_8=H_8+[k\bmod 6\in\lbrace 2,4\rbrace]$ and $Q_j=H_j$ for $j\le 7$.
+Here is the whole answer at small $k$ for the first eight positions, and what is known of the ninth and tenth.
+The values for $2\le k\le 5$ are read off the exact tables; the rest is the subject of the sections below. For
+$k\ge 15$ all eight positions are given by the formulas of the Summary, with $Q_8=H_8+[k\bmod 6\in\lbrace 2,4\rbrace]$
+and $Q_j=H_j$ for $j\le 7$.
 
 | $k$ | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -198,13 +228,23 @@ with $Q_8=H_8+[k\bmod 6\in\lbrace 2,4\rbrace]$ and $Q_j=H_j$ for $j\le 7$.
 | $Q_6$ | 7 | 8 | 11 | 12 | 16 | 18 | 19 | 22 | 26 | 28 | 31 | 34 | 38 |
 | $Q_7$ | 8 | 8 | 12 | 13 | 18 | 20 | 22 | 25 | 29 | 32 | 34 | 39 | 42 |
 | $Q_8$ | 9 | 9 | 13 | 13 | 19 | 21 | 23 | 26 | 32 | 34 | 35 | 41 | 45 |
+| $`Q_9`$ | 9 | 9 | 13 | · | · | · | · | · | · | · | · | · | · |
+| $`Q_{10}`$ | 10 | 10 | 15 | · | · | · | · | · | · | · | · | · | · |
 
 Equal entries in a column mean that the saving goes up by two at once there: that happens at $Q_2(3)=Q_3(3)=4$,
 at $Q_5(2)=Q_6(2)=7$, at $Q_6(3)=Q_7(3)=8$ and at $Q_7(5)=Q_8(5)=13$. It also happens at $Q_8$
 for $k=2,3,4$. There the tables give $f(12,2)=45$, $f(13,3)=54$ and $f(18,4)=121$ against $F=54,63,130$, so the
 saving at $q=Q_8$ is 9 and $Q_9=Q_8$. At $k=5$ it is 8, since $f(19,5)=135$ and $F=143$.
-Everywhere else in the table consecutive positions differ, so the saving goes up in unit steps. For every
+Everywhere else in the first eight rows consecutive positions differ, so the saving goes up in unit steps. For every
 $k\ge 6$ the steps up to and including $Q_7$ all have size one.
+
+In the last two rows a dot means that the position is not determined here. The three known columns come from the
+tables as well: $`f(13,2)=54`$ and $`f(14,3)=63`$ against $`F=65,75`$ (saving 11 and 12 at $`q=10`$, so the saving
+jumps by 2 and 3 there and $`Q_{11}=Q_{10}`$ at both), and
+$`f(19,4)=138`$, $`f(20,4)=155`$ against $`F=147,165`$ (saving 9 and 10 at $`q=14,15`$). At $`k=5`$ the tables
+stop at $`q=14`$, where the saving is still 8, so $`Q_9(5)\ge 15`$. From $`k=6`$ to $`k=68`$ the ninth position
+is open. Inside this table, the construction of Section 3.11 gives $`Q_9\le 4k-8`$ at $`k=8`$ and $`k=12`$, so
+$`Q_9(8)\in\lbrace 23,24\rbrace`$ and $`35\le Q_9(12)\le 40`$.
 
 ### 3.1 Theorem A (band and boundary; lab)
 
@@ -316,7 +356,7 @@ cell, $X(26,8)\ge 48$, which is an explicit graph from REPORT8 (Section 3.10).
 The sixth formula therefore fails at $k=7$, and the reason is visible: the $K_{k+1}$-plus-bridge construction at
 $q=16$ would need a graph of girth at least 7 on 16 vertices with 21 edges, and the maximum is 20. (Henriksson
 claims his formula only for $k\ge 2^{16}$, so this is not a counterexample to his theorem; it does show that the
-formula does not extend.) Section 3.11 explains the other failures the same way.
+formula does not extend.) Section 3.13 explains the other failures the same way.
 
 These two columns are the part of the note that needs no structural lemma at all: they come from a generator that
 lists every graph of minimum degree at least 2 without a core of order $k+2$, and two referee sessions reproduced
@@ -443,7 +483,157 @@ of girth at least ten, not 113,169. Two recounts agree, and none of the 119,889 
 Taken with the refereed range, the eighth formula holds for every $k\ge 8$ except $k=10$, where $Q_8$ is two
 above it, and $k=14$, where it is one above — the same two exceptions as at the sixth and seventh thresholds.
 
-### 3.11 Why the formulas fail where they do
+### 3.11 The ninth threshold (Claude Opus 5.5 and GPT-6.3 Astra)
+
+For every $`k\ge 69`$,
+
+```math
+Q_9(k)=4k-8,
+```
+
+and the saving at $`q=4k-8`$ is exactly 9, so $`Q_{10}(k)>Q_9(k)`$. In the notation of the Summary this is
+$`\lceil\sigma_9k\rceil-8`$ with $`\sigma_9=4`$, with no correction in any residue class. Three reports carry it.
+They are in [thresholds/ninth_tenth/](thresholds/ninth_tenth/README.md), and each was refereed by a model of the
+other family.
+
+- **NINTH_opus** (the lab, Claude Opus 5.5) proves it for every $`k\ge 738`$. *Construction:* one cubic kernel of
+  rank 9 on 16 vertices, eight integer metrics on it (one per residue class modulo 8), and an increment that
+  passes from $`k`$ to $`k+8`$ without creating a cycle of length $`k+2`$. Subdividing gives a graph of order
+  $`4k-8`$, rank 9 and girth $`k`$ with no cycle of length $`k+2`$, and a bridge to $`K_{k+1}`$ gives saving 9
+  at $`q=4k-8`$ for every $`k\ge 40`$ and for $`k=8,12,16,18,20,21,22,24,26,28,30,32,33,34,36,37,38`$. *Lower
+  bound:* the clique reduction of REPORT8 §3 (Section 3.14), redone with deletion thresholds that depend on the
+  current order, a shrink step that goes down to about $`4\sqrt{mb}`$ vertices instead of $`m/2`$, and the girth
+  bound fed straight into the rank bound. Its numerical conditions hold from $`m=740`$ on: exact integer checks up
+  to $`m=10^4`$ and an analytic tail beyond. The same report classifies every optimal metric graph of rank 9:
+  24 cubic kernels on 16 vertices, 23 of them resolutions of $`K_{4,4}`$ and one with a triangle. *Referee:*
+  GPT-6.3 Astra, CORRECT, 99% for the threshold. It re-derived the reduction, reran the numerical conditions
+  for every $`m`$ from 740 to $`10^4`$ with its own program, and proved the kernel census complete by its own
+  reduction argument. It found one wrong count in the classification (17 kernels whose optimal face is the
+  $`K_{4,4}`$ point alone, not 18) and a caching error in one face program, and it supplied the missing
+  certificates for the face dimensions; none of this enters the threshold. It also notes that the small
+  correction to REPORT8 §3 proposed in NINTH_opus is not needed: REPORT8's bound was right as stated.
+- **NINTH_astra** (GPT-6.3 Astra) proves it independently for every $`k\ge 3200`$, with no external theorem:
+  its own reduction (adapted from REPORT8 §3, with another cutoff), its own recomputation of
+  $`\sigma_1,\dots,\sigma_9`$ from exact packing certificates on its own lists of cubic kernels, and a
+  construction on the same kernel, which it describes as two theta graphs whose internal vertices are joined by a
+  matching. One integral direction there changes every tight cycle by exactly one, so a single family of metrics
+  covers every residue, odd $`k`$ included. *Referee:* Claude Opus 5.5, CORRECT, 93%, with its own circuit
+  enumeration and kernel invariants, an exact recheck of the certificates, and a direct check of the
+  construction for every $`1875\le k\le 20000`$. The two reports found the kernel separately; we checked
+  afterwards that kernel 21 of NINTH_opus and graph 9 of NINTH_astra are isomorphic.
+
+  NINTH_astra also proves that **the saving at $`Q_8`$ is exactly 8 for $`17\le k\le 23`$**, by finite
+  exclusions at the upper bounds $`q=55,56,62,65,68,72,76`$ that the REPORT8 constructions give, without using
+  the earlier threshold theorems. The referee rates this CORRECT WITH REPAIRS, 82%. One pruning test in the
+  search program was stronger than its proof allows: it rejected when $`2b-2z-c>lP`$, and only
+  $`2(b-z-c)>lP`$ is proved. With the test corrected, the referee's rerun gives the same counts at every stage
+  and no survivors. That program is not in this repository. Referee F of REPORT5 had found the same values with
+  an unreviewed program of its own (Section 6).
+- **EXPLICIT** (GPT-6.3 Astra) brings the ninth threshold down to $`k\ge 69`$. It shows that up to
+  $`n=5m-17`$, that is $`q=4k-8`$, a counterexample must be $`K_{k+1}`$ with an attachment: for
+  $`71\le m\le 77`$ by the certificates of its Section U (`capfive.py`), for $`75\le m\le 850`$ by those of
+  Section N (`short.py`), and from $`m=740`$ on by NINTH_opus. Koch's Lemma 16 then bounds such an attachment: a
+  connected rooted graph that passes the rooted tests and has rank at least $`j`$ needs $`q+j\ge k\sigma_j+1`$.
+  At rank 9 this is $`q\ge 4k-8`$, and rank 10 would need more because $`\sigma_{10}\ge 54/13`$. The
+  construction is the one of NINTH_opus. *Referees:* Claude Opus 5.5, CORRECT WITH REPAIRS, 80%, and Claude
+  Fable 5.2, CORRECT WITH REPAIRS, 95% for $`k\ge 448`$, 85% for $`78\le k<448`$ and 70% for $`69\le k\le 75`$.
+  Both reran the certificate programs and got the same outputs.
+
+*The repair.* Both referees of EXPLICIT found the same wrong constant in its Section N. A vertex set of minimum
+degree 8 is split at random there, each vertex permanent with probability $`1/2`$, and every vertex then needs two
+permanent neighbours among eight listed ones. The text charged that cost only to the non-permanent half and bounded
+the expected permanent fraction by $`1/2+5/256`$; the right value is $`1/2+10/256=69/128`$. So a set of order
+$`u`$ has at least $`\lceil 59u/128\rceil`$ independently removable vertices, not $`0.48u`$, and the largest order
+compatible with fewer than $`T`$ removals is $`v=\lfloor 128(T-1)/59\rfloor`$ instead of
+$`\lfloor (25T-1)/12\rfloor`$. The two agree for $`19\le T\le 30`$, the new value is smaller for $`T\le 18`$,
+and every certificate has $`T\le 30`$. The repair proposed by the Opus referee was applied to the two program lines
+that compute $`v`$, and every program that depends on them was rerun. All certificates still pass; 141 rows of
+`short.out` change, all with $`m\le 202`$ and none with a smaller endpoint; the tenth-threshold search is
+unchanged. The smallest margin is one vertex, at $`k=69`$ ($`m=71`$, $`n=338`$), as before. The Fable referee's
+alternative, to keep the old programs and take probability $`43/100`$, would also have worked. The corrected
+section, the list of changes and the reruns are in
+[thresholds/ninth_tenth/repair/](thresholds/ninth_tenth/repair/SECTION_N_FIXED.md).
+
+*Where it is weakest.* For $`69\le k\le 75`$ the certificates of Section U have margins of one to nine vertices
+and use three extra devices (five reserved vertices in all, a sharper count of the edges leaving a core, trimmed
+increments). The Fable referee checked each of them and found them sound, but an error of one vertex in that count
+would remove $`k=69`$ and $`k=70`$. From $`m=85`$ on the slack is at least 15 vertices and grows, and for
+$`k\ge 738`$ the formula does not need EXPLICIT at all.
+
+*Inputs*, as the referees list them: $`\sigma_9\ge 4`$, which is Theorem 2.1 of Kennard, Wiemeler and Wilking at
+Betti number 9 and was recomputed separately in NINTH_opus and in NINTH_astra; the method of REPORT8 §3,
+re-derived; and, for EXPLICIT only, Koch's Lemma 16 and his expansion of a root into the clique (version 4,
+unrefereed; the Opus referee checked both proofs in his source). Theorem A and the exact tables are not among
+them. EXPLICIT also quotes some steps from an earlier unrefereed note, REGIME.md, which is not in this repository;
+the Fable referee re-derived the ones the ninth and tenth thresholds use.
+
+*Small $`k`$.* Below $`k=69`$ the ninth position is known only at $`k=2,3,4`$, where $`Q_9=Q_8`$ (Section 3). The
+construction gives $`Q_9\le 4k-8`$ at the values of $`k`$ listed above, and $`Q_9>Q_8`$ holds for $`k\ge 24`$
+(Section 3.10) and, by NINTH_astra, for $`17\le k\le 23`$. The method of NINTH_opus fails below $`m=740`$, where
+its girth bound becomes too weak, and EXPLICIT claims nothing below $`k=69`$.
+
+*The girth problem.* The least order of a graph of girth at least $`k`$ and cycle rank 9 is $`4k-8`$ for every
+even $`k\ge 4`$, every $`k\ge 24`$ and $`k=21`$ (NINTH_opus, Theorem 2; its referee extended it to all even $`k`$
+with a single kernel). That is the rank-9 counterpart of Theorem H. The cases $`k=23`$ and odd $`k\le 19`$ are open.
+
+### 3.12 The tenth threshold (GPT-6.3 Astra)
+
+For every $`k\ge 70`$, with $`k=10a+r`$ and $`0\le r<10`$,
+
+```math
+Q_{10}(k)=\frac{42k+v_r}{10}-9=42a+(0,6,10,15,18,23,26,31,35,39)_r-9,\qquad (v_0,\dots,v_9)=(0,18,16,24,12,20,8,16,14,12),
+```
+
+and the saving there is exactly 10. In the notation of the Summary,
+$`Q_{10}=\lceil\sigma_{10}k\rceil-9+(0,1,1,2,1,2,0,1,1,1)_r`$ with $`\sigma_{10}=21/5`$. This is EXPLICIT §O,
+extended from $`k\ge 76`$ to $`k\ge 70`$ by its Section U. The first values are $`Q_{10}=285,291,295,300,303`$ for
+$`k=70,\dots,74`$, where $`Q_9=272,276,280,284,288`$.
+
+*The constant.* $`\sigma_{10}=21/5`$. A kernel of rank 10 with a loop, a parallel pair, a triangle or a
+quadrilateral costs at least $`\sigma_9+1/4=17/4`$, by deleting a longest edge of that short circuit. The others
+are cubic graphs of girth at least 5 on 18 vertices. There are 455 of them, and exact packing certificates show that
+exactly one costs less than $`17/4`$: a graph $`Z`$ of girth 6 with 771 simple circuits and cost $`21/5`$. Its
+optimal metric is $`V/10`$, where every edge has $`V_e\in\lbrace 1,2\rbrace`$, and 36 circuits are tight under
+it. Both referees reproduced the list (455 pairwise non-isomorphic graphs, the known number) and found the same
+unique minimum $`21/5`$, and the next value $`17/4`$, with their own linear programs. The program that produced the
+certificates, `survey.py`, is not in this repository; the edges of $`Z`$ and the vector $`V`$ are the first two
+lines of `thresholds/ninth_tenth/programs/tenth.py`.
+
+*The threshold.* A full-clique configuration with saving 10 contracts to a graph of rank 10 and girth at least
+$`k`$ with at most $`q+9`$ edges, and for $`k>28`$ only $`Z`$ is cheap enough. With its lengths written as
+$`aV+x`$, `tenth.py` lists every integer excess pattern on the 36 tight circuits that could beat the formula. Only
+two survive, each one unit short of the formula: at $`r=2`$ (18 metrics) and at $`r=8`$ (3 metrics). Each of them
+has tight cycles of length exactly $`k+2`$ that no placement of the root can repair, which is the mechanism behind
+the correction of the eighth threshold in the classes 2 and 4 modulo 6 (Section 3.10). At the formula itself the
+ten vectors printed by `tenth.py` give the construction: a bridge, except at $`r=8`$, where the root is a
+subdivision vertex on one edge of $`Z`$. That the extremal graphs are $`K_{k+1}`$ with an attachment up to
+$`q=Q_{10}`$ comes from the same certificates as for the ninth: Section U for $`72\le m\le 77`$, `short.out` for
+$`78\le m\le 850`$, and EXPLICIT's Section F beyond.
+
+*Referees.* Claude Opus 5.5, CORRECT WITH REPAIRS, 80%. It calls the metric part the most solid result in the
+file, and its own mixed-integer program over all root placements (bridge, root inside an edge with equal or with
+different labels, root at a vertex with every label pattern, up to the 12 symmetries of $`Z`$) gives exactly the
+formula, and nothing earlier, for $`k=70,\dots,89`$ and ten larger values up to $`k=409`$. Claude Fable 5.2,
+CORRECT WITH REPAIRS, 93% for $`k\ge 448`$, 85% for $`83\le k<448`$ and 65% for $`70\le k\le 75`$. Its own
+integer program for the least total length on $`Z`$, for $`60\le k\le 120`$, finds the two one-unit improvements
+at $`r=2,8`$ and no others; its brute force over every root placement and label partition at $`k=72,78,82,88`$
+excludes them, with a positive control at $`k=74`$; and it checked the ten constructions for
+$`70\le k\le 169`$. The repair of Section 3.11 applies here too, since the same certificates are used.
+
+*Inputs.* Those of the ninth threshold, together with the longest-edge inequality of NINTH_astra, which bounds
+$`\sigma_{11}`$ from below and, with Koch's Lemma 16, shows that the saving at $`Q_{10}`$ is exactly 10.
+
+*Below $`k=70`$.* The tables give $`Q_{10}=10,10,15`$ at $`k=2,3,4`$ (Section 3); nothing else is known, and
+$`k=69`$ is not claimed.
+
+**What is not claimed.** EXPLICIT also describes the whole clique regime and the switch to the parity formula for
+every $`k\ge 4625`$, and writes the later thresholds $`Q_{11},Q_{12},\dots`$ as a finite search over templates.
+Both referees marked these parts GAP: much of the argument is compressed or quoted from REGIME.md, which they could
+not see, and the expression for the later thresholds is their definition evaluated by brute force. The regime
+description would not be new in any case (Koch, Theorems 11 and 4). Nothing from these parts is used or claimed
+here; we note only that the switch to the parity formula described there matches Koch's Theorem 4.
+
+### 3.13 Why the formulas fail where they do
 
 For $j\le 8$ the exceptions that we analysed follow one pattern. The best construction known at a given rank $j$ is
 $K_{k+1}$ with an attachment: a graph of girth at least $k$ and cycle rank $j$, joined by one bridge or by
@@ -482,7 +672,7 @@ So the lab's reading, which the computations support for $7\le k\le 14$ and $j=5
 the true threshold is the least $q$ at which $K_{k+1}$ with a rank $j$ attachment avoids order $k+2$: no other
 structure ever does better. That is a statement about these ranks and this range, not a theorem.
 
-### 3.12 A general theorem for every fixed rank (GPT-6.3 Astra)
+### 3.14 A general theorem for every fixed rank (GPT-6.3 Astra)
 
 REPORT8 §3 proves, for each fixed $j$, that both the least order $H_j$ and the threshold $Q_j$ are a rational
 slope in $k$ plus an eventually periodic correction, which is rational in general, and that $Q_j-H_j$ is an
@@ -513,7 +703,7 @@ already implies eventual periodicity for the threshold in his much larger range;
 comparison with the integer girth minimum, the clique reduction proved from scratch in a fixed-rank range, and an
 explicit point from which the periodicity is pure.
 
-### 3.13 Theorem T (parity; lab)
+### 3.15 Theorem T (parity; lab)
 
 Call $H$ **tight** if no core $B$ of $H$ has a vertex outside $B$ with two neighbours in $B$. Equivalently: for
 every core $B$ and every $w\notin B$, the set $B\cup\lbrace w\rbrace$ is not a core.
@@ -588,6 +778,12 @@ least orders for given girth and rank up to 6 go back to Abajo and Diánez. The 
 | $\sigma_j$ | $3/2$ | $2$ | $9/4$ | $8/3$ | $3$ | $10/3$ | $7/2$ |
 | kernel | theta | $K_4$ | $K_{3,3}$ | Wagner ($M_8$) | Petersen | Heawood minus an edge | Heawood |
 
+At rank 9 there are many optima, $`\sigma_9=4`$: the 23 cubic resolutions of $`K_{4,4}`$, with length 0 on the
+matching that contracts to $`K_{4,4}`$ and $`1/4`$ elsewhere, and one cubic kernel with a triangle (NINTH_opus,
+Theorem 4). One of the resolutions has an 11-dimensional optimal face whose integer points reach every residue of
+$`k`$, and that is why the ninth formula has no congruence correction. At rank 10 the optimum
+$`\sigma_{10}=21/5`$ is attained on a single cubic graph $`Z`$ on 18 vertices (EXPLICIT §O, Section 3.12).
+
 The congruence corrections come from integrality. For $K_{3,3}$ and $k\equiv 2\pmod 4$: the nine 4-cycles have
 total length $4W$, and for any two rows the three 4-cycles through them have even total length, so the excess over
 $3k$ in each such triple is even; a total excess of 2 cannot be split as $1+1$, so one 4-cycle has length exactly
@@ -595,7 +791,8 @@ $k+2$ and is itself a core. Hence no bridge construction exists at $H_4$ in that
 must absorb one subdivision vertex. The rank-5 correction is the same argument on the four squares and eight
 pentagons of the Wagner graph, and the rank-7 correction uses the 16 thetas of the Heawood graph (Section 3.8).
 
-The rank-8 correction is the same mechanism without a repair, and it is described in Section 3.10.
+The rank-8 correction is the same mechanism without a repair, and it is described in Section 3.10. The part of the
+rank-10 correction at $`k\equiv 2,8\pmod{10}`$ is of the same kind (Section 3.12).
 
 The explicit length prescriptions, one row per residue class with an increment that keeps all the cycle
 inequalities, are in REPORT2 §7.1 (rank 4), REPORT3 §2 (ranks 5 and 6), `thresholds/q7/PROOF.md` §2 (rank 7) and
@@ -657,8 +854,11 @@ Full proofs: [REPORT2](thresholds/REPORT2.md) §§3–7 (thresholds 2–4), [REP
 the lab's independent fourth threshold in [q4/PROOF.md](thresholds/q4/PROOF.md),
 [q4/ep2/PROOF.md](thresholds/q4/ep2/PROOF.md) and [x21_9/PROOF.md](thresholds/x21_9/PROOF.md); $k=7$ at
 $q=14,\dots,17$ in [x22_25_9/PROOF.md](thresholds/x22_25_9/PROOF.md); the seventh threshold, Theorem H and the shrink
-lemma in [q7/PROOF.md](thresholds/q7/PROOF.md) and [q7/ep2/PROOF.md](thresholds/q7/ep2/PROOF.md). The proof of
-Theorem T is complete in Section 3.13.
+lemma in [q7/PROOF.md](thresholds/q7/PROOF.md) and [q7/ep2/PROOF.md](thresholds/q7/ep2/PROOF.md); the ninth and
+tenth thresholds in [NINTH_opus](thresholds/ninth_tenth/NINTH_opus.md),
+[NINTH_astra](thresholds/ninth_tenth/NINTH_astra.md) and [EXPLICIT](thresholds/ninth_tenth/EXPLICIT.md), with the
+corrected Section N of the last in [repair/](thresholds/ninth_tenth/repair/SECTION_N_FIXED.md). The proof of
+Theorem T is complete in Section 3.15.
 
 ### 4.3 Small $k$: exhaustive search
 
@@ -740,8 +940,18 @@ is also satisfied for $j=8$ well below his main cutoff, so his computable list c
 in that range, though no value is written out. What we add at the eighth step is the explicit formula, its
 correction in the two residue classes $2$ and $4$ modulo $6$, and the whole range below the cutoff. His version 4
 also states the eventual periodicity of the correction along rational rays; the fixed-rank theorem of Section
-3.12 proves a statement of that shape from scratch in a narrower setting, takes the homogenization idea from his
+3.14 proves a statement of that shape from scratch in a narrower setting, takes the homogenization idea from his
 paper, and compares the threshold with the integer girth minimum, which his does not.
+
+The ninth and tenth steps compare the same way. With $`\sigma_9=4`$ from the same paper, Koch's Theorem 13 gives
+$`Q_9\ge 4k-8`$ for every $`k+2\ge 65536`$, with equality on the residue classes his denominator criterion covers,
+for instance whenever 4 divides $`k`$ (length 0 on a perfect matching and $`1/4`$ elsewhere, on a resolution of
+$`K_{4,4}`$), and a computable list, with no values written out, for the others. Our formula agrees; what we add
+is that the correction vanishes in every residue class, and the range $`69\le k\le 65533`$. Koch does not
+mention a tenth constant, and Kennard, Wiemeler and Wilking stop at Betti number nine. Given
+$`\sigma_{10}=21/5`$, his Theorem 13 would give $`Q_{10}\ge\lceil 21k/5\rceil-9`$ for $`k+2\ge 65536`$, with
+equality when 10 divides $`k`$ (the optimal metric on $`Z`$ has denominator 10). Our formula agrees in that class
+and in the class $`r=6`$, and lies 1 or 2 above the bound in the other eight.
 
 **The graph constants.** Kennard, Wiemeler and Wilking, *Positive curvature, torus symmetry, and matroids*
 (J. Eur. Math. Soc., online 20 May 2025, doi:10.4171/JEMS/1656; [arXiv:2212.08152](https://arxiv.org/abs/2212.08152), first version
@@ -772,6 +982,8 @@ $k\le 6$; our own repository for $7\le k\le 13$) as the state of the art, the fo
 | the columns $X(21,8),\dots,X(25,8)$ and $X(21,9),\dots,X(28,9)$, with $Q_5,\dots,Q_7$ at $k=6,7$ | $k=6,7$ | no public table reaches these cells |
 | $Q_7=\lceil 10k/3\rceil-6+[k\text{ odd}]$, and the four exceptions at $k=7,8,10,14$ | $6\le k\le 65533$; above that, the explicit formula when $6$ does not divide $k$ | nothing below the cutoffs; Henriksson's range stops below the seventh threshold; for larger $k$ see the remark after Koch's theorems |
 | $Q_8=H_8+[k\bmod 6\in\lbrace 2,4\rbrace]$ | $8\le k\le 65533$, $k\ne 10,14$; above that, the explicit correction when $6$ does not divide $k$ | nothing below the cutoffs; above them, Koch's Theorem 13 with $\sigma_8=7/2$ gives the main term and the exact value when $6$ divides $k$ |
+| $`Q_9=4k-8`$ | $`69\le k\le 65533`$; above that, that the correction vanishes in every residue class | nothing below the cutoffs; above them, Koch's Theorem 13 with $`\sigma_9=4`$ gives the main term and the exact value when 4 divides $`k`$ |
+| $`\sigma_{10}=21/5`$ and $`Q_{10}=(42k+v_r)/10-9`$ | $`k\ge 70`$, as far as two short searches found | Kennard, Wiemeler and Wilking stop at Betti number 9; Koch has no tenth constant |
 | Theorem H and $H_8(g)$ (integer form for every $g$) | as far as we could find, see the caveat in §3.8 | the real constants are known (Kennard, Wiemeler, Wilking); Abajo and Diánez have an infinite family |
 | Theorem T and its parity corollaries | all $n$, as far as we could find | for large $n$ it follows from Koch's Theorem 4 |
 
@@ -794,46 +1006,66 @@ the last search. The comparison above with Koch and Henriksson comes from readin
 would expect any overlap to be, and the two rows of the table are stated on that basis alone. Treat them as
 "not yet looked for" rather than "looked for and not found".
 
+**The ninth and tenth thresholds have not been through it either.** They were compared with Koch's version 4 and
+with the paper of Kennard, Wiemeler and Wilking, as above, and on 22 December 2026 two web searches looked for the
+tenth constant. Kennard, Wiemeler and Wilking prove optimal bounds for regular matroids up to rank nine only, and
+no source with a value at rank ten turned up. MathSciNet and the erdosproblems.com forum were not checked, and
+$`\sigma_{10}=21/5`$ is a statement about graphs, not about all regular matroids of rank ten.
+
 ## 6. What is open
 
-- **The saving at $q=Q_8$ for $6\le k\le 23$**, equivalently whether $Q_9 > Q_8$ there. It is proved for every
-  $k\ge 24$. Referee F reports that its own program gives exactly 8 for $17\le k\le 23$ as well, but that is one
-  unreviewed program and the report itself says to treat it as unrefereed. Below $k=17$ nothing is claimed here;
-  the exact tables answer it for $k\le 5$, and for $k=2,3,4$ the answer is no (the saving at $Q_8$ is 9
-  there, Section 3), which is a reminder not to expect unit steps at small $k$.
-- **$Q_j$ for every $j\ge 9$.** Apart from $Q_9=Q_8$ for $k=2,3,4$, nothing here claims a ninth threshold. The real constant
-  $\sigma_9=4$ is known (Kennard, Wiemeler and Wilking), and REPORT5 §2.1 recertifies it, but the integer least
-  order at rank 9 is not determined for every girth, and no exclusion has been run. The fixed-rank theorem of
-  Section 3.12 says what the answer must eventually look like for each $j$, with cutoffs far beyond anything one
-  could enumerate.
+- **The saving at $`q=Q_8`$ for $`6\le k\le 16`$**, equivalently whether $`Q_9>Q_8`$ there. It is proved for every
+  $`k\ge 24`$. For $`17\le k\le 23`$ it is claimed by NINTH_astra (Section 3.11), with one referee at 82% after a
+  repair, and its search program is not in this repository; referee F's own unreviewed program had given the same
+  answer there. Below $`k=17`$ nothing is claimed here; the exact tables answer it for $`k\le 5`$, and for
+  $`k=2,3,4`$ the answer is no (the saving at $`Q_8`$ is 9 there, Section 3), which is a reminder not to expect
+  unit steps at small $`k`$.
+- **The ninth position for $`5\le k\le 68`$ and the tenth for $`5\le k\le 69`$.** The construction gives
+  $`Q_9\le 4k-8`$ for $`k\ge 40`$ and some smaller $`k`$ (Section 3.11), but no lower bound beyond $`Q_9\ge Q_8`$
+  is proved below $`k=69`$. Below that the certificates of EXPLICIT do not reach $`q=4k-8`$, and finite exclusions
+  of the REPORT5 kind would be needed.
+- **$`Q_j`$ for every $`j\ge 11`$.** Nothing here claims an eleventh threshold, and $`\sigma_{11}`$ is not known.
+  EXPLICIT writes the later thresholds as a finite search over templates, which both of its referees marked GAP. The
+  fixed-rank theorem of Section 3.14 says what the answer must eventually look like for each $`j`$, with cutoffs far
+  beyond anything one could enumerate.
 - **Eight positions have a weaker check:** $Q_8$ at $k=6,7,9,10,\dots,14$ (Section 3.10). They are
   proved relative to the same inputs as everything else, and they agree with the refereed formula at
   $k=9,11,12,13$, but the only session that checked them is of the author's own model family.
-- **Everything past the eighth threshold** for moderate $k$. Above $q\approx 4k$ the method of Section 4.2 no
-  longer forces the clique-plus-sparse structure, and the regime eventually changes completely: for
-  $n\gg k^2$ the extremal complements are clique-free with about $3n/2$ edges (Koch, Theorem 4).
+- **The ninth and tenth thresholds at $`69\le k\le 75`$** rest on certificates with margins of one to nine
+  vertices (Section 3.11); a second, independent computation there would help.
+- **Everything past the tenth threshold** for moderate $`k`$. The clique-plus-sparse structure is now certified up
+  to $`q=Q_{10}\approx 21k/5`$ for every $`k\ge 70`$ (Section 3.12), but the regime eventually changes completely:
+  for $`n\gg k^2`$ the extremal complements are clique-free with about $`3n/2`$ edges (Koch, Theorem 4).
 - **Formal verification.** None of this is formalized in Lean. Theorem T is the obvious first target.
 
-*Closed since the previous version of this note:* the fifth threshold for $8\le k\le 20$, the sixth for
-$6\le k\le 27$, the seventh for $6\le k\le 27$ and $k=29$, the cell $X(26,9)$ (it is 52), the jump values at
-$k=24$ and $k=29$, and the three cells that were conditional on unrefereed input, which a referee has now
-checked. The eighth threshold is new in this version.
+*New in this version:* the ninth threshold for $`k\ge 69`$ and the tenth for $`k\ge 70`$ (Sections 3.11 and 3.12),
+and, with one referee, the saving at $`Q_8`$ for $`17\le k\le 23`$. *Closed in the version before:* the fifth
+threshold for $8\le k\le 20$, the sixth for $6\le k\le 27$, the seventh for $6\le k\le 27$ and $k=29$, the cell
+$X(26,9)$ (it is 52), the jump values at $k=24$ and $k=29$, and the three cells that were conditional on unrefereed
+input, which a referee then checked. The eighth threshold was new in that version.
 
 ## 7. How to reproduce
 
-Run everything from the root of this repository. You need Python 3.9 or newer, bash and a C compiler (`cc`). Most
-of it uses the standard library only; the scripts marked [np] also need `numpy`, `scipy` and `networkx` (we used
-2.5, 1.18 and 3.7). No network. Keep assertions on: several scripts refuse to run under `-O`. Times are from one
-Apple-silicon laptop with several jobs running side by side; the whole list takes about 40 minutes one after the
-other, and no single command takes more than 8.
+Run everything from the root of this repository. You need Python 3.9 or newer (3.10 for the ninth and tenth
+thresholds), bash and a C compiler (`cc`). Most of it uses the standard library only; the scripts marked [np] also
+need `numpy`, `scipy` and `networkx` (we used 2.5, 1.18 and 3.7). No network. Keep assertions on: several scripts
+refuse to run under `-O`. Times are from one Apple-silicon laptop with several jobs running side by side; the whole
+list takes about 40 minutes one after the other, and no single command takes more than 8.
 
-**What is not here yet.** The commands below cover everything up to and including the lab's seventh threshold.
+**What is not here yet.** The commands below cover everything up to and including the lab's seventh threshold,
+and the certificates of EXPLICIT behind the ninth and tenth.
 The programs behind REPORT5, REPORT8 and the lab's second small $k$ computation are not in this repository; the
 reports themselves are (`thresholds/REPORT5.md`, `thresholds/REPORT8.md`), each with its own reproduction section
 naming its scripts and their expected output, and the referee reports in `thresholds/referees/report5_F/` and
 `report5_G/` describe what the two sessions ran. So the eighth threshold, the small $k$ fifth to seventh
 thresholds and the columns of Section 3.7 cannot be re-run from this repository as it stands. We would rather say
 that than ship code nobody can check against a log.
+
+For the ninth and tenth thresholds the repository has the programs of EXPLICIT that carry its Sections N, U and O,
+after the repair, with their outputs (`thresholds/ninth_tenth/programs/`). The programs of NINTH_opus and
+NINTH_astra, and EXPLICIT's `survey.py` (the 455 kernels of rank 10), are not here. So the ninth threshold for
+$`k\ge 738`$ and for $`k\ge 3200`$, and the value of $`\sigma_{10}`$, cannot be re-run from this repository;
+the referee reports in `thresholds/ninth_tenth/referees/` describe what each session ran.
 
 ```sh
 # Thresholds 2 to 4 (REPORT2)
@@ -878,6 +1110,14 @@ python3 -B thresholds/q7/ep2/control7.py 28 40      # 1 min, control: "control f
 cc -O2 -o thresholds/regime2/regime thresholds/regime2/regime.c
 ./thresholds/regime2/regime sa 12 odd 500000 1 0.3 0     # all cores even: 16 = (3*12-4)/2 edges
 ./thresholds/regime2/regime sa 13 even 500000 1 0.3 0    # all cores odd: 18 = 3*(13-1)/2 edges
+
+# Ninth and tenth thresholds (EXPLICIT, after the repair). Python 3.10 or newer, standard library only.
+# The programs print to stdout and read the shipped short.out; compare with the files in programs/.
+mkdir -p scratch
+python3 -I thresholds/ninth_tenth/programs/short.py > scratch/short.out        # 16 s, section N, identical to programs/short.out
+python3 -I thresholds/ninth_tenth/programs/capfive.py > scratch/capfive.out    # 1 s, section U, "passes" lines for m = 70..77
+python3 -I thresholds/ninth_tenth/programs/tenth.py > scratch/tenth.out        # 3 s, section O; only two timing fields differ
+python3 -I thresholds/ninth_tenth/programs/recheck.py > scratch/recheck.out    # 2 s, "section U: fail [], smallest margin (1, 71, 338)"
 ```
 
 The two `run.sh` scripts rewrite the shipped logs; the new ones should differ only in timing numbers. Longer runs that
@@ -897,15 +1137,15 @@ feed the verifiers configurations which really exist and check that they are not
 
 *Weak points we know of.*
 
-- Everything rests on our own Theorem A and our own tables. Theorem A is a hand proof with computer base cases,
-  refereed twice at about 90%. A mistake there would reach every line of this note.
+- Everything up to the eighth threshold rests on our own Theorem A and our own tables. Theorem A is a hand proof
+  with computer base cases, refereed twice at about 90%. A mistake there would reach all of those lines.
 - The referees are AI sessions, most of them from the same model family as the author of the lab's part. They can
   share blind spots. Their percentages are their own estimates, not peer review.
 - The chain is long. The seventh and eighth thresholds need REPORT2, REPORT3, Theorem H and the shrink lemma,
   and at small $k$ they need the exact tables as well. The cells $k=28$ and $30\le k\le 36$ of the seventh
   threshold used to depend mostly on one partly reviewed program; they now also follow from REPORT5 §5.1 and from
   referee F's own interval verifier, so that particular weak point is gone.
-- Eight positions at the eighth threshold (Section 3.10) and the fixed-rank theorem (Section 3.12) were checked
+- Eight positions at the eighth threshold (Section 3.10) and the fixed-rank theorem (Section 3.14) were checked
   only by a session of the author's own model family.
 - Referee F found a wrong inequality in REPORT5 §4.3 and referee G found it in the programs as well; it is in the
   direction that makes the conclusion easier. Two separate arguments and a full rerun show that it changes no
@@ -915,6 +1155,12 @@ feed the verifiers configurations which really exist and check that they are not
   the solver reporting infeasibility — is now settled three times over by exhaustive integer enumeration: by
   REPORT5 §3.2, by the lab's own listing of all graphs of the required order, rank and girth, and by referee G
   with its own lists.
+- The ninth and tenth thresholds rest on three long and compressed reports. Their referees found one wrong constant
+  in EXPLICIT (repaired, every certificate rerun), one wrong count in a classification of NINTH_opus that the
+  threshold does not use, and one unsound pruning test in the program behind the side result of NINTH_astra
+  (corrected by the referee, with the same counts). For $`69\le k\le 75`$ the margins are one to nine vertices.
+  Below $`k=738`$, and for the tenth threshold throughout, the argument also uses two statements from Koch's
+  unrefereed preprint, whose proofs one referee checked.
 - Several of the newer claims rest on programs that are not in this repository (see the top of this section).
 - We have read the preprints of Section 5 but did not verify their proofs.
 
@@ -927,8 +1173,9 @@ feed the verifiers configurations which really exist and check that they are not
   erdosproblems.com, 2026-01-07). **Earlier tables:** OEIS A006855/A400809 ($k=2$), A400627/A400628 ($k=3$),
   Shmalo ([Zenodo 25072443](https://zenodo.org/records/25072443), $k\le 6$).
 - **Graph constants:** Kennard, Wiemeler and Wilking ([arXiv:2212.08152](https://arxiv.org/abs/2212.08152), JEMS 2025)
-  for $\sigma_1,\dots,\sigma_9$, among them the $10/3$ and $7/2$ behind the seventh and eighth thresholds; Abajo
-  and Diánez for extremal graphs of given girth and small rank.
+  for $\sigma_1,\dots,\sigma_9$, among them the $10/3$ and $7/2$ behind the seventh and eighth thresholds and the
+  $`4`$ behind the ninth; Abajo and Diánez for extremal graphs of given girth and small rank. The tenth constant,
+  $`\sigma_{10}=21/5`$, is from EXPLICIT; we have not found it in the literature (Section 5).
 - **Lab (Claude, Anthropic):** the exact tables ([WRITEUP.md](WRITEUP.md)) and Theorem A
   ([PROOF_ALL_K.md](PROOF_ALL_K.md)); a first attempt at Theorem B (the theta construction and the dense-core
   case); the stability statements of Theorem D; the subdivided $K_4$ for the third threshold, written down by the
@@ -937,20 +1184,27 @@ feed the verifiers configurations which really exist and check that they are not
   give at those two values of $k$; the integer form in Theorem H and the seventh
   threshold, including the shrink lemma; the fifth threshold for $14\le k\le 20$ and the sixth for $k=18$ and
   $20\le k\le 27$ (`thresholds/q56/`), which also carry the seventh at $k=24,26,29$; a second, independent
-  determination of the fifth, sixth and seventh thresholds at every small $k$ (Section 1); Theorem T; this note.
+  determination of the fifth, sixth and seventh thresholds at every small $k$ (Section 1); Theorem T; the ninth
+  threshold for $`k\ge 738`$, the rank-9 girth formula and the classification of optimal rank-9 metric graphs
+  (Claude Opus 5.5, NINTH_opus); the repair of EXPLICIT's Section N, as its Opus referee proposed; this note.
 - **GPT-6.3 Astra (OpenAI):** the second, third, fifth, sixth and eighth thresholds and the fourth as well
   (REPORT, REPORT2, REPORT3, REPORT5, REPORT8), the stability proofs, $X(20,9)=43$, the integer rank-8 order
-  formula, the small $k$ seventh threshold, the fixed-rank theorem, and the integer verifiers. Astra worked from
-  prompts and background files prepared in the lab, which included Henriksson's thresholds as a target and, for
-  the last two reports, the lab's own results and a copy of Koch's version 4; it did not consult outside sources
-  itself.
+  formula, the small $k$ seventh threshold, the fixed-rank theorem, and the integer verifiers; the ninth threshold
+  for $`k\ge 3200`$ and its extension to $`k\ge 69`$, the tenth threshold and $`\sigma_{10}=21/5`$, and the saving
+  at $`Q_8`$ for $`17\le k\le 23`$ (NINTH_astra, EXPLICIT). Astra worked from prompts and background files
+  prepared in the lab, which included Henriksson's thresholds as a target and, for REPORT5 and REPORT8, the lab's
+  own results and a copy of Koch's version 4; it did not consult outside sources itself. For EXPLICIT it was given
+  both ninth-threshold reports, an earlier unrefereed note (REGIME.md) and the source of Koch's version 4.
 - **Referees:** seventeen separate AI sessions that did not write the material they checked — one for Astra's
   first report, three for REPORT2, two for REPORT3 (each covering half of it), three for the lab's fourth threshold,
   one for the $k=7$ fifth and sixth thresholds, two for the seventh, one for Theorem T, two for REPORT5 (F, on the
   eighth threshold, the rank certificates and the large ranges; G, on every small cell), one for the lab's `q56`
   computation and one for the lab's second small $k$ computation. Their reports are in
   [thresholds/referees/](thresholds/referees/README.md). REPORT8 was read later by one
-  more session, of GPT-6.3 Astra, whose corrections are included here.
+  more session, of GPT-6.3 Astra, whose corrections are included here. The three reports behind the ninth and tenth
+  thresholds were read by four more sessions, each from the other model family than the author: GPT-6.3 Astra for
+  NINTH_opus, Claude Opus 5.5 for NINTH_astra, and Claude Opus 5.5 and Claude Fable 5.2 for EXPLICIT
+  ([thresholds/ninth_tenth/referees/](thresholds/ninth_tenth/README.md)).
 - **AI use:** all of the mathematics and code in this note was produced and checked by AI systems (Claude and
   GPT-6.3 Astra) working under human direction. No human expert has checked it, it has not been peer reviewed,
   and none of it is formalized in Lean, so please read it as a claim. If you find a problem we would really like

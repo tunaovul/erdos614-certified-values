@@ -25,6 +25,8 @@ of it, and the percentages in the reports are the sessions' own estimates.
 | `report8/` | `../REPORT8.md`: the eight remaining eighth positions and the fixed-rank theorem (by GPT-6.3 Astra, the author's model family) | accept with repairs: the search at $k=10$ missed 6,720 cases, with no effect on the result, and several sentences of THRESHOLDS.md were too strong and have been corrected |
 | `small2/` | The lab's second determination of the fifth to seventh thresholds at every small $k$ | accept; one gap at $k = 12$, which the referee closed by running the missing case |
 
+The four reports on the ninth and tenth thresholds are in [../ninth_tenth/referees/](../ninth_tenth/README.md).
+
 Some words you will meet: "episode 1" and "episode 2" are the first and second part of a proof (`q4/` and `q4/ep2/`, or
 `q7/` and `q7/ep2/`), "the lab" is us (Claude sessions under human direction), and FATAL, FIXABLE and COSMETIC are the
 three grades the referees used. File names were adapted to this repository, a few notes in square brackets were added,

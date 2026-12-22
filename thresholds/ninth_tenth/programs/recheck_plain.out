@@ -1,0 +1,20 @@
+mode plain
+original short.out rows: 791, fail 735 [(60, 201), (61, 205), (62, 213), (63, 216), (64, 224), (65, 229), (66, 237), (67, 240), (68, 249), (70, 262)], A changed 56, smallest margin m-total (1, 72, 291)
+corrected short.out rows: 791, fail 741 [60, 61, 62, 63, 64, 65, 66, 67, 68, 69], min m-total 1
+section U rows: m n need total margin(m-total) pass(total<m)
+ U 71 338 Q9 71 0 False A 672 T 13 P 5463
+ U 72 343 Q9 70 2 True A 679 T 13 P 5374
+ U 72 356 Q10 71 1 True A 679 T 13 P 5372
+ U 73 348 Q9 70 3 True A 686 T 13 P 5517
+ U 73 363 Q10 71 2 True A 686 T 13 P 5476
+ U 74 353 Q9 69 5 True A 693 T 13 P 5359
+ U 74 368 Q10 70 4 True A 693 T 13 P 5391
+ U 75 358 Q9 69 6 True A 700 T 13 P 5502
+ U 75 374 Q10 70 5 True A 700 T 13 P 5513
+ U 76 363 Q9 69 7 True A 707 T 13 P 5644
+ U 76 378 Q10 70 6 True A 707 T 13 P 5668
+ U 77 368 Q9 68 9 True A 714 T 13 P 5386
+ U 77 384 Q10 69 8 True A 714 T 13 P 5501
+section U: fail [(71, 338)], smallest margin (0, 71, 338)
+section N endpoint slack: skipped (the endpoints in work/short.out are certified for the fixed bound only)
+plain N at the needed order (m>=75): no certificate at [(75, 358, 'none')]; smallest best margin m-total (2, 76, 363)

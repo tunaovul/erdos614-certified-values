@@ -28,11 +28,11 @@ every size from 3 up to at least about $N/2$ (Mantel, the $C_4$ bound, and avera
 Then the other side has none in a whole window of sizes, which forces it to be a cycle or a small dense piece
 with one path attached, and the edges no longer add up to more than the bound.
 
-## Beyond $n = 2k+1$: the first eight thresholds
+## Beyond $n = 2k+1$: the first ten thresholds
 
 For fixed $k$, write $q = n-k-1$ and compare $f(n,k)$ with the baseline $F(n,k) = \frac{(n-k-1)(n+k-2)}{2}$. The
 saving $F - f$ starts at 0 and goes up in steps as $q$ grows. The theorem above is about the first step, at $q = k$.
-[THRESHOLDS.md](THRESHOLDS.md) collects what we have on the first eight. Let $Q_j(k)$ be the first $q$ with saving at
+[THRESHOLDS.md](THRESHOLDS.md) collects what we have on the first ten. Let $Q_j(k)$ be the first $q$ with saving at
 least $j$, and let $[P]$ be 1 if $P$ holds and 0 otherwise.
 
 | $j$ | $Q_j(k)$ | for |
@@ -45,20 +45,30 @@ least $j$, and let $[P]$ be 1 if $P$ holds and 0 otherwise.
 | 6 | $3k-5$ | every $k \ge 8$ except $k = 10, 14$ |
 | 7 | $\lceil 10k/3 \rceil - 6 + [k \text{ odd}]$ | every $k \ge 9$ except $k = 10, 14$ |
 | 8 | $21a + (0,6,8,12,15,20)_r - 7 + [r \in \lbrace 2,4 \rbrace]$, where $k = 6a+r$ | $k = 8$ and every $k \ge 15$ |
+| 9 | $`4k-8`$ | every $`k \ge 69`$ |
+| 10 | $`42a + (0,6,10,15,18,23,26,31,35,39)_r - 9`$, where $`k = 10a+r`$ | every $`k \ge 70`$ |
 
 At each exception the threshold is one higher than the formula, except $Q_8(10)$, which is two higher. Below those
 ranges the formulas fail too, and all eight positions are now known for every $2 \le k \le 14$ as well; the table is
 in THRESHOLDS.md, together with the reason every failure happens (at those $k$ the best metric graph has no integer
-realisation without a cycle of length exactly $k+2$).
+realisation without a cycle of length exactly $k+2$). Below $`k = 69`$ the ninth and tenth positions are known only
+at $`k = 2, 3, 4`$, where the tables give $`Q_9 = 9, 9, 13`$ and $`Q_{10} = 10, 10, 15`$. The saving is exactly 9 at
+$`Q_9`$ and exactly 10 at $`Q_{10}`$ in the ranges of the table.
 
 **Status:** a claim, not a checked theorem. No human expert has checked any of it and none of it is formalized in
 Lean. The second, third, fifth, sixth and eighth thresholds were proved by GPT-6.3 Astra (OpenAI), the fourth by
 Astra and a second time by Claude, and the seventh by Claude for large $k$ and by Astra at small $k$; Claude also
 determined the fifth to seventh at every small $k$ a second time, with its own programs, and the two sides agree
-everywhere. All of it starts from the theorem and the tables of this repository. Seventeen separate AI sessions
-refereed the material; their reports are included, and THRESHOLDS.md says for each statement how it was checked and
-what it depends on. One report, which carries eight of the eighth-threshold values and a general theorem about
-fixed rank, was checked later, and only by a session of the author's own model family. THRESHOLDS.md marks it.
+everywhere. All of this starts from the theorem and the tables of this repository; the ninth and tenth thresholds
+do not need them. The ninth was derived twice, by Claude Opus 5.5 for $`k \ge 738`$ and by Astra for
+$`k \ge 3200`$; Astra then brought it down to $`k \ge 69`$ and found the tenth. Each of those three reports was
+refereed by a model of the other family (Astra for Claude's, Claude Opus 5.5 and Claude Fable 5.2 for Astra's), with
+confidence estimates from 65% to 99% depending on the range. None of the errors they found changes a result; the one
+inside a certificate, a wrong constant in Astra's extension, was repaired and every certificate rerun. Seventeen
+separate AI sessions refereed the material up to the eighth threshold and four more the ninth and tenth; their
+reports are included, and THRESHOLDS.md says for each statement how it was checked and what it depends on. One
+report, which carries eight of the eighth-threshold values and a general theorem about fixed rank, was checked
+later, and only by a session of the author's own model family. THRESHOLDS.md marks it.
 
 **Compared with others:** Henriksson claims the first six formulas for $k \ge 2^{16}$, and Koch determines every
 fixed threshold for large $k$ (from $k+2 \ge 65536$ on) in terms of certain graph constants, both in unrefereed
@@ -66,7 +76,9 @@ preprints; Caleshu claims the second one for $k \ge 660$. Ours reach down to sma
 that part is new. The
 constants behind the formulas, $1, \frac32, 2, \frac94, \frac83, 3, \frac{10}3, \frac72$, are not new: they are a theorem of
 Kennard, Wiemeler and Wilking ([arXiv:2212.08152](https://arxiv.org/abs/2212.08152), JEMS 2025), found in a different
-context. Details are in [THRESHOLDS.md, Section 5](THRESHOLDS.md#5-comparison-with-the-preprints).
+context, and so is $`\sigma_9 = 4`$ behind the ninth formula; with it, Koch's theorem gives that formula's main term
+for $`k+2 \ge 65536`$. The tenth constant, $`\sigma_{10} = 21/5`$, is beyond their paper, and two short searches did
+not find it anywhere else. Details are in [THRESHOLDS.md, Section 5](THRESHOLDS.md#5-comparison-with-the-preprints).
 
 ## Exact values for small $k$
 
@@ -282,13 +294,15 @@ their outputs are the `*.txt` files next to them.
 
 The commands, with times and expected last lines, are in
 [THRESHOLDS.md, Section 7](THRESHOLDS.md#7-how-to-reproduce). They cover everything up to and including the seventh
-threshold; the programs behind the two newest reports are not in this repository, as Section 7 explains. A quick
+threshold, and the certificates behind the ninth and tenth thresholds below $`m = 850`$; the programs behind
+REPORT5, REPORT8 and the two ninth-threshold reports are not in this repository, as Section 7 explains. A quick
 taste, from the root of the repository:
 
 ```
 python3 -B thresholds/kernels3.py              # 1 s, ends with "Kernel checks passed."
 python3 -B thresholds/verify3.py               # 40 s, ends with "All bounds passed."
 python3 -B thresholds/q7/ep2/verify7b.py 30 657     # 30 s, unresolved only for m = 30..38
+python3 -I thresholds/ninth_tenth/programs/tenth.py # 3 s, the tenth threshold: excess search and the ten constructions
 ```
 
 ## What's here
@@ -297,7 +311,7 @@ python3 -B thresholds/q7/ep2/verify7b.py 30 657     # 30 s, unresolved only for 
 |---|---|
 | `PROOF_ALL_K.md` | The proof for all $k \ge 2$: every lemma with its proof, the base cases and which logs certify them, the tests, status, prior work |
 | `allk/` | Base-case check, tests of the proof's lemmas and arithmetic, and the tests written by the two referee passes |
-| `THRESHOLDS.md` | The first eight thresholds of $f(n,k)$: statements, status, comparison with the preprints, commands |
+| `THRESHOLDS.md` | The first ten thresholds of $f(n,k)$: statements, status, comparison with the preprints, commands |
 | `thresholds/` | Proofs, programs, logs and referee reports for THRESHOLDS.md (it has its own README) |
 | `WRITEUP.md` | The computer certification for $k \le 13$: method with all proofs, what is and isn't verified, prior work |
 | `exact/` | Solver 1 (`exact.c`), its chain driver, brute-force cross-checks, logs of every run, 105 extremal graphs |
@@ -326,7 +340,9 @@ work. Full references and links:
 
 AI use: the proof, the code, the computations, the referee passes and most of the text were done with
 Anthropic's Claude models. The proofs of the second, third, fifth, sixth and eighth thresholds, the fourth as
-well, the seventh at small $k$, and their programs are by GPT-6.3 Astra (OpenAI).
+well, the seventh at small $k$, the ninth for $`k \ge 3200`$ and its extension to $`k \ge 69`$, the tenth, and their
+programs are by GPT-6.3 Astra (OpenAI). The ninth for $`k \ge 738`$ is by Claude Opus 5.5; Claude Opus 5.5 and
+Claude Fable 5.2 refereed Astra's reports on the ninth and tenth, and Astra refereed Claude's.
 
 ## License
 
