@@ -40,10 +40,8 @@ $H_8(k)=21a+(0,6,8,12,15,20)_r-7$ for $k=6a+r$. Then, relative to the inputs lis
   $Q_8=19,21,26,32,34,35,41,45$ for $k=6,7,9,10,\dots,14$. They come from REPORT8, which
   one later AI referee session accepted after repairs (Section 3.10), as it did the general theorem of Section 3.14.
 - $`Q_9(k)=4k-8`$ for every $`k\ge 69`$, with no congruence correction, and for every $`k\ge 70`$, writing
-  $`k=10a+r`$ with $`0\le r<10`$,
-  ```math
-  Q_{10}(k)=\frac{42k+v_r}{10}-9=42a+(0,6,10,15,18,23,26,31,35,39)_r-9,\qquad v=(0,18,16,24,12,20,8,16,14,12).
-  ```
+  $`k=10a+r`$ with $`0\le r<10`$, $`Q_{10}(k)=\frac{42k+v_r}{10}-9=42a+(0,6,10,15,18,23,26,31,35,39)_r-9`$ with
+  $`v=(0,18,16,24,12,20,8,16,14,12)`$.
   The saving at these two positions is exactly 9 and 10. Each comes from reports by one model family refereed by
   the other (Sections 3.11 and 3.12). Below $`k=69`$ the ninth and tenth positions are known only at $`k=2,3,4`$,
   from the tables.
