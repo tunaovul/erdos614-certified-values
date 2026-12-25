@@ -675,7 +675,7 @@ structure ever does better. That is a statement about these ranks and this range
 REPORT8 §3 proves, for each fixed $j$, that both the least order $H_j$ and the threshold $Q_j$ are a rational
 slope in $k$ plus an eventually periodic correction, which is rational in general, and that $Q_j-H_j$ is an
 eventually periodic integer. Put $A=j+2$, $D=3j+2$, $L=(D+9)^D$,
-$K=\max\lbrace 2^{20}A^3,(D+6j+2)L^2\rbrace$ and $P=\operatorname{lcm}(1,\dots,L)$. There is a rational
+$K=\max\lbrace 2^{20}A^3,(D+6j+2)L^2\rbrace$ and $P=\mathrm{lcm}(1,\dots,L)$. There is a rational
 $\sigma_j$ and there are effectively computable functions $a_j,c_j$ on the residues modulo $P$ such that for
 every $k\ge K$
 
