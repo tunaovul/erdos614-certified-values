@@ -196,7 +196,7 @@ Only $(N,t,p)=(16,7,0),(17,7,0),(17,7,1)$ reached leaves. I get exactly $119/151
 
 ## Fixed-rank theorem (R8 190–270)
 
-**Statement.** For $j\ge1$ use $A=j+2$, $D=3j+2$, $L=(D+9)^D$, $K=\max(2^{20}A^3,(D+6j+2)L^2)$ and $P=\operatorname{lcm}(1,\ldots,L)$. I accept
+**Statement.** For $j\ge1$ use $A=j+2$, $D=3j+2$, $L=(D+9)^D$, $K=\max(2^{20}A^3,(D+6j+2)L^2)$ and $P=\mathrm{lcm}(1,\ldots,L)$. I accept
 $$H_j=k\sigma_j+1-j+a_j,\qquad Q_j=H_j+c_j$$
 from $k=K$ inclusive, with nonnegative periodic rational $a_j$, nonnegative periodic integer $c_j$, $a_j+c_j\le6j$, both zero on multiples of $P$. The period is sufficient. Neither minimality nor efficient computation is needed.
 

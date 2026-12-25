@@ -198,7 +198,7 @@ The comparison is silent. Expect the witness rows of §§2.1,4, “No repairs”
 For a positive integer $j$, put
 $$
  A=j+2,\quad D=3j+2,\quad L=(D+9)^D,\quad
- K=\max\{2^{20}A^3,(D+6j+2)L^2\},\quad P=\operatorname{lcm}(1,\ldots,L).
+ K=\max\{2^{20}A^3,(D+6j+2)L^2\},\quad P=\mathrm{lcm}(1,\ldots,L).
 $$
 These very loose bounds are for uniformity. There is a rational $\sigma_j$ and there are effectively computable functions $a_j,c_j$ on residues modulo $P$ such that for every $k\ge K$,
 $$
